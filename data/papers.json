@@ -7,7 +7,8 @@
    "date": "2026-12-18",
    "author": "AFP",
    "from": "guide",
-   "issue": "jobs-labor"
+   "issue": "jobs-labor",
+   "summary": "State and federal labor reforms covering flexible work, occupational licensing and public-sector unions."
   },
   {
    "id": "aien",
@@ -16,7 +17,8 @@
    "date": "2026-12-15",
    "author": "AFP",
    "from": "guide",
-   "issue": "ai-tech"
+   "issue": "ai-tech",
+   "summary": "How states can welcome AI and data centers without shifting power costs to households."
   },
   {
    "id": "hcroad",
@@ -25,7 +27,8 @@
    "date": "2026-12-08",
    "author": "AFP",
    "from": "guide",
-   "issue": "health-care"
+   "issue": "health-care",
+   "summary": "State health reforms in three tiers, from direct primary care to telehealth, with state-by-state scores."
   },
   {
    "id": "wv",
@@ -37,13 +40,33 @@
    "issue": "k12-education"
   },
   {
+   "id": "crisis",
+   "title": "Recover Stronger: A Debt Crisis Playbook",
+   "url": "https://americansforprosperity.org/policy-corner/recover-from-debt-crisis/",
+   "date": "2026-10-27",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "budget-debt"
+  },
+  {
+   "id": "congress-has-the-floor",
+   "title": "Congress Has the Floor",
+   "url": "https://americansforprosperity.org/policy-corner/congress-has-the-floor-how-lawmakers-can-respond-to-supreme-court-rulings/",
+   "date": "2026-08-12",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "courts",
+   "summary": "Why Congress should answer Supreme Court rulings by amending the laws, with four rulings to act on."
+  },
+  {
    "id": "regone",
    "title": "Regulatory Reform one-pager 2026",
    "url": "https://americansforprosperity.org/wp-content/uploads/2026/07/AFP-2026-Regulatory-Reform-One-Pager.pdf",
    "date": "2026-07-08",
    "author": "AFP",
    "from": "guide",
-   "issue": "regulation"
+   "issue": "regulation",
+   "summary": "A one-page ranking of state regulatory reforms, led by REINS Acts, judicial deference and sunset reviews."
   },
   {
    "id": "pillar2",
@@ -52,7 +75,8 @@
    "date": "2026-03-04",
    "author": "AFP",
    "from": "guide",
-   "issue": "immigration"
+   "issue": "immigration",
+   "summary": "AFP's plan for legal immigration, including a skilled worker visa to replace the H-1B lottery."
   },
   {
    "id": "nd",
@@ -70,7 +94,8 @@
    "date": "2026-02-01",
    "author": "AFP",
    "from": "guide",
-   "issue": "cost-of-living"
+   "issue": "cost-of-living",
+   "summary": "AFP's plan to lower energy, housing, health care and grocery costs by clearing barriers to supply."
   },
   {
    "id": "aipre",
@@ -79,7 +104,8 @@
    "date": "2026-01-28",
    "author": "AFP and coalition",
    "from": "guide",
-   "issue": "ai-tech"
+   "issue": "ai-tech",
+   "summary": "A coalition letter asking Congress to temporarily preempt certain state AI laws."
   },
   {
    "id": "edrep",
@@ -88,7 +114,8 @@
    "date": "2026-01-27",
    "author": "AFP",
    "from": "guide",
-   "issue": "k12-education"
+   "issue": "k12-education",
+   "summary": "How each state's school choice program is funded, and whether every student can take part."
   },
   {
    "id": "aiplay",
@@ -97,7 +124,8 @@
    "date": "2026-01-14",
    "author": "AFP",
    "from": "guide",
-   "issue": "ai-tech"
+   "issue": "ai-tech",
+   "summary": "Four policies for AI growth, including right to compute laws and regulatory sandboxes."
   },
   {
    "id": "gaag",
@@ -124,7 +152,35 @@
    "date": "2025-12-01",
    "author": "AFP",
    "from": "guide",
-   "issue": "courts"
+   "issue": "courts",
+   "summary": "How states choose judges, and why AFP prefers appointment by the governor with legislative confirmation."
+  },
+  {
+   "id": "wv26",
+   "title": "AFP-WV 2026 legislative agenda",
+   "url": "http://wv.americansforprosperity.org/wp-content/uploads/2025/12/AFP-WV-2026-Legislative-Agenda-FINAL-1.pdf",
+   "date": "2025-12-01",
+   "author": "AFP-West Virginia",
+   "from": "guide",
+   "issue": "taxes"
+  },
+  {
+   "id": "paag",
+   "title": "AFP-Pennsylvania Keystone Playbook",
+   "url": "https://pa.americansforprosperity.org/agenda/keystone-playbook/",
+   "date": "2025-11-18",
+   "author": "AFP-Pennsylvania",
+   "from": "guide",
+   "issue": "housing"
+  },
+  {
+   "id": "cfpb",
+   "title": "Comment on the CFPB's data-sharing rule",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2025/10/CFPB-1033-comment.pdf",
+   "date": "2025-10-01",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "digital-money"
   },
   {
    "id": "ptax",
@@ -133,7 +189,35 @@
    "date": "2025-06-26",
    "author": "AFP",
    "from": "guide",
-   "issue": "property-taxes"
+   "issue": "property-taxes",
+   "summary": "A state guide to property tax reform: voter approval of increases, clearer notices and disclosure of tax breaks."
+  },
+  {
+   "id": "vaag",
+   "title": "AFP-Virginia 2025 policy agenda",
+   "url": "https://va.americansforprosperity.org/agenda/policy-agenda/",
+   "date": "2025",
+   "author": "AFP-Virginia",
+   "from": "guide",
+   "issue": "jobs-labor"
+  },
+  {
+   "id": "miag",
+   "title": "AFP-Michigan 2025 policy agenda",
+   "url": "https://mi.americansforprosperity.org/agenda/policy-agenda/",
+   "date": "2025",
+   "author": "AFP-Michigan",
+   "from": "guide",
+   "issue": "taxes"
+  },
+  {
+   "id": "nmvote",
+   "title": "AFP-NM letter on restoring voting rights",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2021/02/NM-Felon-Voting-Rights-KVA.pdf",
+   "date": "2021-02-10",
+   "author": "AFP-New Mexico",
+   "from": "guide",
+   "issue": "public-safety"
   }
  ]
 }

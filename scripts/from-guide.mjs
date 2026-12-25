@@ -1,8 +1,10 @@
 // Turns the AFP point of view guide into the files the app reads.
 //   node scripts/from-guide.mjs path/to/afp-pov-guide.json
+// If hub-papers.json sits beside the guide, its summaries are used too.
 // Writes data/positions.json, data/news.json and the guide's part of data/papers.json.
 // Only points the guide marks "stated" are shown as positions. Points marked "inferred" are kept apart and labeled.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const g = JSON.parse(readFileSync(process.argv[2], 'utf8'));
@@ -38,9 +40,8 @@ save('news', {
 });
 const PAPERS = /\(PDF\)|Playbook|Roadmap|policy agenda|legislative agenda/i;
 const kept = JSON.parse(readFileSync(out('papers'), 'utf8')).papers.filter(p => p.from !== 'guide');
-save('papers', {
-  papers: [...kept, ...Object.entries(g.sources).filter(([, s]) => PAPERS.test(s.title) && s.url).map(([k, s]) => ({
-    id: k, title: s.title.replace(/ \(PDF\)/, ''), url: s.url, date: day(s.date), author: s.publisher, from: 'guide',
-    issue: g.issues.find(i => JSON.stringify(i).includes(`"${k}"`))?.id || ''
-  })).sort((a, b) => b.date.localeCompare(a.date))]
-});
+const listed = join(dirname(process.argv[2]), 'hub-papers.json'), hub = existsSync(listed) ? JSON.parse(readFileSync(listed, 'utf8')) : [];
+const papers = new Map();
+for (const [k, s] of Object.entries(g.sources)) if (PAPERS.test(s.title) && s.url) papers.set(s.url, { id: k, title: s.title.replace(/ \(PDF\)/, ''), url: s.url, date: day(s.date), author: s.publisher, from: 'guide', issue: g.issues.find(i => JSON.stringify(i).includes(`"${k}"`))?.id || '' });
+for (const p of hub.papers || hub) if (p.url) papers.set(p.url, { id: p.title.toLowerCase().replace(/[^a-z0-9]+/g, '-'), ...papers.get(p.url), title: p.title.replace(/ \(PDF\)/, ''), url: p.url, date: day(p.date), author: p.publisher, from: 'guide', issue: p.issue || '', summary: p.summary || '' });
+save('papers', { papers: [...kept, ...[...papers.values()].sort((a, b) => b.date.localeCompare(a.date))] });
