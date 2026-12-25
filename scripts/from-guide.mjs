@@ -11,7 +11,7 @@ const g = JSON.parse(readFileSync(process.argv[2], 'utf8'));
 const out = n => fileURLToPath(new URL(`../data/${n}.json`, import.meta.url));
 const save = (n, v) => writeFileSync(out(n), JSON.stringify(v, null, 1) + '\n');
 const stated = l => (l || []).filter(x => x.basis === 'stated').map(x => x.text);
-const day = d => /^\d{4}-\d\d$/.test(d || '') ? d + '-01' : d || '';
+const day = d => /^\d{4}-\d\d$/.test(d || '') ? d + '-01' : /^\d{4}-\d\d-\d\d$/.test(d || '') ? d : '';
 
 // Short names for tags and pills, sized for the template's cards.
 const SHORT = { 'budget-debt': 'Spending', 'social-security': 'Social Security', taxes: 'Taxes', 'property-taxes': 'Property taxes', 'trade-tariffs': 'Trade', 'corporate-welfare': 'Subsidies', socialism: 'Free markets', 'jobs-labor': 'Jobs', 'health-care': 'Health care', 'medicaid-welfare': 'Welfare', 'drug-prices': 'Drug prices', 'energy-permitting': 'Energy', 'climate-rules': 'Climate', 'ai-tech': 'AI and tech', 'privacy-surveillance': 'Privacy', 'digital-money': 'Crypto', 'k12-education': 'Education', 'student-debt': 'Student debt', immigration: 'Immigration', 'public-safety': 'Public safety', cannabis: 'Cannabis', 'free-speech': 'Free speech', regulation: 'Regulation', courts: 'Courts', 'foreign-policy': 'Foreign policy' };

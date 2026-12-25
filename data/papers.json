@@ -193,10 +193,19 @@
    "summary": "A state guide to property tax reform: voter approval of increases, clearer notices and disclosure of tax breaks."
   },
   {
+   "id": "nmvote",
+   "title": "AFP-NM letter on restoring voting rights",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2021/02/NM-Felon-Voting-Rights-KVA.pdf",
+   "date": "2021-02-10",
+   "author": "AFP-New Mexico",
+   "from": "guide",
+   "issue": "public-safety"
+  },
+  {
    "id": "vaag",
    "title": "AFP-Virginia 2025 policy agenda",
    "url": "https://va.americansforprosperity.org/agenda/policy-agenda/",
-   "date": "2025",
+   "date": "",
    "author": "AFP-Virginia",
    "from": "guide",
    "issue": "jobs-labor"
@@ -205,19 +214,10 @@
    "id": "miag",
    "title": "AFP-Michigan 2025 policy agenda",
    "url": "https://mi.americansforprosperity.org/agenda/policy-agenda/",
-   "date": "2025",
+   "date": "",
    "author": "AFP-Michigan",
    "from": "guide",
    "issue": "taxes"
-  },
-  {
-   "id": "nmvote",
-   "title": "AFP-NM letter on restoring voting rights",
-   "url": "https://americansforprosperity.org/wp-content/uploads/2021/02/NM-Felon-Voting-Rights-KVA.pdf",
-   "date": "2021-02-10",
-   "author": "AFP-New Mexico",
-   "from": "guide",
-   "issue": "public-safety"
   }
  ]
 }

@@ -206,7 +206,7 @@
     {
      "title": "AFP-Alabama 2026 policy priorities",
      "url": "https://al.americansforprosperity.org/agenda/",
-     "date": "2026",
+     "date": "",
      "publisher": "AFP-Alabama"
     }
    ]
@@ -318,12 +318,6 @@
    "inferred": [],
    "sources": [
     {
-     "title": "AFP-Wisconsin chapter site",
-     "url": "https://wi.americansforprosperity.org/",
-     "date": "undated",
-     "publisher": "AFP-Wisconsin"
-    },
-    {
      "title": "Fate of State Tax Initiatives Affecting Economic Growth",
      "url": "https://americansforprosperity.org/policy-corner/fate-of-state-tax-initiatives-affecting-economic-growth/",
      "date": "2026-11-05",
@@ -390,12 +384,6 @@
      "publisher": "AFP-Colorado"
     },
     {
-     "title": "AFP-Arkansas chapter site",
-     "url": "https://ar.americansforprosperity.org/",
-     "date": "2026",
-     "publisher": "AFP-Arkansas"
-    },
-    {
      "title": "A Lookback on AFP's 2025 Policy Successes",
      "url": "https://americansforprosperity.org/policy-corner/a-lookback-on-afps-2025-policy-successes/",
      "date": "2025-12-15",
@@ -420,22 +408,34 @@
      "publisher": "AFP"
     },
     {
-     "title": "Buckeye Blueprint 2025-2026 agenda",
-     "url": "https://buckeyeblueprint.com/agenda/2025-agenda/",
-     "date": "2025",
-     "publisher": "AFP-Ohio"
-    },
-    {
-     "title": "AFP-Michigan 2025 policy agenda",
-     "url": "https://mi.americansforprosperity.org/agenda/policy-agenda/",
-     "date": "2025",
-     "publisher": "AFP-Michigan"
-    },
-    {
      "title": "Key Vote Alert: Vote YES on H.R. 23 (IRS funding)",
      "url": "https://americansforprosperity.org/key-vote-alert-vote-yes-on-h-r-23-the-family-and-small-business-taxpayer-protection-act/",
      "date": "2023-01-09",
      "publisher": "AFP"
+    },
+    {
+     "title": "AFP-Arkansas chapter site",
+     "url": "https://ar.americansforprosperity.org/",
+     "date": "",
+     "publisher": "AFP-Arkansas"
+    },
+    {
+     "title": "Buckeye Blueprint 2025-2026 agenda",
+     "url": "https://buckeyeblueprint.com/agenda/2025-agenda/",
+     "date": "",
+     "publisher": "AFP-Ohio"
+    },
+    {
+     "title": "AFP-Wisconsin chapter site",
+     "url": "https://wi.americansforprosperity.org/",
+     "date": "",
+     "publisher": "AFP-Wisconsin"
+    },
+    {
+     "title": "AFP-Michigan 2025 policy agenda",
+     "url": "https://mi.americansforprosperity.org/agenda/policy-agenda/",
+     "date": "",
+     "publisher": "AFP-Michigan"
     }
    ]
   },
@@ -473,12 +473,6 @@
    "inferred": [],
    "sources": [
     {
-     "title": "AFP-Tennessee chapter site",
-     "url": "https://tn.americansforprosperity.org/",
-     "date": "undated",
-     "publisher": "AFP-Tennessee"
-    },
-    {
      "title": "AFP Campaign Urges Illinois Voters to Reject $1B in Property Tax Hikes",
      "url": "https://americansforprosperity.org/press-release/afp-campaign-urges-illinois-voters-to-reject-1b-in-property-tax-hikes-on-ballot/",
      "date": "2026-10-22",
@@ -497,16 +491,22 @@
      "publisher": "AFP-North Dakota"
     },
     {
-     "title": "AFP-Texas priorities",
-     "url": "https://www.freedomisbigger.com/priorities/",
-     "date": "2026",
-     "publisher": "AFP-Texas"
-    },
-    {
      "title": "Property Tax Reform Playbook (PDF)",
      "url": "https://americansforprosperity.org/wp-content/uploads/2025/06/Property-Tax-Reform-Playbook.pdf",
      "date": "2025-06-26",
      "publisher": "AFP"
+    },
+    {
+     "title": "AFP-Tennessee chapter site",
+     "url": "https://tn.americansforprosperity.org/",
+     "date": "",
+     "publisher": "AFP-Tennessee"
+    },
+    {
+     "title": "AFP-Texas priorities",
+     "url": "https://www.freedomisbigger.com/priorities/",
+     "date": "",
+     "publisher": "AFP-Texas"
     }
    ]
   },
@@ -665,12 +665,6 @@
      "publisher": "AFP"
     },
     {
-     "title": "Buckeye Blueprint 2025-2026 agenda",
-     "url": "https://buckeyeblueprint.com/agenda/2025-agenda/",
-     "date": "2025",
-     "publisher": "AFP-Ohio"
-    },
-    {
      "title": "Key Vote Alert: NO on the CHIPS Act",
      "url": "https://americansforprosperity.org/key-vote-alert/afp-key-vote-alert-no-on-chips-act/",
      "date": "2022-07-28",
@@ -681,6 +675,12 @@
      "url": "https://americansforprosperity.org/blog/setting-the-record-straight-on-the-reckless-farm-bill/",
      "date": "2018-05-17",
      "publisher": "AFP"
+    },
+    {
+     "title": "Buckeye Blueprint 2025-2026 agenda",
+     "url": "https://buckeyeblueprint.com/agenda/2025-agenda/",
+     "date": "",
+     "publisher": "AFP-Ohio"
     }
    ]
   },
@@ -863,19 +863,19 @@
     {
      "title": "AFP-Virginia 2025 policy agenda",
      "url": "https://va.americansforprosperity.org/agenda/policy-agenda/",
-     "date": "2025",
+     "date": "",
      "publisher": "AFP-Virginia"
     },
     {
      "title": "AFP-Michigan 2025 policy agenda",
      "url": "https://mi.americansforprosperity.org/agenda/policy-agenda/",
-     "date": "2025",
+     "date": "",
      "publisher": "AFP-Michigan"
     },
     {
      "title": "AFP-Colorado chapter site",
      "url": "https://co.americansforprosperity.org/",
-     "date": "2025",
+     "date": "",
      "publisher": "AFP-Colorado"
     }
    ]
@@ -920,18 +920,6 @@
    "gaps": [],
    "inferred": [],
    "sources": [
-    {
-     "title": "AFP-Kentucky chapter site",
-     "url": "https://ky.americansforprosperity.org/",
-     "date": "undated",
-     "publisher": "AFP-Kentucky"
-    },
-    {
-     "title": "AFP-Vermont chapter site",
-     "url": "https://vt.americansforprosperity.org/",
-     "date": "undated",
-     "publisher": "AFP-Vermont"
-    },
     {
      "title": "Roadmap for Health Care Reform 2026 (PDF)",
      "url": "https://americansforprosperity.org/wp-content/uploads/2026/12/Roadmap-for-Health-Care-Reform-Report-2026.pdf",
@@ -1011,18 +999,6 @@
      "publisher": "AFP-Mississippi"
     },
     {
-     "title": "AFP-Alabama 2026 policy priorities",
-     "url": "https://al.americansforprosperity.org/agenda/",
-     "date": "2026",
-     "publisher": "AFP-Alabama"
-    },
-    {
-     "title": "AFP-Arkansas chapter site",
-     "url": "https://ar.americansforprosperity.org/",
-     "date": "2026",
-     "publisher": "AFP-Arkansas"
-    },
-    {
      "title": "A Lookback on AFP's 2025 Policy Successes",
      "url": "https://americansforprosperity.org/policy-corner/a-lookback-on-afps-2025-policy-successes/",
      "date": "2025-12-15",
@@ -1039,6 +1015,30 @@
      "url": "https://sc.americansforprosperity.org/agenda/south-carolina-freedom-initiative-2025/public-disclosure-price-transparency-turning-patients-into-shoppers/",
      "date": "2025-02-04",
      "publisher": "AFP-South Carolina"
+    },
+    {
+     "title": "AFP-Alabama 2026 policy priorities",
+     "url": "https://al.americansforprosperity.org/agenda/",
+     "date": "",
+     "publisher": "AFP-Alabama"
+    },
+    {
+     "title": "AFP-Arkansas chapter site",
+     "url": "https://ar.americansforprosperity.org/",
+     "date": "",
+     "publisher": "AFP-Arkansas"
+    },
+    {
+     "title": "AFP-Kentucky chapter site",
+     "url": "https://ky.americansforprosperity.org/",
+     "date": "",
+     "publisher": "AFP-Kentucky"
+    },
+    {
+     "title": "AFP-Vermont chapter site",
+     "url": "https://vt.americansforprosperity.org/",
+     "date": "",
+     "publisher": "AFP-Vermont"
     }
    ]
   },
@@ -1210,12 +1210,6 @@
    "inferred": [],
    "sources": [
     {
-     "title": "AFP-Vermont chapter site",
-     "url": "https://vt.americansforprosperity.org/",
-     "date": "undated",
-     "publisher": "AFP-Vermont"
-    },
-    {
      "title": "BAAJA Blasted Into Law, Hallelujah",
      "url": "https://americansforprosperity.org/policy-corner/baaja-blasted-into-law-hallelujah/",
      "date": "2026-12-03",
@@ -1298,6 +1292,12 @@
      "url": "https://americansforprosperity.org/policy-corner/congress-should-dismantle-the-inflation-reduction-act/",
      "date": "2025-05-02",
      "publisher": "AFP"
+    },
+    {
+     "title": "AFP-Vermont chapter site",
+     "url": "https://vt.americansforprosperity.org/",
+     "date": "",
+     "publisher": "AFP-Vermont"
     }
    ]
   },
@@ -1712,12 +1712,6 @@
      "publisher": "AFP"
     },
     {
-     "title": "AFP-Texas priorities",
-     "url": "https://www.freedomisbigger.com/priorities/",
-     "date": "2026",
-     "publisher": "AFP-Texas"
-    },
-    {
      "title": "A Lookback on AFP's 2025 Policy Successes",
      "url": "https://americansforprosperity.org/policy-corner/a-lookback-on-afps-2025-policy-successes/",
      "date": "2025-12-15",
@@ -1730,9 +1724,15 @@
      "publisher": "AFP-Pennsylvania"
     },
     {
+     "title": "AFP-Texas priorities",
+     "url": "https://www.freedomisbigger.com/priorities/",
+     "date": "",
+     "publisher": "AFP-Texas"
+    },
+    {
      "title": "AFP-Virginia 2025 policy agenda",
      "url": "https://va.americansforprosperity.org/agenda/policy-agenda/",
-     "date": "2025",
+     "date": "",
      "publisher": "AFP-Virginia"
     }
    ]
@@ -1846,16 +1846,16 @@
      "publisher": "AFP-Mississippi"
     },
     {
-     "title": "AFP-Alabama 2026 policy priorities",
-     "url": "https://al.americansforprosperity.org/agenda/",
-     "date": "2026",
-     "publisher": "AFP-Alabama"
-    },
-    {
      "title": "AFP on unwinding the federal government's power over education",
      "url": "https://americansforprosperity.org/press-release/afp-applauds-administrations-effort-to-begin-to-unwind-the-federal-governments-power-over-education/",
      "date": "2025-11-18",
      "publisher": "AFP"
+    },
+    {
+     "title": "AFP-Alabama 2026 policy priorities",
+     "url": "https://al.americansforprosperity.org/agenda/",
+     "date": "",
+     "publisher": "AFP-Alabama"
     }
    ]
   },
@@ -2315,12 +2315,6 @@
    "inferred": [],
    "sources": [
     {
-     "title": "AFP-Tennessee chapter site",
-     "url": "https://tn.americansforprosperity.org/",
-     "date": "undated",
-     "publisher": "AFP-Tennessee"
-    },
-    {
      "title": "AFP-OH 2026 lame duck priorities: 21 bills",
      "url": "https://americansforprosperity.org/press-release/afp-oh-outlines-2026-lame-duck-priorities-21-bills-that-advance-economic-freedom-and-limited-government/",
      "date": "2026-11-16",
@@ -2361,6 +2355,12 @@
      "url": "https://americansforprosperity.org/make-government-work/",
      "date": "2026-04-01",
      "publisher": "AFP"
+    },
+    {
+     "title": "AFP-Tennessee chapter site",
+     "url": "https://tn.americansforprosperity.org/",
+     "date": "",
+     "publisher": "AFP-Tennessee"
     }
    ]
   },
@@ -2412,16 +2412,16 @@
      "publisher": "AFP"
     },
     {
-     "title": "Take Back the Bench (Kansas)",
-     "url": "https://americansforprosperity.org/takebackthebench/",
-     "date": "2026",
-     "publisher": "AFP-Kansas"
-    },
-    {
      "title": "The Judges We Choose report (PDF)",
      "url": "https://americansforprosperity.org/wp-content/uploads/2025/12/Judges-We-Choose-Report.pdf",
      "date": "2025-12-01",
      "publisher": "AFP"
+    },
+    {
+     "title": "Take Back the Bench (Kansas)",
+     "url": "https://americansforprosperity.org/takebackthebench/",
+     "date": "",
+     "publisher": "AFP-Kansas"
     }
    ]
   },
