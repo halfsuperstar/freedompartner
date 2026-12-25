@@ -2,19 +2,19 @@
  "features": [
   {
    "id": "outdoor",
-   "label": "Outdoors"
+   "label": "It's outdoors"
   },
   {
    "id": "food",
-   "label": "Food or drink"
+   "label": "There's food or drink"
   },
   {
    "id": "minors",
-   "label": "Anyone under 18"
+   "label": "Anyone under 18 is coming"
   },
   {
    "id": "officials",
-   "label": "Officials or candidates"
+   "label": "An official or candidate is coming"
   },
   {
    "id": "media",
@@ -23,73 +23,72 @@
  ],
  "sections": [
   {
-   "name": "Planning and Strategy",
+   "name": "Plan",
    "items": [
     {
-     "t": "Define event goal and success metrics",
-     "hint": "What does a win look like? Attendees, sign-ups, media coverage?",
+     "t": "Decide what a win looks like",
+     "hint": "People who come, sign-ups or news coverage",
      "d": 42
     },
     {
-     "t": "Identify and confirm target audience",
-     "hint": "Who specifically are we trying to reach?",
+     "t": "Decide who it's for",
      "d": 42
     },
     {
-     "t": "Select and finalize topic / policy issue",
+     "t": "Pick the issue",
      "d": 42
     },
     {
-     "t": "Confirm speaker or teacher",
-     "hint": "Get bio, headshot, and talking point preferences",
+     "t": "Confirm the speaker",
+     "hint": "Get a bio, a photo and what they'd like to cover",
      "d": 35
     },
     {
-     "t": "Choose event format",
-     "hint": "Town hall, lunch & learn, panel, etc.",
+     "t": "Pick the kind of event",
+     "hint": "Town hall, lunch and learn, panel",
      "d": 42
     },
     {
-     "t": "Set date, time, and duration",
+     "t": "Set the date, start and end time",
      "d": 42
     },
     {
-     "t": "Establish RSVP / attendance target",
+     "t": "Set a goal for how many people come",
      "d": 35
     },
     {
-     "t": "Check with compliance before inviting an official or candidate",
+     "t": "Check with compliance before you invite an official or candidate",
      "d": 42,
      "if": "officials"
     },
     {
-     "t": "Set the rules for minors: guardians, permission forms, supervision",
+     "t": "Set the rules for anyone under 18: guardians, forms, supervision",
      "d": 28,
      "if": "minors"
     }
    ]
   },
   {
-   "name": "Logistics and Venue",
+   "name": "Venue",
    "items": [
     {
-     "t": "Book venue and confirm capacity",
+     "t": "Book the venue and check how many it holds",
      "d": 35
     },
     {
-     "t": "Arrange A/V: microphone, projector, screen",
+     "t": "Arrange a microphone, projector and screen",
      "d": 21
     },
     {
-     "t": "Confirm parking / transit options for attendees",
+     "t": "Tell guests where to park or which bus to take",
      "d": 14
     },
     {
-     "t": "Plan seating arrangement and flow",
+     "t": "Plan where people sit and how they move around",
      "d": 7
     },
     {
-     "t": "Order food/beverages if applicable",
+     "t": "Order food and drinks",
      "d": 10,
      "if": "food"
     },
@@ -98,7 +97,7 @@
      "d": 3
     },
     {
-     "t": "Prepare AFP materials: fact sheets, sign-up cards, brochures",
+     "t": "Pack AFP fact sheets, sign-up cards and brochures",
      "d": 7
     },
     {
@@ -112,94 +111,94 @@
      "if": "outdoor"
     },
     {
-     "t": "Run the event security assessment",
+     "t": "Do the event security questions",
      "d": 14
     },
     {
-     "t": "Order a first aid kit and check who is trained to use it",
+     "t": "Get a first aid kit and find out who is trained",
      "d": 14
     }
    ]
   },
   {
-   "name": "Promotion and Outreach",
+   "name": "Invite",
    "items": [
     {
-     "t": "Create event flyer (print and digital)",
+     "t": "Make a flyer to print and post",
      "d": 28
     },
     {
-     "t": "Send email invite to list 2 to 3 weeks out",
+     "t": "Email the invitation",
      "d": 21
     },
     {
-     "t": "Post on AFP social media channels",
+     "t": "Post on AFP social media",
      "d": 21
     },
     {
-     "t": "Send reminder email 3 days before",
+     "t": "Email a reminder",
      "d": 3
     },
     {
-     "t": "Send day-of reminder text / email",
+     "t": "Send a same-day text or email",
      "d": 0
     },
     {
-     "t": "Contact local media / press if applicable",
+     "t": "Contact local press, if it fits",
      "d": 10
     },
     {
-     "t": "Reach out to partner organizations for co-promotion",
+     "t": "Ask partner groups to spread the word",
      "d": 28
     },
     {
-     "t": "Decide who may speak to the press and tell the team",
+     "t": "Decide who may talk to the press and tell the team",
      "d": 14,
      "if": "media"
     }
    ]
   },
   {
-   "name": "Day-of Execution",
+   "name": "Event day",
    "items": [
     {
-     "t": "Arrive 60 min early for setup",
+     "t": "Arrive an hour early to set up",
      "d": 0
     },
     {
-     "t": "Test all A/V equipment",
+     "t": "Test the microphone, projector and screen",
      "d": 0
     },
     {
-     "t": "Brief volunteer team on roles and flow",
+     "t": "Tell volunteers their jobs",
      "d": 0
     },
     {
-     "t": "Set up sign-in table with RSVP list",
+     "t": "Set up the sign-in table with the RSVP list",
      "d": 0
     },
     {
-     "t": "Greet and check in attendees at the door",
+     "t": "Greet people and sign them in",
      "d": 0
     },
     {
-     "t": "Introduce speaker and manage Q&A",
+     "t": "Introduce the speaker and run questions",
      "d": 0
     },
     {
-     "t": "Collect sign-up cards / contact info from attendees",
+     "t": "Collect sign-up cards",
      "d": 0
     },
     {
-     "t": "Photograph event for social media",
+     "t": "Take photos for social media",
      "d": 0
     },
     {
-     "t": "Walk the exits and show every volunteer the meeting point",
+     "t": "Show every volunteer the exits and the meeting point",
      "d": 0
     },
     {
-     "t": "Make the weather call at the agreed time",
+     "t": "Decide on the weather at the agreed time",
      "d": 0,
      "if": "outdoor"
     },
@@ -211,34 +210,34 @@
    ]
   },
   {
-   "name": "Post-Event Follow-Up",
+   "name": "Follow up",
    "items": [
     {
-     "t": "Send thank-you email within 24 hours",
+     "t": "Send thank-you emails",
      "d": -1
     },
     {
-     "t": "Enter new contacts into i360 within 48 hours",
+     "t": "Enter new contacts in i360",
      "d": -2
     },
     {
-     "t": "Tag high-priority leads for personal outreach",
+     "t": "Mark who needs a personal call",
      "d": -2
     },
     {
-     "t": "Post event recap on social media with photos",
+     "t": "Post a recap with photos",
      "d": -2
     },
     {
-     "t": "Log event stats in AFP reporting system",
+     "t": "Log the results in AFP's reporting system",
      "d": -3
     },
     {
-     "t": "Send follow-up resource / one-pager to attendees",
+     "t": "Email guests a one-pager",
      "d": -3
     },
     {
-     "t": "Schedule next event or touchpoint with top leads",
+     "t": "Set the next event or call with your strongest contacts",
      "d": -7
     }
    ]

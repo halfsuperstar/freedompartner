@@ -1,0 +1,7 @@
+{
+  "name": "freedom-partner",
+  "private": true,
+  "type": "module",
+  "scripts": { "check": "node scripts/check.mjs" },
+  "devDependencies": { "jsdom": "^31.3.0" }
+}

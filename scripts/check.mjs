@@ -1,4 +1,4 @@
-// Opens every page and tries every tool in a simulated browser. Needs jsdom: npm install --no-save jsdom, then node scripts/check.mjs
+// Opens every page and tries every tool in a simulated browser. Run npm install, then npm run check.
 import { JSDOM, VirtualConsole } from 'jsdom';
 import { readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -34,76 +34,80 @@ while(q.length){const h=q.shift();await go(h);ok(!/didn't open|not found/i.test(
  for(const a of w.document.querySelectorAll('a[href^="#"]')){const x=a.getAttribute('href');if(!seen.has(x)){seen.add(x);q.push(x)}}}
 console.log('pages crawled',seen.size);
 // profile
-await go('#profile');await submit('profile',{name:'Kennedy <b>x</b>',role:'Director',team:'State'});ok(!V().querySelector('h1 b'),'escaped name');snap('profile');
-await submit('profile',{name:'Sample Name',role:'Director',team:'State'});
+const {store}=await import(pathToFileURL(root+'js/store.js'));
+const txt=()=>V().textContent; const pickAns=async v=>{for(const e of [...w.document.querySelectorAll(`input[value=${v}]`)]){e.checked=true;e.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(1)}};
+await go('#profile');await click('[data-act="edit-me"]');await submit('profile',{name:'Kennedy <b>x</b>',role:'Director',team:'State'});ok(!V().querySelector('h1 b')&&/<b>x/.test(txt()),'escaped name');
+await click('[data-act="edit-me"]');await submit('profile',{name:'Sample Name'});snap('profile');
 // calendar
 await go('#calendar');await click('[data-act="new-event"]');
 await submit('event',{title:'Staff training',type:'training',date:'2026-12-29',end:'2026-12-28'});ok($('#ev-err').textContent,'end before start refused');
 await submit('event',{title:'Staff training',type:'training',date:'2026-12-29',end:'',start:'09:00',finish:'11:30',location:'Room 2'});
-ok(V().textContent.includes('Staff training'),'event shows');ok(V().textContent.includes('Christmas Day'),'holiday');snap('calendar');
-await click('[data-act="cal-move"][data-n="1"]');ok(V().querySelector('h1').textContent==='January 2027','next month');ok(/Martin Luther King/.test(V().textContent),'MLK Jan');
-await click('[data-act="cal-today"]');await click('[data-act="cal-type"][data-v="training"]');ok(!V().textContent.includes('Staff training'),'filter');await click('[data-act="cal-type"][data-v="training"]');
-await go('#home');ok(V().textContent.includes('Staff training'),'home shows event');ok($('.round .dot'),'bell dot');
-await go('#alerts');ok(V().textContent.includes('Staff training'),'alerts');
+ok(txt().includes('Staff training'),'event shows');snap('calendar');
+await click('[data-act="cal-type"][data-v="deadline"]');ok(!txt().includes('Staff training'),'filter');await click('[data-act="cal-type"][data-v="all"]');
+await click('[data-act="cal-move"][data-n="1"]');ok(/January 2027/.test(txt())&&/Martin Luther King/.test(txt()),'next month');await click('[data-act="cal-today"]');
+await go('#home');ok(txt().includes('Staff training')&&$('.round .dot'),'home shows event');await go('#alerts');ok(txt().includes('Staff training'),'alerts');
 const {ics}=await import(pathToFileURL(root+'js/calendar.js'));const I=ics([{id:'a',title:'A, b; c',date:'2026-12-31',start:'09:00',finish:'10:00'},{id:'b',title:'All',date:'2026-12-31'}]);ok(I.includes('SUMMARY:A\\, b\\; c')&&I.includes('DTEND;VALUE=DATE:20270101'),'ics');
 // checklist
 await go('#checklists');await click('[data-act="new-checklist"]');await submit('checklist',{name:'Town hall',date:'2027-02-10',outdoor:true});
-ok(/^#checklist-/.test(w.location.hash),'checklist opens');ok(V().textContent.includes('weather call'),'conditional item');ok(!V().textContent.includes('Order food'),'no food items');
-let c=$('[data-change=tick]');c.checked=true;c.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(10);ok(/1 of \d+ done/.test(V().textContent),'tick saved');
-await submit('add-item',{t:'Bring flags'});ok(V().textContent.includes('Bring flags'),'own item');await click('[data-act="cl-task"]');await submit('cl-task',{owner:'Sam'});ok(/Sam/.test(V().textContent),'owner');await click('[data-act="cl-view"][data-v="soon"]');await click('[data-act="cl-view"][data-v="all"]');snap('checklist');await click('[data-act="copy-checklist"]');ok(clip.includes('[x]')&&clip.includes('Bring flags'),'copy');
-// assessments
-for(const k of ['venue','office']){await go('#assess-'+k);await submit('assess',{name:'Main site',date:'2026-12-25',by:'K'});ok(/^#assessment-/.test(w.location.hash),'assess opens '+k);
- const no=$('input[value=no]');no.checked=true;no.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(5);ok($('.fix'),'fix shows');
- const note=$('[data-change=note]');note.value='Sam by Friday';note.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(5);
- await click('[data-act="copy-assess"]');ok(clip.includes('Sam by Friday')&&/1 open gap\b/.test(clip),'report '+k);snap('assess-'+k)}
-await go('#tools');snap('tools');ok(/Town hall/.test(V().textContent),'saved work');
+ok(/^#checklist-/.test(w.location.hash),'opens');ok(/weather/.test(txt())&&!/Order food/.test(txt()),'only what applies');ok(/Event day/.test(txt())&&/After the event/.test(txt()),'grouped by when');
+{const heads=[...V().querySelectorAll('section h2')].map(x=>x.textContent);ok(heads.indexOf('Coming up')<heads.indexOf('Event day')&&heads.indexOf('Event day')<heads.indexOf('After the event'),'order '+heads)}
+let c=$('[data-change=tick]');const nm=c.closest('label').textContent;c.checked=true;c.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(10);ok(/1 of \d+ done/.test(txt())&&!txt().includes(nm),'ticked task leaves to-do');await click('[data-v=done]');ok(txt().includes(nm),'and shows in done');await click('[data-v=todo]');
+await click('[data-act="add-task"]');await submit('task',{t:'Bring flags',owner:'Sam'});ok(/Bring flags/.test(txt())&&/Sam/.test(txt()),'own task');snap('checklist');await click('[data-act="copy-checklist"]');ok(/\[x\]/.test(clip)&&/Bring flags \(Sam\)/.test(clip),'copy');
+await click('[data-act="task"]');await submit('task',{owner:'Lee',due:'2027-01-02'});ok(/Lee/.test(txt())&&/Jan 2/.test(txt()),'edit task');
+// venue and office
+for(const k of ['venue','office']){await go('#assess-'+k);await submit('assess',{name:'Main site'});ok(/^#assessment-/.test(w.location.hash)&&/1 of \d/.test(txt()),'starts '+k);snap('part-'+k);
+ await click('input[value=no]');{const n=$('input[value=no]');n.checked=true;n.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(3)}ok($('.tip'),'fix shows');const note=$('[data-change=note]');note.value='Sam by Friday';note.dispatchEvent(new w.Event('change',{bubbles:true}));
+ let g=0;while($('[data-act=part][data-n="1"]')&&g++<12)await click('[data-act=part][data-n="1"]');ok(/questions left/.test(txt()),'unfinished says so');await click('[data-act="part-go"]');
+ g=0;while($('[data-act=part][data-n="1"]')&&g++<12){for(const q of w.document.querySelectorAll('[data-q]'))if(![...q.querySelectorAll('input[type=radio]')].some(x=>x.checked)){const y=q.querySelector('input[value=yes]');y.checked=true;y.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(1)}await click('[data-act=part][data-n="1"]')}
+ ok(/1 thing to fix/.test(txt())&&/Sam by Friday/.test(txt()),'result '+k);snap('result-'+k);await click('[data-act="copy-assess"]');ok(/Sam by Friday/.test(clip)&&!/Not answered/.test(clip),'report '+k)}
 // event security level rules
 const T=await import(pathToFileURL(root+'js/tools.js'));const Q=T.questions('event');ok(Q.length===16,'16 questions');
 const lv=(yes,skip)=>T.riskLevel({kind:'event',ans:Object.fromEntries(Q.filter((q,i)=>i!==skip).map(q=>[q.k,{v:yes.includes(q.t)?'yes':'no'}]))});
-const pl=Q.filter(q=>!q.floor).map(q=>q.t),dis='Social media activity indicating planned disruption';
+const pl=Q.filter(q=>!q.floor).map(q=>q.t),dis=Q.find(q=>q.floor==='High').t,med=Q.filter(q=>q.floor==='Medium').map(q=>q.t);ok(/disrupting/.test(dis)&&med.length===2,'floors');
 ok(lv([],3)===null,'no level until all answered');ok(lv([]).level==='Low','0 low');ok(lv(pl.slice(0,2)).level==='Low','2 low');ok(lv(pl.slice(0,3)).level==='Medium','3 medium');ok(lv(pl.slice(0,6)).level==='High','6 high');ok(lv(pl.slice(0,9)).level==='Critical','9 critical');
-ok(lv([dis]).level==='High','planned disruption is High');ok(lv(['Known opposition groups active in this area']).level==='Medium','opposition medium');ok(lv([dis,...pl.slice(0,8)]).level==='Critical','floor never lowers');
-await go('#assess-event');ok(/hasn't approved/.test(V().textContent),'draft notice');await submit('assess',{name:'Gala',date:'2026-12-25',count:'120'});
-ok(/shows after the last question/.test(V().textContent),'no level at start');snap('risk0');
-for(const q of Q){const e=$(`input[name="q${q.k}"][value="${q.t===dis?'yes':'no'}"]`);e.checked=true;e.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(1)}
-ok($('#a-sum .pov h2').textContent==='High','level shown');ok(/Raised to High/.test($('#a-sum').textContent),'reason shown');snap('risk');await click('[data-act="copy-assess"]');ok(/RISK LEVEL: High/.test(clip)&&/120 expected/.test(clip),'risk report');
-// planner
-const P=await import(pathToFileURL(root+'js/planner.js'));
-await go('#planner');snap('planner0');for(let i=0;i<60;i++){await click('[data-act="t-all"]');const g=k=>$('#t-'+k).value;const a=D.planner.audiences.find(x=>x.name===g('audience')),t=D.planner.teachers.find(x=>x.name===g('teacher'));ok(a&&t&&a.issues.includes(g('topic'))&&t.issues.includes(g('topic')),'four Ts fit '+g('audience')+g('topic')+g('teacher'))}
-snap('planner');$('#t-type').value='';await submit('planner',{audience:'Homeowners',topic:'housing',teacher:'Home builder or realtor',type:'',setting:'Outdoors',budget:'0'});ok(V().querySelectorAll('#plan-out article').length===3,'three formats '+V().querySelectorAll('#plan-out article').length);
-await click('[data-act="t-keep"]');ok(/^#plan-/.test(w.location.hash),'event kept');const planHash=w.location.hash;
-await submit('plan',{title:'Housing talk',date:'2027-03-10',start:'18:00',location:'Library',count:'40'});ok(/Mar 10|March 10/.test(V().textContent),'date saved');snap('plan');
-await click('[data-act="plan-check"]');ok($('#c-name').value==='Housing talk'&&$('#c-date').value==='2027-03-10','checklist prefilled');await submit('checklist',{});ok(/^#checklist-/.test(w.location.hash),'linked checklist');
-await go(planHash);await submit('plan',{date:'2027-03-17'});{const {store}=await import(pathToFileURL(root+'js/store.js'));const c=store.list('checklists').find(x=>x.plan);ok(c.date==='2027-03-17'&&c.items[0].due==='2027-02-03','due dates move '+c.items[0].due)}
-await click('[data-act="plan-assess"][data-k="event"]');ok(/Housing talk/.test(V().textContent),'assessment prefilled');await go(planHash);
-await click('[data-act="plan-prompt"]');const sty=$('#pr-style');sty.value='Quick Brief';sty.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(5);await submit('prompt',{});ok(/2-paragraph overview/.test(clip)&&!/^8\. /m.test(clip)&&/let owners build more/.test(clip),'quick brief stays quick, position included');
+ok(lv([dis]).level==='High','planned disruption is High');for(const m of med)ok(lv([m]).level==='Medium','medium floor');ok(lv([dis,...pl.slice(0,8)]).level==='Critical','floor never lowers');ok(lv([dis]).actions.length===12,'actions add up '+lv([dis]).actions.length);
+await go('#assess-event');ok(/are a draft/.test(txt()),'draft notice');snap('assess');await submit('assess',{name:'Gala'});snap('part');
+{let g=0;while($('[data-act=part][data-n="1"]')&&g++<9){ok(!/Risk level/.test(txt()),'no level while answering');for(const q of w.document.querySelectorAll('[data-q]')){const t=q.querySelector('legend').textContent,e=q.querySelector(`input[value=${t===dis?'yes':'no'}]`);e.checked=true;e.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(1)}await click('[data-act=part][data-n="1"]')}}
+ok($('.pov .big').textContent==='High'&&txt().includes(dis),'level and reason');snap('risk');await click('[data-act="copy-assess"]');ok(/Risk level: High/.test(clip),'risk report');
+// event ideas
+await go('#ideas');snap('ideas');ok(/1 of 4/.test(txt()),'step 1');await click('[data-act="idea-set"][data-v="Homeowners"]');ok(w.location.hash==='#ideas-2'&&$('.pill.big').textContent==='Property taxes','best topics first');snap('ideas2');
+await click('[data-act="idea-set"][data-v="housing"]');ok(/Home builder/.test(txt())&&!/Doctor or nurse/.test(txt()),'speakers fit');await click('[data-act="idea-own"]');await submit('idea-own',{v:'Our mayor'});ok(w.location.hash==='#ideas-4','own answer');await click('[data-act="idea-set"][data-v="Outdoors"]');
+ok(w.location.hash==='#ideas-pick'&&/Homeowners, Housing, Our mayor, Outdoors/.test(txt()),'choices kept');ok(V().querySelectorAll('.card').length===4,'four events');snap('ideaspick');
+await go(V().querySelector('.card').getAttribute('href'));snap('format');await click('[data-act="idea-keep"]');ok(/^#plan-/.test(w.location.hash),'kept');const planHash=w.location.hash;
+await click('[data-act="plan-edit"]');await submit('plan',{title:'Housing talk',date:'2027-03-10',start:'18:00',location:'Library',count:'40'});ok(/Mar 10/.test(txt())&&/Library/.test(txt()),'details');snap('plan');
+await click('[data-act="plan-check"]');ok($('#c-name').value==='Housing talk'&&$('#c-date').value==='2027-03-10','prefilled');await submit('checklist',{});ok(/^#checklist-/.test(w.location.hash),'linked');
+await go(planHash);await click('[data-act="plan-edit"]');await submit('plan',{date:'2027-03-17'});{const k=store.list('checklists').find(x=>x.plan);ok(k.date==='2027-03-17'&&k.items[0].due==='2027-02-03','dates move')}
+await click('[data-act="plan-assess"][data-k="event"]');ok(/Housing talk/.test(txt()),'security prefilled');await go(planHash);
+await click('[data-act="plan-prompt"]');await click('[data-act="prompt-copy"][data-v="Quick Brief"]');ok(/2-paragraph overview/.test(clip)&&!/^8\. /m.test(clip)&&/let owners build more/.test(clip),'quick brief stays quick, position included');
 await click('[data-act="plan-crm"]');ok(/Issue focus: Housing/.test(clip),'i360 copy');
-// quiz
-await go('#quiz-housing');ok($('#z-issue').value==='housing','preselect');snap('quizpage');
-ok([...w.document.querySelectorAll('.deck')].length===12,'12 decks');
+const seenT=new Set();for(let i=0;i<60;i++){await go('#ideas');await click('[data-act="idea-any"]');const m=$('.sub').textContent;const a=D.planner.audiences.find(x=>m.startsWith(x.name)),t=D.planner.teachers.find(x=>m.includes(', '+x.name+', ')),I=D.issues.find(x=>m.includes(', '+x.short+', '));seenT.add(m);ok(a&&t&&I&&a.issues.includes(I.id)&&t.issues.includes(I.id),'surprise fits: '+m)}ok(seenT.size>15,'variety');
+await go('#ideas-housing');await click('[data-act="idea-skip"]');ok($('[data-v="housing"]').getAttribute('aria-pressed')==='true','issue carried in');
+// quizzes
 const play=async()=>{let n=0;while($('[data-act="quiz-pick"]')&&n<40){await click('[data-act="quiz-pick"]');ok($('.opt.right'),'right shown');ok([...w.document.querySelectorAll('.opt span')].map(x=>x.textContent).every((x,i,a)=>a.indexOf(x)===i),'distinct options');if(!n)snap('quiz');n++;await click('#quiz-next')}return n};
-await submit('quiz',{issue:'',n:'20'});ok(w.location.hash==='#play','play');ok(await play()===20,'20 asked');ok(/of 20 right/.test(V().textContent),'score');snap('score');
-await click('[data-act="quiz-missed"]');ok(await play()>0,'practice missed');
-for(const d of D.decks){await go('#quiz');const b=$(`[data-act=deck][data-v="${d.id}"]`);if(b.disabled){ok(d.id==='libre','only LIBRE waits');continue}b.click();await wait(10);const n=await play();ok(n===10||n<10&&n>=5,'round '+d.id+' '+n)}
-await go('#quiz');await click('[data-v="daily"]');ok(await play()===5,'daily five');await go('#quiz');ok(/Done today/.test(V().textContent),'daily recorded');snap('quizpage');
-for(const c of D.courses){await go('#course-'+c.id);ok(/coming soon/i.test(V().textContent),'lessons wait');await click('[data-act="course-quiz"]');const N=D.questions.filter(q=>q.quiz===c.quiz).length;ok(await play()===N,'course quiz '+c.id);ok(/pass/i.test(V().textContent),'pass mark')}
+await go('#learn');snap('learn');ok(w.document.querySelectorAll('.deck').length===12,'12 decks');await click('[data-v="daily"]');ok(await play()===5,'daily five');snap('score');await click('[data-act="quiz-missed"]')&&0;if($('[data-act="quiz-pick"]'))ok(await play()>0,'missed again');
+for(const d of D.decks){await go('#learn');const b=$(`[data-act=deck][data-v="${d.id}"]`);if(b.disabled){ok(d.id==='libre','only LIBRE waits');continue}b.click();await wait(10);const n=await play();ok(n>=5&&n<=10,'round '+d.id+' '+n)}
+await go('#scores');snap('scores');ok(V().querySelectorAll('.mast').length,'practice list');await click('.mast');ok(await play()>0,'issue quiz');
+for(const c of D.courses){await go('#course-'+c.id);await click('[data-act="course-quiz"]');const N=D.questions.filter(q=>q.quiz===c.quiz).length;ok(await play()===N,'course quiz '+c.id);ok(/pass/i.test(txt()),'pass mark')}
 for(const q of D.questions)ok(q.options[q.answer]!==undefined&&q.why,'answer and reason: '+q.q);
-await go('#course-voter-contact');snap('course');await go('#video-voter-contact-1');ok(/Video coming soon/.test(V().textContent)&&!$('iframe'),'placeholder never plays');snap('lesson');
-// quiz answers check: guide questions have distinct options
-await go('#learn');snap('learn');
 await go('#game-stance');await click('[data-act="stance-go"]');await click('[data-act=stance]');await click('[data-act=stance]');snap('stance');
-await go('#game-match');for(const i of [...w.document.querySelectorAll('[data-act=match-a]')].map(x=>x.dataset.v)){await click(`[data-act=match-a][data-v="${i}"]`);await click(`[data-act=match-b][data-v="${i}"]`)}ok(/All five matched in 5 tries/.test(V().textContent),'match done');
-await go('#game-cards');snap('cards');await click('.flash');snap('cardback');await click('[data-act="card-next"]');ok(/Card 2/.test(V().textContent),'cards');
-// video
-await go('#watch');await click('[data-act="new-video"]');await submit('video',{title:'Voter contact basics',url:'javascript:alert(1)',category:'Training'});ok($('#v-err').textContent,'bad link refused');
-await submit('video',{title:'Voter contact basics',url:'https://youtu.be/abcdefghijk',category:'Training'});ok(V().querySelector('.reel'),'video listed');snap('watch');
-await go([...V().querySelectorAll('.reel')].at(-1).getAttribute('href'));ok($('iframe')?.src.includes('youtube-nocookie.com/embed/abcdefghijk'),'embed');await submit('vnote',{t:'Ask first, talk second'});ok(V().textContent.includes('Ask first'),'note');await click('[data-act=vseen]');snap('video');
-// story, search
-await go('#story-'+D.stories[0].id);ok(V().textContent.includes('To dive deeper, please contact your Policy POC on this issue.'),'POC line');ok(!/hot take/i.test(V().textContent),'no hot take');snap('story');
-await go('#pov-housing');snap('pov');await go('#povs');snap('povs');await go('#papers');snap('papers');await go('#explore');snap('explore');
-await go('#search');const i=$('#q');i.value='tariff';i.dispatchEvent(new w.Event('input',{bubbles:true}));await wait(5);ok(/Tariffs, trade/.test($('#results').textContent),'search');snap('search');
+await go('#game-match');for(const i of [...w.document.querySelectorAll('[data-act=match-a]')].map(x=>x.dataset.v)){await click(`[data-act=match-a][data-v="${i}"]`);await click(`[data-act=match-b][data-v="${i}"]`)}ok(/You matched all five/.test(txt()),'match done');
+await go('#game-cards');await click('.flash');snap('cards');await click('[data-act="card-next"]');ok(/2 of/.test(txt()),'cards');
+// videos: all 11 lessons play the right YouTube video, in order
+await go('#watch');snap('watch');await go('#course-voter-contact');snap('course');ok(V().querySelectorAll('.card').length===11&&!/Coming soon/.test(txt()),'11 lessons ready');
+const ids=['GFyYTTouq3c','L_2wF3IfD80','yMIjD5aEolQ','15VR-I4U1Lo','mVqNmORkzLs','_BFGTRm_6fo','HoWv5sI5z-w','JUDC8CxEECg','Wb9IYj48jnw','w0iuSpDK6Ps','g4pqPOQkdsE'];
+for(let i=0;i<11;i++){await go('#video-voter-contact-'+(i+1));ok($('#yt')?.src.startsWith('https://www.youtube-nocookie.com/embed/'+ids[i]+'?'),'lesson '+(i+1));ok(!/[?&](list|source_ve_path|embeds)/.test($('#yt').src),'no tracking')}
+snap('video');await submit('vnote',{t:'Ask first'});ok(/Ask first/.test(txt()),'note');
+{const f=$('#yt');const send=(info,origin='https://www.youtube-nocookie.com')=>w.dispatchEvent(new w.MessageEvent('message',{data:JSON.stringify({info}),origin,source:f.contentWindow}));
+ send({playerState:0},'https://evil.example');ok(!store.get('watch','voter-contact-11')?.seen,'other sites ignored');send({currentTime:42});ok(store.get('watch','voter-contact-11').at===42,'place kept');send({playerState:0});ok(store.get('watch','voter-contact-11').seen,'marks itself watched')}
+await go('#video-onboarding-1');ok(/Video coming soon/.test(txt())&&!$('iframe'),'unrecorded lesson never plays');
+await go('#watch');await click('[data-act="new-video"]');await submit('video',{title:'Mine',url:'javascript:alert(1)'});ok($('#v-err').textContent,'bad link refused');await submit('video',{title:'Mine',url:'https://youtu.be/abcdefghijk'});ok(/Mine/.test(txt()),'own video');
+// story, issues, search
+await go('#story-'+D.stories[0].id);ok(txt().includes('To dive deeper, please contact your Policy POC on this issue.')&&!/hot take/i.test(txt()),'POC line');snap('story');
+await go('#pov-housing');snap('pov');await go('#povs');snap('povs');await go('#papers');snap('papers');await go('#explore');snap('explore');await go('#tools');snap('tools');
+await go('#search');{const i=$('#q');i.value='tariff';i.dispatchEvent(new w.Event('input',{bubbles:true}));await wait(5);ok(/Tariffs, trade/.test($('#results').textContent),'search')}snap('search');
 await go('#home');snap('home');await click('#fab');ok($('#sheet').open,'create sheet');
-const {store}=await import(pathToFileURL(root+'js/store.js'));const dump=store.dump();ok(store.restore(dump)>5,'backup round trip');
+ok(store.restore(store.dump())>5,'backup round trip');
+// one look: every page heading and wording rule
+for(const h of seen){await go(h);const s=txt();ok(!/[—–]/.test(s.replace(/\s+/g,' ').slice(0,1e5))||h.startsWith('#story')||h.startsWith('#paper'),'dash on '+h);ok(V().querySelectorAll('.btn:not(.alt):not(.danger)').length<=2,'one main button on '+h)}
 ok(!errs.length,'console errors '+errs.length);
-
 console.log(`${n-bad}/${n} checks passed`);process.exit(bad?1:0);

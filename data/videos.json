@@ -4,85 +4,85 @@
    "id": "voter-contact",
    "title": "Voter Contact",
    "category": "Field Skills",
-   "about": "Equip yourself with the skills and knowledge to make a real impact through voter contact, canvassing, phone banking, storytelling, and i360 data tracking.",
+   "about": "Learn to knock on doors, make calls, tell your story and log it in i360.",
    "quiz": "voter-contact-check",
    "lessons": [
     {
      "id": "voter-contact-1",
      "title": "Overview",
      "length": "1:25",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=GFyYTTouq3c",
+     "image": "images/videos/GFyYTTouq3c.jpg"
     },
     {
      "id": "voter-contact-2",
      "title": "Introduction to Voter Contact",
      "length": "5:50",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=L_2wF3IfD80",
+     "image": "images/videos/L_2wF3IfD80.jpg"
     },
     {
      "id": "voter-contact-3",
      "title": "The Power of a Conversation",
      "length": "3:33",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=yMIjD5aEolQ",
+     "image": "images/videos/yMIjD5aEolQ.jpg"
     },
     {
      "id": "voter-contact-4",
      "title": "Canvassing 101",
      "length": "6:21",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=15VR-I4U1Lo",
+     "image": "images/videos/15VR-I4U1Lo.jpg"
     },
     {
      "id": "voter-contact-5",
      "title": "Phone Banking 101",
      "length": "5:06",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=mVqNmORkzLs",
+     "image": "images/videos/mVqNmORkzLs.jpg"
     },
     {
      "id": "voter-contact-6",
-     "title": "Safety, Self-Care & Professionalism",
+     "title": "Safety, Self-Care and Professionalism",
      "length": "5:27",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=_BFGTRm_6fo",
+     "image": "images/videos/_BFGTRm_6fo.jpg"
     },
     {
      "id": "voter-contact-7",
      "title": "Storytelling and Motivating Others",
      "length": "4:08",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=HoWv5sI5z-w",
+     "image": "images/videos/HoWv5sI5z-w.jpg"
     },
     {
      "id": "voter-contact-8",
      "title": "Capturing Every Win with i360",
      "length": "8:50",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=JUDC8CxEECg",
+     "image": "images/videos/JUDC8CxEECg.jpg"
     },
     {
      "id": "voter-contact-9",
-     "title": "DATA, Debrief, and Follow Up",
+     "title": "Data, Debrief, and Follow Up",
      "length": "2:04",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=Wb9IYj48jnw",
+     "image": "images/videos/Wb9IYj48jnw.jpg"
     },
     {
      "id": "voter-contact-10",
      "title": "Real-World Scenarios",
      "length": "5:58",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=w0iuSpDK6Ps",
+     "image": "images/videos/w0iuSpDK6Ps.jpg"
     },
     {
      "id": "voter-contact-11",
      "title": "You Did It!",
      "length": "1:52",
-     "url": null,
-     "waiting": "move"
+     "url": "https://www.youtube.com/watch?v=g4pqPOQkdsE",
+     "image": "images/videos/g4pqPOQkdsE.jpg"
     }
    ]
   },
@@ -90,66 +90,59 @@
    "id": "onboarding",
    "title": "AFP Onboarding Essentials",
    "category": "Onboarding",
-   "about": "Everything new staff need to know about AFP's mission, values, and operations.",
+   "about": "What new staff need to know about our mission, our values and how we work.",
    "quiz": "onboarding-check",
    "lessons": [
     {
      "id": "onboarding-1",
      "title": "Welcome to AFP",
-     "length": "8:00",
-     "url": null,
-     "waiting": "record"
+     "length": "",
+     "url": null
     },
     {
      "id": "onboarding-2",
      "title": "Our Core Values",
-     "length": "10:00",
-     "url": null,
-     "waiting": "record"
+     "length": "",
+     "url": null
     },
     {
      "id": "onboarding-3",
-     "title": "Tools & Systems Overview",
-     "length": "12:00",
-     "url": null,
-     "waiting": "record"
+     "title": "Tools and Systems Overview",
+     "length": "",
+     "url": null
     },
     {
      "id": "onboarding-4",
      "title": "Field Operations Basics",
-     "length": "9:00",
-     "url": null,
-     "waiting": "record"
+     "length": "",
+     "url": null
     }
    ]
   },
   {
    "id": "economics-101",
-   "title": "Policy Literacy: Economics 101",
+   "title": "Economics 101",
    "category": "Policy",
-   "about": "A foundational course on free-market principles and how to discuss them confidently.",
+   "about": "How free markets work, and how to talk about them.",
    "quiz": "economics-check",
    "lessons": [
     {
      "id": "economics-101-1",
      "title": "Free Markets Explained",
-     "length": "12:00",
-     "url": null,
-     "waiting": "record"
+     "length": "",
+     "url": null
     },
     {
      "id": "economics-101-2",
-     "title": "Regulatory Burden & Its Impact",
-     "length": "14:00",
-     "url": null,
-     "waiting": "record"
+     "title": "Regulatory Burden and Its Impact",
+     "length": "",
+     "url": null
     },
     {
      "id": "economics-101-3",
      "title": "Talking Points in the Field",
-     "length": "11:00",
-     "url": null,
-     "waiting": "record"
+     "length": "",
+     "url": null
     }
    ]
   }

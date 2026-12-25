@@ -29,15 +29,18 @@ export const shortName = id => issue(id)?.short || issueName(id);
 
 // Building blocks from the template.
 export const initials = s => String(s || '?').replace(/[^A-Za-z ]/g, '').split(' ').filter(Boolean).slice(0, 2).map(w => w[0].toUpperCase()).join('') || '?';
-export const search = (q = '', ph = 'Search the hub', id = 'q') => `<label class="search">${icon('search')}<span class="vh">${esc(ph)}</span><input id="${id}" type="search" value="${esc(q)}" placeholder="${esc(ph)}" autocomplete="off"></label>`;
+export const search = (q = '', ph = 'Search', id = 'q') => `<label class="search">${icon('search')}<span class="vh">${esc(ph)}</span><input id="${id}" type="search" value="${esc(q)}" placeholder="${esc(ph)}" autocomplete="off"></label>`;
 export const card = c => `<a class="card" href="${c.href}"${c.ext ? ' target="_blank" rel="noopener"' : ''}><div class="pic">${cover(c.cover)}${c.tag ? `<b>${esc(c.tag)}</b>` : ''}</div><div class="body"><p class="meta">${(c.meta || []).filter(Boolean).map(m => `<span>${esc(m)}</span>`).join('')}</p><h3>${esc(c.title)}</h3>${c.src ? `<p class="src"><i aria-hidden="true">${esc(initials(c.src))}</i>${esc(c.src)}</p>` : ''}</div></a>`;
 export const hero = (c, tag = 'h2') => `${c.href ? `<a class="hero" href="${c.href}">` : '<div class="hero">'}${cover(c.cover)}${c.tag ? `<span class="tag">${esc(c.tag)}</span>` : ''}<p class="by">${esc(c.by || '')}</p><${tag}>${esc(c.title)}</${tag}><p class="meta">${(c.meta || []).filter(Boolean).map(m => `<span>${esc(m)}</span>`).join('')}</p>${c.href ? '</a>' : '</div>'}`;
-export const head = (t, href, label = 'See All') => `<div class="head"><h2 class="t20">${esc(t)}</h2>${href ? `<a href="${href}">${label}<span class="vh"> ${esc(t)}</span></a>` : ''}</div>`;
+export const head = (t, href, big) => `<div class="head"><h2 class="${big ? 't20' : 't16'}">${esc(t)}</h2>${href ? `<a href="${href}">See All<span class="vh"> ${esc(t)}</span></a>` : ''}</div>`;
 export const pills = (list, on, act, label) => `<div class="pills" role="group" aria-label="${esc(label)}">${list.map(([v, t]) => `<button class="pill" data-act="${act}" data-v="${esc(v)}" aria-pressed="${v === on}">${esc(t)}</button>`).join('')}</div>`;
 export const item = (href, ic, title, sub, right = icon('next', 20)) => `<a class="item" href="${href}"><span class="ic">${icon(ic)}</span><div class="g"><h3>${esc(title)}</h3><p>${esc(sub)}</p></div>${right}</a>`;
 export const empty = (ic, title, text, extra = '') => `<div class="empty"><span class="ic">${icon(ic)}</span><h3 class="t16">${esc(title)}</h3><p class="sub">${esc(text)}</p>${extra}</div>`;
 export const back = (href, title, right = '') => `<div class="back"><a class="round" href="${href}" aria-label="Back">${icon('back')}</a><h1 class="t20">${esc(title)}</h1>${right}</div>`;
-export const deviceNote = what => store.shared ? '' : `<p class="note">${icon('user', 18)}<span>${esc(what)} on this device only for now. Coworkers can't see it until the hub has a shared home.</span></p>`;
+export const saved = () => store.shared ? '' : '<p class="note">Saved on this device only, for now.</p>';
+// A row that opens to show more, so a long page starts short.
+export const more = (title, html, open) => `<details class="more"${open ? ' open' : ''}><summary><h2 class="t16">${esc(title)}</h2>${icon('next', 20)}</summary><div class="s16">${html}</div></details>`;
+export const steps = (n, of) => `<div class="s8"><p class="sub">${n} of ${of}</p><div class="bar" role="progressbar" aria-label="Step" aria-valuenow="${n}" aria-valuemin="0" aria-valuemax="${of}"><i style="width:${100 * n / of}%"></i></div></div>`;
 export const poc = id => {
   const c = D.contacts[id];
   return `<p class="deeper">To dive deeper, please contact your Policy POC on this issue.${c?.name ? ` <b>${esc(c.name)}</b>${/^[^\s@<>"]+@[^\s@<>"]+$/.test(c.email || '') ? `, <a href="mailto:${esc(c.email)}">${esc(c.email)}</a>` : ''}` : ''}</p>`;

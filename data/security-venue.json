@@ -1,7 +1,7 @@
 {
  "id": "venue",
- "title": "Venue walk-through",
- "intro": "Walk the venue with this open. A \"No\" becomes an open gap with a fix.",
+ "title": "Venue check",
+ "intro": "Walk the venue with this open. Anything you answer No to goes on a list with a fix.",
  "sources": [
   {
    "title": "CISA: Protecting Patrons at Public Gathering Locations",
@@ -203,5 +203,6 @@
     }
    ]
   }
- ]
+ ],
+ "minutes": 10
 }

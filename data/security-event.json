@@ -1,165 +1,161 @@
 {
  "id": "event",
- "title": "Event security assessment",
+ "title": "Event security",
  "risk": true,
- "intro": "Sixteen questions on what could raise the risk at this event. The level appears once every question is answered.",
- "draft": "Draft scoring. AFP's security team hasn't approved these levels yet, so check the result with them before you rely on it.",
+ "minutes": 3,
+ "intro": "Answer 16 yes or no questions. You'll get a risk level and a list of what to do.",
+ "draft": "These levels are a draft. Check the result with AFP's security team before you rely on it.",
  "levels": [
   {
    "level": "Low",
    "min": 0,
-   "headline": "Proceed with standard precautions",
+   "headline": "Go ahead with normal precautions",
    "actions": [
-    "Maintain standard event check-in procedure",
-    "Brief volunteers on basic incident reporting",
-    "Ensure one staff member is designated as safety lead"
+    "Use your normal check-in",
+    "Tell volunteers how to report a problem",
+    "Name one staff member as safety lead"
    ]
   },
   {
    "level": "Medium",
    "min": 3,
-   "headline": "Elevated caution recommended",
+   "headline": "Take extra care",
    "actions": [
-    "Add a dedicated safety volunteer at main entrance",
-    "Prepare a brief security protocol doc for all staff",
-    "Identify nearest police station and emergency contacts",
-    "Use RSVP-only access if not already planned"
+    "Put a safety volunteer at the main entrance",
+    "Write a short safety plan for all staff",
+    "Find the nearest police station and save emergency numbers",
+    "Let in RSVPs only, if you don't already"
    ]
   },
   {
    "level": "High",
    "min": 6,
-   "headline": "Significant security measures required",
+   "headline": "Put strong security in place",
    "actions": [
     "Strongly consider hiring professional event security",
-    "Conduct a pre-event venue walkthrough with staff",
-    "Establish an emergency communication channel (group text)",
-    "Notify local law enforcement of the event in advance",
-    "Create and distribute a detailed incident response plan"
+    "Walk the venue with staff before the event",
+    "Set up a group text for emergencies",
+    "Tell local police about the event ahead of time",
+    "Write a detailed plan for handling incidents and share it"
    ]
   },
   {
    "level": "Critical",
    "min": 9,
-   "headline": "Do not proceed without mitigation",
+   "headline": "Don't go ahead until the risk is lower",
    "actions": [
-    "Contact AFP national security team before proceeding",
-    "Require professional armed security or law enforcement presence",
-    "Move to private, invitation-only access with ID verification",
-    "Conduct counter-surveillance sweep of venue beforehand",
-    "Prepare media response in case of incident",
-    "Consider postponing or changing venue if risk cannot be mitigated"
+    "Talk to AFP's national security team before going any further",
+    "Require professional armed security or police on site",
+    "Make it invitation only and check IDs",
+    "Have the venue checked beforehand for anyone watching it",
+    "Prepare what you'd tell the press if something happens",
+    "Consider postponing or moving it if you can't lower the risk"
    ]
   }
  ],
  "sources": [],
  "sections": [
   {
-   "name": "VIP / High-Profile Attendance",
-   "about": "Speakers, officials, or guests who may attract elevated attention",
+   "name": "Who's coming",
    "q": [
     {
-     "t": "Elected official or candidate attending",
-     "hint": "Local, state, or federal level",
+     "t": "Will an elected official or candidate be there?",
+     "hint": "Local, state or federal",
      "floor": ""
     },
     {
-     "t": "Nationally recognized speaker or media figure",
-     "hint": "Nationally recognized or frequently targeted individual",
+     "t": "Is a nationally known speaker or media figure coming?",
+     "hint": "Someone well known or often targeted",
      "floor": ""
     },
     {
-     "t": "Event promoted publicly with named speakers",
-     "hint": "Press releases, public event listings, or news coverage",
+     "t": "Are the speakers' names public?",
+     "hint": "In press releases, event listings or the news",
      "floor": ""
     }
    ]
   },
   {
-   "name": "Venue & Physical Security",
-   "about": "Characteristics of the physical location that affect security posture",
+   "name": "The venue",
    "q": [
     {
-     "t": "Open or public venue with no access control",
-     "hint": "No check-in, no ID verification, walk-in accessible",
+     "t": "Can anyone walk in without checking in?",
+     "hint": "No sign-in, no ID check, open doors",
      "floor": ""
     },
     {
-     "t": "Limited or no security staff on site",
-     "hint": "No contracted security or law enforcement presence planned",
+     "t": "Will there be little or no security staff?",
+     "hint": "No hired security or police planned",
      "floor": ""
     },
     {
-     "t": "Multiple entry points that are hard to monitor",
+     "t": "Are there several entrances that are hard to watch?",
      "hint": "",
      "floor": ""
     },
     {
-     "t": "No emergency evacuation plan or safety briefing for staff",
+     "t": "Are you missing an evacuation plan or a safety talk for staff?",
+     "hint": "Answer Yes if either one is missing",
+     "floor": ""
+    }
+   ]
+  },
+  {
+   "name": "The crowd",
+   "q": [
+    {
+     "t": "Is it open to the public?",
+     "hint": "No RSVP, guest list or private invitation",
+     "floor": ""
+    },
+    {
+     "t": "Do you expect more than 100 people?",
+     "hint": "",
+     "floor": ""
+    },
+    {
+     "t": "Could the topic draw protesters?",
      "hint": "",
      "floor": ""
     }
    ]
   },
   {
-   "name": "Attendee Profile",
-   "about": "Characteristics of the expected audience and how they were invited",
+   "name": "Known threats",
    "q": [
     {
-     "t": "Event is open to the general public",
-     "hint": "No RSVP, no vetting, no private invite list",
-     "floor": ""
-    },
-    {
-     "t": "Expected attendance exceeds 100 people",
-     "hint": "",
-     "floor": ""
-    },
-    {
-     "t": "Controversial topic likely to draw opposition",
-     "hint": "Topics that frequently attract counter-protesters",
-     "floor": ""
-    }
-   ]
-  },
-  {
-   "name": "Opposition & External Threats",
-   "about": "Known or anticipated external actors who may disrupt the event",
-   "q": [
-    {
-     "t": "Known opposition groups active in this area",
-     "hint": "Organized groups that have previously targeted AFP events",
+     "t": "Are groups that oppose us active in this area?",
+     "hint": "Groups that have targeted AFP events before",
      "floor": "Medium"
     },
     {
-     "t": "Social media activity indicating planned disruption",
-     "hint": "Online chatter, event counter-listings, or posts targeting AFP",
+     "t": "Has anyone posted about disrupting this event?",
+     "hint": "Online chatter, counter-events or posts aimed at AFP",
      "floor": "High"
     },
     {
-     "t": "Prior security incidents at similar events locally",
+     "t": "Have similar events nearby had security problems?",
      "hint": "",
      "floor": "Medium"
     }
    ]
   },
   {
-   "name": "Local Context & Sensitivity",
-   "about": "Environmental factors related to the political climate and location",
+   "name": "The area",
    "q": [
     {
-     "t": "Event occurring during active legislative session or election cycle",
+     "t": "Is it during a legislative session or election season?",
      "hint": "",
      "floor": ""
     },
     {
-     "t": "Local political climate is highly polarized or contentious",
+     "t": "Is local politics heated right now?",
      "hint": "",
      "floor": ""
     },
     {
-     "t": "Remote location with delayed emergency response times",
-     "hint": "",
+     "t": "Would police or an ambulance be slow to arrive?",
+     "hint": "A remote or hard-to-reach place",
      "floor": ""
     }
    ]
