@@ -1,0 +1,37 @@
+{
+ "audiences": [
+  {"name":"Small business owners","issues":["taxes","regulation","jobs-labor","trade-tariffs","corporate-welfare"]},
+  {"name":"Entrepreneurs and freelancers","issues":["jobs-labor","taxes","ai-tech","digital-money","regulation"]},
+  {"name":"Homeschool families","issues":["k12-education"]},
+  {"name":"Teachers","issues":["k12-education","student-debt"]},
+  {"name":"Parents of school-age kids","issues":["k12-education","cost-of-living","public-safety"]},
+  {"name":"College students","issues":["free-speech","student-debt","ai-tech","housing","socialism"]},
+  {"name":"Veterans and military families","issues":["veterans","foreign-policy"]},
+  {"name":"Retirees","issues":["social-security","property-taxes","drug-prices","health-care"]},
+  {"name":"Homeowners","issues":["property-taxes","housing","energy-permitting"]},
+  {"name":"Renters and first-time buyers","issues":["housing","cost-of-living"]},
+  {"name":"Farmers and ranchers","issues":["regulation","trade-tariffs","energy-permitting","climate-rules","cost-of-living"]},
+  {"name":"Health care workers","issues":["health-care","drug-prices","medicaid-welfare"]},
+  {"name":"Tech workers","issues":["ai-tech","privacy-surveillance","digital-money"]},
+  {"name":"Faith and community leaders","issues":["public-safety","medicaid-welfare","immigration"]},
+  {"name":"Concerned taxpayers","issues":["budget-debt","taxes","corporate-welfare","courts","socialism"]}
+ ],
+ "teachers": [
+  {"name":"Local small business owner","issues":["taxes","regulation","jobs-labor","trade-tariffs","cost-of-living","corporate-welfare","energy-permitting"]},
+  {"name":"Former union member","issues":["jobs-labor"]},
+  {"name":"Think tank fellow","issues":["budget-debt","social-security","taxes","trade-tariffs","corporate-welfare","socialism","climate-rules","courts","digital-money"]},
+  {"name":"School choice parent","issues":["k12-education"]},
+  {"name":"School founder or teacher","issues":["k12-education","student-debt"]},
+  {"name":"Doctor or nurse","issues":["health-care","drug-prices","medicaid-welfare"]},
+  {"name":"Veteran","issues":["veterans","foreign-policy"]},
+  {"name":"Home builder or realtor","issues":["housing","property-taxes"]},
+  {"name":"Local tax expert","issues":["property-taxes","taxes"]},
+  {"name":"Constitutional lawyer","issues":["free-speech","courts","privacy-surveillance","regulation"]},
+  {"name":"Student leader","issues":["free-speech","student-debt","socialism"]},
+  {"name":"Retired police officer","issues":["public-safety","cannabis"]},
+  {"name":"Person who rebuilt their life after prison","issues":["public-safety"]},
+  {"name":"Immigrant entrepreneur","issues":["immigration"]},
+  {"name":"Farmer or rancher","issues":["climate-rules","trade-tariffs","energy-permitting","cost-of-living","regulation"]},
+  {"name":"Engineer or startup founder","issues":["ai-tech","digital-money","privacy-surveillance","energy-permitting"]}
+ ]
+}

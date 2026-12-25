@@ -1,0 +1,139 @@
+{
+ "papers": [
+  {
+   "id": "labor",
+   "title": "A Roadmap for Labor Reform",
+   "url": "https://americansforprosperity.org/policy-corner/a-roadmap-for-labor-reform/",
+   "date": "2026-12-18",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "jobs-labor"
+  },
+  {
+   "id": "aien",
+   "title": "AI, Energy and Emerging Tech State Policy Playbook",
+   "url": "https://americansforprosperity.org/policy-corner/ai-energy-and-emerging-tech-state-policy-playbook/",
+   "date": "2026-12-15",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "ai-tech"
+  },
+  {
+   "id": "hcroad",
+   "title": "Roadmap for Health Care Reform 2026",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2026/12/Roadmap-for-Health-Care-Reform-Report-2026.pdf",
+   "date": "2026-12-08",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "health-care"
+  },
+  {
+   "id": "wv",
+   "title": "2027 Pathway to Prosperity legislative agenda",
+   "url": "https://americansforprosperity.org/press-release/afp-wv-releases-2027-pathway-to-prosperity-legislative-agenda/",
+   "date": "2026-12-01",
+   "author": "AFP-West Virginia",
+   "from": "guide",
+   "issue": "k12-education"
+  },
+  {
+   "id": "regone",
+   "title": "Regulatory Reform one-pager 2026",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2026/07/AFP-2026-Regulatory-Reform-One-Pager.pdf",
+   "date": "2026-07-08",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "regulation"
+  },
+  {
+   "id": "pillar2",
+   "title": "Pillar 2: Strengthening American Competitiveness",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2026/03/Pillar-2-American-Competitveness.pdf",
+   "date": "2026-03-04",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "immigration"
+  },
+  {
+   "id": "nd",
+   "title": "ND Road to Opportunity policy agenda for 2027",
+   "url": "https://nd.americansforprosperity.org/newsroom/americans-for-prosperity-north-dakota-unveils-nd-road-to-opportunity-policy-agenda-for-2027/",
+   "date": "2026-02-04",
+   "author": "AFP-North Dakota",
+   "from": "guide",
+   "issue": "taxes"
+  },
+  {
+   "id": "affpdf",
+   "title": "AFP Affordability Agenda",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2026/02/AFP-Affordability-Agenda.pdf",
+   "date": "2026-02-01",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "cost-of-living"
+  },
+  {
+   "id": "aipre",
+   "title": "Coalition letter on federal AI preemption",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2026/01/AFP-Federal-AI-Preemption-Coalition-Letter.pdf",
+   "date": "2026-01-28",
+   "author": "AFP and coalition",
+   "from": "guide",
+   "issue": "ai-tech"
+  },
+  {
+   "id": "edrep",
+   "title": "Universal Educational Choice report",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2026/01/Universal-Educational-Choice-Report.pdf",
+   "date": "2026-01-27",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "k12-education"
+  },
+  {
+   "id": "aiplay",
+   "title": "AI Policy Reform Playbook",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2026/01/AFP-AI-Policy-Reform-Playbook.pdf",
+   "date": "2026-01-14",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "ai-tech"
+  },
+  {
+   "id": "gaag",
+   "title": "AFP-GA 2026 legislative agenda",
+   "url": "https://americansforprosperity.org/press-release/afp-ga-releases-2026-legislative-agenda/",
+   "date": "2026-01-12",
+   "author": "AFP-Georgia",
+   "from": "guide",
+   "issue": ""
+  },
+  {
+   "id": "ms",
+   "title": "601 Blueprint legislative agenda",
+   "url": "https://americansforprosperity.org/press-release/afp-ms-introduces-601-blueprint-a-legislative-agenda-to-build-a-better-mississippi/",
+   "date": "2026-01-05",
+   "author": "AFP-Mississippi",
+   "from": "guide",
+   "issue": "health-care"
+  },
+  {
+   "id": "judges",
+   "title": "The Judges We Choose report",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2025/12/Judges-We-Choose-Report.pdf",
+   "date": "2025-12-01",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "courts"
+  },
+  {
+   "id": "ptax",
+   "title": "Property Tax Reform Playbook",
+   "url": "https://americansforprosperity.org/wp-content/uploads/2025/06/Property-Tax-Reform-Playbook.pdf",
+   "date": "2025-06-26",
+   "author": "AFP",
+   "from": "guide",
+   "issue": "property-taxes"
+  }
+ ]
+}

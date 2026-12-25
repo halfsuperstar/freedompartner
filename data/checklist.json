@@ -1,0 +1,247 @@
+{
+ "features": [
+  {
+   "id": "outdoor",
+   "label": "Outdoors"
+  },
+  {
+   "id": "food",
+   "label": "Food or drink"
+  },
+  {
+   "id": "minors",
+   "label": "Anyone under 18"
+  },
+  {
+   "id": "officials",
+   "label": "Officials or candidates"
+  },
+  {
+   "id": "media",
+   "label": "Press or filming"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Planning and Strategy",
+   "items": [
+    {
+     "t": "Define event goal and success metrics",
+     "hint": "What does a win look like? Attendees, sign-ups, media coverage?",
+     "d": 42
+    },
+    {
+     "t": "Identify and confirm target audience",
+     "hint": "Who specifically are we trying to reach?",
+     "d": 42
+    },
+    {
+     "t": "Select and finalize topic / policy issue",
+     "d": 42
+    },
+    {
+     "t": "Confirm speaker or teacher",
+     "hint": "Get bio, headshot, and talking point preferences",
+     "d": 35
+    },
+    {
+     "t": "Choose event format",
+     "hint": "Town hall, lunch & learn, panel, etc.",
+     "d": 42
+    },
+    {
+     "t": "Set date, time, and duration",
+     "d": 42
+    },
+    {
+     "t": "Establish RSVP / attendance target",
+     "d": 35
+    },
+    {
+     "t": "Check with compliance before inviting an official or candidate",
+     "d": 42,
+     "if": "officials"
+    },
+    {
+     "t": "Set the rules for minors: guardians, permission forms, supervision",
+     "d": 28,
+     "if": "minors"
+    }
+   ]
+  },
+  {
+   "name": "Logistics and Venue",
+   "items": [
+    {
+     "t": "Book venue and confirm capacity",
+     "d": 35
+    },
+    {
+     "t": "Arrange A/V: microphone, projector, screen",
+     "d": 21
+    },
+    {
+     "t": "Confirm parking / transit options for attendees",
+     "d": 14
+    },
+    {
+     "t": "Plan seating arrangement and flow",
+     "d": 7
+    },
+    {
+     "t": "Order food/beverages if applicable",
+     "d": 10,
+     "if": "food"
+    },
+    {
+     "t": "Print sign-in sheets and name tags",
+     "d": 3
+    },
+    {
+     "t": "Prepare AFP materials: fact sheets, sign-up cards, brochures",
+     "d": 7
+    },
+    {
+     "t": "Check permit rules with the city or county",
+     "d": 42,
+     "if": "outdoor"
+    },
+    {
+     "t": "Pick a backup date or an indoor space",
+     "d": 28,
+     "if": "outdoor"
+    },
+    {
+     "t": "Run the event security assessment",
+     "d": 14
+    },
+    {
+     "t": "Order a first aid kit and check who is trained to use it",
+     "d": 14
+    }
+   ]
+  },
+  {
+   "name": "Promotion and Outreach",
+   "items": [
+    {
+     "t": "Create event flyer (print and digital)",
+     "d": 28
+    },
+    {
+     "t": "Send email invite to list 2 to 3 weeks out",
+     "d": 21
+    },
+    {
+     "t": "Post on AFP social media channels",
+     "d": 21
+    },
+    {
+     "t": "Send reminder email 3 days before",
+     "d": 3
+    },
+    {
+     "t": "Send day-of reminder text / email",
+     "d": 0
+    },
+    {
+     "t": "Contact local media / press if applicable",
+     "d": 10
+    },
+    {
+     "t": "Reach out to partner organizations for co-promotion",
+     "d": 28
+    },
+    {
+     "t": "Decide who may speak to the press and tell the team",
+     "d": 14,
+     "if": "media"
+    }
+   ]
+  },
+  {
+   "name": "Day-of Execution",
+   "items": [
+    {
+     "t": "Arrive 60 min early for setup",
+     "d": 0
+    },
+    {
+     "t": "Test all A/V equipment",
+     "d": 0
+    },
+    {
+     "t": "Brief volunteer team on roles and flow",
+     "d": 0
+    },
+    {
+     "t": "Set up sign-in table with RSVP list",
+     "d": 0
+    },
+    {
+     "t": "Greet and check in attendees at the door",
+     "d": 0
+    },
+    {
+     "t": "Introduce speaker and manage Q&A",
+     "d": 0
+    },
+    {
+     "t": "Collect sign-up cards / contact info from attendees",
+     "d": 0
+    },
+    {
+     "t": "Photograph event for social media",
+     "d": 0
+    },
+    {
+     "t": "Walk the exits and show every volunteer the meeting point",
+     "d": 0
+    },
+    {
+     "t": "Make the weather call at the agreed time",
+     "d": 0,
+     "if": "outdoor"
+    },
+    {
+     "t": "Check food temperatures and allergy labels",
+     "d": 0,
+     "if": "food"
+    }
+   ]
+  },
+  {
+   "name": "Post-Event Follow-Up",
+   "items": [
+    {
+     "t": "Send thank-you email within 24 hours",
+     "d": -1
+    },
+    {
+     "t": "Enter new contacts into i360 within 48 hours",
+     "d": -2
+    },
+    {
+     "t": "Tag high-priority leads for personal outreach",
+     "d": -2
+    },
+    {
+     "t": "Post event recap on social media with photos",
+     "d": -2
+    },
+    {
+     "t": "Log event stats in AFP reporting system",
+     "d": -3
+    },
+    {
+     "t": "Send follow-up resource / one-pager to attendees",
+     "d": -3
+    },
+    {
+     "t": "Schedule next event or touchpoint with top leads",
+     "d": -7
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,93 @@
+{
+ "updated": "2026-12-25",
+ "stories": [
+  {
+   "id": "test1",
+   "headline": "Social Security's retirement fund could run dry by June 2032",
+   "blurb": "Penn Wharton researchers now expect the fund to run out eight months sooner than they did before. Without action by Congress, benefits would fall about 25%, or roughly $521 a month for the average retired worker.",
+   "pov": "Congress shouldn't wait for a crisis. AFP wants automatic adjustments written into law ahead of time, and a commission to build agreement across parties. It says waiting would lead to worse outcomes than acting early.",
+   "issue": "social-security",
+   "source": "CBS News",
+   "url": "https://www.cbsnews.com/news/social-security-insolvency-2032-penn-wharton-forecast/",
+   "date": "2026-12-22",
+   "status": "draft"
+  },
+  {
+   "id": "test2",
+   "headline": "Sixteen states will raise their minimum wage on January 1",
+   "blurb": "Increases run from 26 cents an hour in Nebraska to $1.27 in Michigan. The institute, which supports higher minimum wages, says more than 6.6 million workers will get a raise.",
+   "pov": "Some workers will earn more, but someone has to absorb the cost, and it is often young people looking for a first job. AFP points to California's $20 fast-food wage, where studies found fewer jobs, fewer hours and higher prices. It favors policies that raise productivity and open more doors to work.",
+   "issue": "jobs-labor",
+   "source": "Economic Policy Institute",
+   "url": "https://www.epi.org/blog/sixteen-states-will-raise-their-minimum-wages-on-january-1-lifting-pay-for-over-6-6-million-workers/",
+   "date": "2026-11-20",
+   "status": "draft"
+  },
+  {
+   "id": "test3",
+   "headline": "New tariffs proposed on goods from dozens of countries",
+   "blurb": "The U.S. Trade Representative proposed Section 301 tariffs after an investigation covering 42 countries, with rates from 15% for the EU and Japan to 35% for Vietnam. Hearings are set for January 25.",
+   "pov": "Tariffs are taxes that American families and businesses pay. AFP says that if lawmakers want broad tariffs, Congress should vote on them. It argues that lower trade barriers would cut costs for Americans.",
+   "issue": "trade-tariffs",
+   "source": "Grant Thornton",
+   "url": "https://www.grantthornton.com/insights/newsletters/tax/2026/hot-topics/dec-08/trump-administration-announces-new-round-of-tariffs",
+   "date": "2026-12-08",
+   "status": "draft"
+  },
+  {
+   "id": "test4",
+   "headline": "Medicaid work requirements start January 1",
+   "blurb": "Adults covered by Medicaid expansion will need 80 hours a month of work, training, school or volunteering, with exemptions. At least 26 states plan to delay enforcement for up to six months. The Congressional Budget Office expects about 2 million more uninsured people in 2027.",
+   "pov": "AFP supports work requirements for adults who are able to work, along with regular eligibility checks, as part of the 2025 law. It wants a safety net that rewards work and gives states room to design what helps people move up.",
+   "issue": "medicaid-welfare",
+   "source": "FactCheck.org",
+   "url": "https://www.factcheck.org/2026/12/medicaid-work-requirements-are-coming-soon-heres-what-to-know/",
+   "date": "2026-12-01",
+   "status": "draft"
+  },
+  {
+   "id": "test5",
+   "headline": "Trump says he will sign tighter limits on AI chip sales to China",
+   "blurb": "The bill passed both chambers unanimously. It expands oversight of advanced chip exports, makes companies track their chips and tightens limits on chipmaking equipment.",
+   "pov": "AFP hasn't published a position on this bill that we could find. In 2025 it opposed a different chip export bill, the GAIN AI Act, and argued that limits should be narrow, based on evidence and coordinated with allies, so American firms keep leading.",
+   "issue": "ai-tech",
+   "source": "Reuters",
+   "url": "https://www.yahoo.com/news/articles/trump-sign-chip-export-controls-175733438.html",
+   "date": "2026-12-24",
+   "status": "draft"
+  },
+  {
+   "id": "test6",
+   "headline": "Pentagon approves more military flights for deportations",
+   "blurb": "A December 21 memo allows up to 800 flight hours in fiscal 2027, with as many as six domestic flights a week and three a week from Texas to Honduras.",
+   "pov": "AFP hasn't published a position on these flights that we could find. On enforcement in general, it says upholding the law and protecting individual rights go together, and it has backed visible ID for officers, body cameras and stronger oversight by Congress.",
+   "issue": "immigration",
+   "source": "Military Times",
+   "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/",
+   "date": "2026-12-24",
+   "status": "draft"
+  },
+  {
+   "id": "test7",
+   "headline": "Cuba on edge over talk of U.S. military action",
+   "blurb": "U.S. forces have trained in the Caribbean, including near Guantanamo Bay. Washington hasn't confirmed any strike plan, and the president played down the chance of immediate action.",
+   "pov": "AFP hasn't published a position on Cuba that we could find. Its general view is that force should be rare, tied to a vital American interest and a clear goal. On Iran, it called for a vote in Congress on war powers.",
+   "issue": "foreign-policy",
+   "source": "Reuters",
+   "url": "https://www.yahoo.com/news/articles/cuba-edge-rumors-potential-u-120206646.html",
+   "date": "2026-12-24",
+   "status": "draft"
+  },
+  {
+   "id": "test8",
+   "headline": "Trump vows to work with Democrats on a 10% credit card rate cap",
+   "blurb": "The median card rate was about 22% in August. Researchers estimate a cap would save cardholders roughly $100 billion a year in interest.",
+   "pov": "AFP hasn't published a position on a credit card rate cap that we could find. It does oppose government price controls elsewhere, such as rent and prescription drugs, because it says they shrink supply. Please confirm with the policy team before using this.",
+   "issue": "cost-of-living",
+   "source": "PBS News",
+   "url": "https://www.pbs.org/newshour/politics/trump-vows-to-work-with-democrats-to-cap-credit-card-interest-rates-at-10",
+   "date": "2026-11-21",
+   "status": "draft"
+  }
+ ]
+}

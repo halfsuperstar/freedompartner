@@ -1,0 +1,1906 @@
+{
+ "updated": "2026-12-25",
+ "status": "Draft for staff review. Not an official AFP statement.",
+ "issues": [
+  {
+   "id": "cost-of-living",
+   "title": "Cost of living",
+   "short": "Cost of living",
+   "category": "Economy and spending",
+   "updated": "2026-12-25",
+   "summary": "Prices come down when more gets built, made and sold, so government should clear barriers instead of setting prices or sending checks.",
+   "points": [
+    "Families are squeezed because the system has become slower and more expensive, not because people work less.",
+    "Energy, housing, health care and groceries are the four fronts of AFP's Affordability Agenda.",
+    "Government overspending feeds inflation, and new checks would push prices up again.",
+    "High beef prices come from government barriers that favor four big meatpackers, not from the market."
+   ],
+   "supports": [
+    "More supply: faster permitting, zoning reform, more competition.",
+    "Keeping the Working Families Tax Cuts and full expensing for business investment.",
+    "Letting state-inspected meat cross state lines and helping smaller processors."
+   ],
+   "opposes": [
+    "$5,000 checks to every adult.",
+    "Rent control, government-run grocery stores and other price controls."
+   ],
+   "states": [],
+   "changes": [],
+   "gaps": [
+    "No position found on a cap on credit card interest. AFP opposes price controls in rent and drugs, so opposition is only an inference."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Intelligence Report, November 2026",
+     "url": "https://americansforprosperity.org/newsroom/intelligence-report/november-2026-cost-of-living-was-voters-top-concern-all-year/",
+     "date": "2026-11-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "To Lower Beef Prices, End Big-Government Control Over Ranchers (op-ed)",
+     "url": "https://americansforprosperity.org/press-release/icymi-in-fox-news-to-lower-beef-prices-we-must-cut-the-bull-and-end-big-government-control-over-american-ranchers/",
+     "date": "2026-10-01",
+     "publisher": "AFP-Montana"
+    },
+    {
+     "title": "Fight Socialism",
+     "url": "https://americansforprosperity.org/fight-socialism/",
+     "date": "2026-10-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Intelligence Report, September 2026",
+     "url": "https://americansforprosperity.org/newsroom/intelligence-report/september-2026-two-paths-to-affordability/",
+     "date": "2026-09-30",
+     "publisher": "AFP"
+    },
+    {
+     "title": "No, The Feds Shouldn't Give Every American $5,000",
+     "url": "https://americansforprosperity.org/policy-corner/no-fed-checks/",
+     "date": "2026-09-14",
+     "publisher": "AFP"
+    },
+    {
+     "title": "End the Iran Conflict and Refocus on Driving Down Costs",
+     "url": "https://americansforprosperity.org/press-release/end-the-iran-conflict-and-refocus-on-what-matters-most-to-americans-driving-down-costs/",
+     "date": "2026-05-05",
+     "publisher": "AFP"
+    },
+    {
+     "title": "How we can solve the affordability crisis through abundance",
+     "url": "https://americansforprosperity.org/affordability/",
+     "date": "2026-04-30",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Affordability Agenda (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/02/AFP-Affordability-Agenda.pdf",
+     "date": "2026-02-01",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "budget-debt",
+   "title": "Federal spending, debt and shutdowns",
+   "short": "Spending",
+   "category": "Economy and spending",
+   "updated": "2026-12-25",
+   "summary": "Washington should budget the whole government at once, on time and toward a set target, and shutdowns should be impossible.",
+   "points": [
+    "Debt and overspending drive inflation, high interest and slower growth.",
+    "Shutdowns are irresponsible whichever party uses them.",
+    "Savings spread broadly and gradually work better than deep, narrow cuts."
+   ],
+   "supports": [
+    "Prevent Government Shutdowns Act (automatic funding while Congress stays in session).",
+    "Comprehensive Congressional Budget Act (one full budget).",
+    "Responsible Budget Targets Act and a deficit goal of 3% of GDP.",
+    "A balanced budget amendment that balances over several years, such as H.J. Res. 139.",
+    "A fiscal commission: Fiscal Commission Act, Sustainable Budget Act or TRUST Act.",
+    "A 2027 debt limit deal tied to budget reforms."
+   ],
+   "opposes": [
+    "Emergency spending with no offsets, including the 2026 Iran request as written.",
+    "New spending and $5,000 checks."
+   ],
+   "states": [],
+   "changes": [],
+   "gaps": [
+    "No fixed list found of which programs to cut first."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Effective Budgeting #9: Enforcing Regular Order, Targets, and the Laws",
+     "url": "https://americansforprosperity.org/policy-corner/congress-budget-better-9-enforcement/",
+     "date": "2026-12-07",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Strengthen Congress with the Upcoming Debt Limit Deal",
+     "url": "https://americansforprosperity.org/policy-corner/2027-debt-limit-deal-2/",
+     "date": "2026-11-16",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Statement on fiscal commissions",
+     "url": "https://americansforprosperity.org/policy-corner/support-for-commissions/",
+     "date": "2026-09-29",
+     "publisher": "AFP"
+    },
+    {
+     "title": "No, The Feds Shouldn't Give Every American $5,000",
+     "url": "https://americansforprosperity.org/policy-corner/no-fed-checks/",
+     "date": "2026-09-14",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Don't Rubber-Stamp the Iran Supplemental",
+     "url": "https://americansforprosperity.org/policy-corner/dont-rubber-stamp-the-iran-supplemental/",
+     "date": "2026-07-10",
+     "publisher": "CVA, published by AFP"
+    },
+    {
+     "title": "Make Government Work",
+     "url": "https://americansforprosperity.org/make-government-work/",
+     "date": "2026-04-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Applauds White House Commitments in Effort to Reopen DHS",
+     "url": "https://ak.americansforprosperity.org/2026/03/19/afp-applauds-white-house-commitments-in-effort-to-reopen-dhs/",
+     "date": "2026-03-19",
+     "publisher": "AFP-Alaska"
+    },
+    {
+     "title": "Key Vote Alert: Vote YES on H.J. Res. 139, Balanced Budget Amendment",
+     "url": "https://americansforprosperity.org/key-vote-alert/key-vote-alert-vote-yes-on-h-j-res-139-balanced-budget-amendment/",
+     "date": "2026-03-18",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "social-security",
+   "title": "Social Security and Medicare solvency",
+   "short": "Social Security",
+   "category": "Economy and spending",
+   "updated": "2026-12-25",
+   "summary": "Both programs are near insolvency and Congress should act early, using automatic adjustments instead of waiting for a crisis.",
+   "points": [
+    "Without action, benefits would be cut automatically when the trust fund runs out.",
+    "Slowing the growth of spending is better for the economy than raising revenue."
+   ],
+   "supports": [
+    "Automatic stabilizers written into law ahead of time.",
+    "A commission approach such as the TRUST Act."
+   ],
+   "opposes": [],
+   "states": [],
+   "changes": [
+    "In 2022 AFP listed sample options, including slowly raising the retirement age and, as a less good fallback, more payroll tax. In August 2026 its CEO criticized a big tax hike for Social Security. Go by 2026 and check with the policy team."
+   ],
+   "gaps": [
+    "No current, specific benefit formula found. Say that AFP wants early action, and don't name a benefit change."
+   ],
+   "inferred": [
+    "A large tax increase to fund Social Security. The CEO listed it among Republican mistakes."
+   ],
+   "sources": [
+    {
+     "title": "Strengthen Congress with the Upcoming Debt Limit Deal",
+     "url": "https://americansforprosperity.org/policy-corner/2027-debt-limit-deal-2/",
+     "date": "2026-11-16",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Statement on fiscal commissions",
+     "url": "https://americansforprosperity.org/policy-corner/support-for-commissions/",
+     "date": "2026-09-29",
+     "publisher": "AFP"
+    },
+    {
+     "title": "GOP Plays a Game They're Doomed to Lose (Emily Seidel op-ed)",
+     "url": "https://americansforprosperity.org/press-release/icymi-gop-plays-a-game-theyre-doomed-to-lose-heres-what-will-win/",
+     "date": "2026-08-07",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Automatic Fiscal Stabilizers Can Support Social Security Solvency",
+     "url": "https://americansforprosperity.org/policy-corner/social-security-solvency/",
+     "date": "2026-08-05",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Why Social Security Is in Trouble",
+     "url": "https://americansforprosperity.org/blog/why-social-security-is-in-trouble/",
+     "date": "2022-07-20",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "taxes",
+   "title": "Income and business taxes",
+   "short": "Taxes",
+   "category": "Economy and spending",
+   "updated": "2026-12-25",
+   "summary": "Lower, flatter and more even taxes help families and growth, and taxing the rich won't fix deficits.",
+   "points": [
+    "High earners move or change behavior, so these taxes raise less than promised.",
+    "Relying on tax increases delays the spending reform that is needed."
+   ],
+   "supports": [
+    "The Working Families Tax Cuts (the One Big Beautiful Bill Act, H.R. 1), which made the 2017 cuts permanent.",
+    "State income tax cuts and phase-outs."
+   ],
+   "opposes": [
+    "Wealth taxes, including California Proposition 40.",
+    "Progressive brackets, such as Colorado Amendment 87, which it called anti-growth.",
+    "Tax credits for one industry, such as Nevada's film credits."
+   ],
+   "states": [
+    "Missouri: backed Amendment 5 to phase out the income tax.",
+    "North Dakota: full repeal of the income tax.",
+    "North Carolina: called the 3.5% rate cap pro-growth; it passed.",
+    "Washington: called Initiative 645, to repeal the 9.9% tax on high incomes, pro-growth; it failed.",
+    "Colorado: defend TABOR and require a vote before the state keeps extra revenue.",
+    "Ohio: applauded a 90-day gas tax holiday paired with Medicaid fraud reform."
+   ],
+   "changes": [
+    "The Economic Progress page still says the 2017 cuts are about to expire. That is out of date: they were made permanent in 2025."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Fate of State Tax Initiatives Affecting Economic Growth",
+     "url": "https://americansforprosperity.org/policy-corner/fate-of-state-tax-initiatives-affecting-economic-growth/",
+     "date": "2026-11-05",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP-OH on Vivek Ramaswamy's gas tax relief plan",
+     "url": "https://americansforprosperity.org/press-release/afp-oh-applauds-vivek-ramaswamys-gas-tax-relief-plan-for-pairing-real-savings-with-medicaid-fraud-accountability/",
+     "date": "2026-09-22",
+     "publisher": "AFP-Ohio"
+    },
+    {
+     "title": "AFP-MO Backs Amendments to Phase Out State Income Tax",
+     "url": "https://mo.americansforprosperity.org/newsroom/afp-mo-backs-amendments-to-protect-missouris-constitution-phase-out-state-income-tax/",
+     "date": "2026-06-03",
+     "publisher": "AFP-Missouri"
+    },
+    {
+     "title": "Economic Progress issue page",
+     "url": "https://americansforprosperity.org/economic-progress/",
+     "date": "2026-03-31",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Taxing the Rich Won't Fix the Government's Budget Failures",
+     "url": "https://americansforprosperity.org/policy-corner/taxing-the-rich-wont-fix-the-governments-budget-failures/",
+     "date": "2026-02-10",
+     "publisher": "AFP"
+    },
+    {
+     "title": "ND Road to Opportunity policy agenda for 2027",
+     "url": "https://nd.americansforprosperity.org/newsroom/americans-for-prosperity-north-dakota-unveils-nd-road-to-opportunity-policy-agenda-for-2027/",
+     "date": "2026-02-04",
+     "publisher": "AFP-North Dakota"
+    },
+    {
+     "title": "AFP Affordability Agenda (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/02/AFP-Affordability-Agenda.pdf",
+     "date": "2026-02-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Urges Lawmakers to Hold the Line on TABOR",
+     "url": "https://americansforprosperity.org/press-release/afp-urges-lawmakers-to-hold-the-line-on-tabor-as-legislative-session-begins/",
+     "date": "2026-01-14",
+     "publisher": "AFP-Colorado"
+    },
+    {
+     "title": "A Lookback on AFP's 2025 Policy Successes",
+     "url": "https://americansforprosperity.org/policy-corner/a-lookback-on-afps-2025-policy-successes/",
+     "date": "2025-12-15",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP-Nevada Opposes Film Tax Credits",
+     "url": "https://americansforprosperity.org/press-release/afp-nevada-opposes-film-tax-credits-taxpayers-dont-need-to-be-funding-billion-dollar-industries/",
+     "date": "2025-11-12",
+     "publisher": "AFP-Nevada"
+    },
+    {
+     "title": "Key Vote Alert archive, page 3 (2025 alerts)",
+     "url": "https://americansforprosperity.org/category/key-vote-alert/page/3/",
+     "date": "2025-06-28",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "property-taxes",
+   "title": "Property taxes and local spending",
+   "short": "Property taxes",
+   "category": "Economy and spending",
+   "updated": "2026-12-25",
+   "summary": "Property taxes climb because of local spending and special carve-outs, so voters should approve increases and see the full cost.",
+   "points": [
+    "Exemptions, abatements and tax increment financing shift the bill to everyone else.",
+    "Several overlapping taxing bodies make it hard to hold anyone accountable."
+   ],
+   "supports": [
+    "Voter approval above a set limit, with a cap on total collections.",
+    "Mailed notices with current, proposed and revenue-neutral rates.",
+    "Tax and bond votes in November general elections."
+   ],
+   "opposes": [
+    "Permanent rate or assessment limits and large homestead exemptions, unless they expire.",
+    "Undisclosed tax preferences and loose blight rules."
+   ],
+   "states": [
+    "Illinois: urged voters to reject $1 billion in local borrowing in November 2026.",
+    "North Dakota: property tax relief tied to local spending caps."
+   ],
+   "changes": [],
+   "gaps": [
+    "No position found in the playbook on ending property taxes altogether."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AFP Campaign Urges Illinois Voters to Reject $1B in Property Tax Hikes",
+     "url": "https://americansforprosperity.org/press-release/afp-campaign-urges-illinois-voters-to-reject-1b-in-property-tax-hikes-on-ballot/",
+     "date": "2026-10-22",
+     "publisher": "AFP-Illinois"
+    },
+    {
+     "title": "ND Road to Opportunity policy agenda for 2027",
+     "url": "https://nd.americansforprosperity.org/newsroom/americans-for-prosperity-north-dakota-unveils-nd-road-to-opportunity-policy-agenda-for-2027/",
+     "date": "2026-02-04",
+     "publisher": "AFP-North Dakota"
+    },
+    {
+     "title": "Property Tax Reform Playbook (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2025/06/Property-Tax-Reform-Playbook.pdf",
+     "date": "2025-06-26",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "trade-tariffs",
+   "title": "Tariffs, trade and the Jones Act",
+   "short": "Trade",
+   "category": "Economy and spending",
+   "updated": "2026-12-25",
+   "summary": "Tariffs are taxes on Americans and only Congress may impose them; the Jones Act should be repealed.",
+   "points": [
+    "Tariffs raise prices and shrink choice for families and firms that rely on imports.",
+    "Presidents of either party could stretch emergency powers without limit.",
+    "The 2026 Jones Act waiver moved over 100 million barrels without harming the U.S. fleet (AFP cites Cato)."
+   ],
+   "supports": [
+    "Congress taking back tariff power, including rewriting the emergency powers law (IEEPA).",
+    "Court rulings against tariffs under IEEPA and Section 122.",
+    "Permanent repeal of the Jones Act."
+   ],
+   "opposes": [
+    "Broad, unilateral tariffs, including the 10% Section 122 surcharge.",
+    "New tariffs, even when Republicans back them."
+   ],
+   "states": [],
+   "changes": [
+    "The August 2026 headline says repeal IEEPA, while the text says rewrite and narrow it. Use rewrite or narrow."
+   ],
+   "gaps": [
+    "No statement found on the Section 301 tariffs proposed in November 2026."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "103 Million Barrels Later, the Case Against the Jones Act is Stronger Than Ever",
+     "url": "https://americansforprosperity.org/policy-corner/103-million-barrels-later-the-case-against-the-jones-act-is-stronger-than-ever/",
+     "date": "2026-12-18",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Intelligence Report, November 2026",
+     "url": "https://americansforprosperity.org/newsroom/intelligence-report/november-2026-cost-of-living-was-voters-top-concern-all-year/",
+     "date": "2026-11-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Following Supreme Court Interpretation, Congress Should Repeal IEEPA",
+     "url": "https://americansforprosperity.org/policy-corner/following-supreme-court-interpretation-congress-should-repeal-ieepa/",
+     "date": "2026-08-14",
+     "publisher": "AFP"
+    },
+    {
+     "title": "GOP Plays a Game They're Doomed to Lose (Emily Seidel op-ed)",
+     "url": "https://americansforprosperity.org/press-release/icymi-gop-plays-a-game-theyre-doomed-to-lose-heres-what-will-win/",
+     "date": "2026-08-07",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Six-figure campaign to repeal the Jones Act",
+     "url": "https://americansforprosperity.org/press-release/americans-for-prosperity-launches-six-figure-campaign-urging-congress-to-permanently-repeal-the-jones-act-and-lower-costs-for-families/",
+     "date": "2026-06-11",
+     "publisher": "AFP"
+    },
+    {
+     "title": "No, the President Can't Tax Americans by Calling Tariffs \"Emergency Policy\"",
+     "url": "https://americansforprosperity.org/policy-corner/no-the-president-cant-tax-americans-by-calling-tariffs-emergency-policy/",
+     "date": "2026-05-19",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "corporate-welfare",
+   "title": "Corporate welfare and government ownership",
+   "short": "Subsidies",
+   "category": "Economy and spending",
+   "updated": "2026-12-25",
+   "summary": "Government shouldn't pick winners: no subsidies, stakes or special deals for favored companies.",
+   "points": [
+    "Subsidies make taxpayers and competitors pay for politically favored firms.",
+    "Government-owned businesses lack pressure to control costs."
+   ],
+   "supports": [
+    "Ending corporate subsidies and government-granted monopolies.",
+    "Full public cost estimates before any subsidy vote."
+   ],
+   "opposes": [
+    "Federal ownership stakes in private companies.",
+    "Public ownership of power, groceries or major industries.",
+    "State incentive bodies such as West Virginia's proposed TEAM-WV (HB 4001)."
+   ],
+   "states": [
+    "Illinois: wants a full accounting of any Bears stadium package before a vote.",
+    "West Virginia: opposed HB 4001."
+   ],
+   "changes": [],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AFP-Illinois on the Bears stadium subsidy package",
+     "url": "https://americansforprosperity.org/press-release/afp-illinois-calls-for-full-financial-accounting-of-bears-stadium-subsidy-package/",
+     "date": "2026-12-02",
+     "publisher": "AFP-Illinois"
+    },
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "What would publicly owned energy actually look like?",
+     "url": "https://americansforprosperity.org/blog/what-would-publicly-owned-energy-actually-look-like/",
+     "date": "2026-10-26",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Fight Socialism",
+     "url": "https://americansforprosperity.org/fight-socialism/",
+     "date": "2026-10-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "GOP Plays a Game They're Doomed to Lose (Emily Seidel op-ed)",
+     "url": "https://americansforprosperity.org/press-release/icymi-gop-plays-a-game-theyre-doomed-to-lose-heres-what-will-win/",
+     "date": "2026-08-07",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Key Vote Alert archive",
+     "url": "https://americansforprosperity.org/category/key-vote-alert/?select_state=false",
+     "date": "2026-06-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Economic Progress issue page",
+     "url": "https://americansforprosperity.org/economic-progress/",
+     "date": "2026-03-31",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "socialism",
+   "title": "Socialism and free markets",
+   "short": "Free markets",
+   "category": "Economy and spending",
+   "updated": "2026-12-25",
+   "summary": "Free markets lower costs and widen choice; socialism promises relief and delivers control.",
+   "points": [
+    "Rent, food and health costs are real, but government control would make them worse.",
+    "Voters wanted a plan to cut costs, not only criticism of socialism."
+   ],
+   "supports": [
+    "Pairing any criticism with a concrete way to lower costs."
+   ],
+   "opposes": [
+    "Medicare for All, government stores, rent control, wealth taxes and mass student debt cancellation."
+   ],
+   "states": [],
+   "changes": [
+    "AFP's voter figures come from its own door conversations, which it says are not a scientific poll. Say so whenever you cite them."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Intelligence Report, November 2026",
+     "url": "https://americansforprosperity.org/newsroom/intelligence-report/november-2026-cost-of-living-was-voters-top-concern-all-year/",
+     "date": "2026-11-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Fight Socialism",
+     "url": "https://americansforprosperity.org/fight-socialism/",
+     "date": "2026-10-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Intelligence Report, September 2026",
+     "url": "https://americansforprosperity.org/newsroom/intelligence-report/september-2026-two-paths-to-affordability/",
+     "date": "2026-09-30",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "jobs-labor",
+   "title": "Jobs, wages and unions",
+   "short": "Jobs",
+   "category": "Work, welfare and health",
+   "updated": "2026-12-25",
+   "summary": "Workers should be free to choose how they work, with benefits that follow them and no forced union terms.",
+   "points": [
+    "About 80% of independent contractors prefer their arrangement (AFP cites federal data).",
+    "Minimum wage mandates cost jobs and hours and raise prices; AFP cites about 18,000 lost fast-food jobs in California.",
+    "Licensing blocks people from work and raises prices."
+   ],
+   "supports": [
+    "The Labor Department's November 2026 independent contractor rule.",
+    "Portable benefits: S. 2210, H.R. 1320 and state laws.",
+    "Universal license recognition and regular review of licenses.",
+    "Right to work and regular recertification votes in public-sector unions."
+   ],
+   "opposes": [
+    "Faster Labor Contracts Act (H.R. 5408).",
+    "The PRO Act.",
+    "A $30 minimum wage and higher federal mandates.",
+    "Strict ABC tests such as California's AB5.",
+    "Prevailing wage rules on government contracts."
+   ],
+   "states": [
+    "Eight states passed portable benefits laws in 2026: WY, ID, GA, KS, WV, LA, NH and NC.",
+    "Ohio: supports limits on public union dues and paid release time."
+   ],
+   "changes": [],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "A Roadmap for Labor Reform",
+     "url": "https://americansforprosperity.org/policy-corner/a-roadmap-for-labor-reform/",
+     "date": "2026-12-18",
+     "publisher": "AFP"
+    },
+    {
+     "title": "What happened when California raised its fast-food minimum wage to $20?",
+     "url": "https://americansforprosperity.org/blog/what-happened-with-californias-fast-food-minimum-wage-increase/",
+     "date": "2026-12-17",
+     "publisher": "AFP"
+    },
+    {
+     "title": "When government involvement backfires",
+     "url": "https://americansforprosperity.org/blog/why-government-involvement-often-fails/",
+     "date": "2026-12-11",
+     "publisher": "AFP"
+    },
+    {
+     "title": "DOL Finalizes Independent Contractor Rule",
+     "url": "https://americansforprosperity.org/policy-corner/dol-finalizes-independent-contractor-rule/",
+     "date": "2026-11-20",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP-OH 2026 lame duck priorities: 21 bills",
+     "url": "https://americansforprosperity.org/press-release/afp-oh-outlines-2026-lame-duck-priorities-21-bills-that-advance-economic-freedom-and-limited-government/",
+     "date": "2026-11-16",
+     "publisher": "AFP-Ohio"
+    },
+    {
+     "title": "Key Vote Alert: Vote NO on the Faster Labor Contracts Act",
+     "url": "https://americansforprosperity.org/key-vote-alert/key-vote-alert-vote-no-on-the-faster-labor-contracts-act-h-res-1140-h-r-5408/",
+     "date": "2026-06-08",
+     "publisher": "AFP"
+    },
+    {
+     "title": "A $30 Minimum Wage Won't Make Life More Affordable",
+     "url": "https://americansforprosperity.org/policy-corner/a-30-minimum-wage-wont-make-life-more-affordable/",
+     "date": "2026-04-29",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Affordability Agenda (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/02/AFP-Affordability-Agenda.pdf",
+     "date": "2026-02-01",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "health-care",
+   "title": "Health care coverage and access",
+   "short": "Health care",
+   "category": "Work, welfare and health",
+   "updated": "2026-12-25",
+   "summary": "The Personal Option: put money and choice in patients' hands, not insurers' or government's.",
+   "points": [
+    "Most health dollars pass through insurers or government before patients see them.",
+    "Certificate of need laws act as a government permission slip to open care."
+   ],
+   "supports": [
+    "Health savings accounts for every American, with subsidies paid to patients.",
+    "Direct primary care, association health plans and short-term plans.",
+    "Repeal of certificate of need laws, step by step where needed.",
+    "Wider scope for nurses, pharmacists and doctors trained abroad, and more telehealth.",
+    "Site-neutral payment.",
+    "President Trump's January 2026 Great Health Care Plan."
+   ],
+   "opposes": [
+    "Medicare for All.",
+    "Extending the Covid-era ACA subsidies.",
+    "Telehealth payment-parity mandates."
+   ],
+   "states": [
+    "Wyoming: full repeal of certificate of need named as a 2025 win.",
+    "Mississippi: repeal is a priority.",
+    "North Carolina and Tennessee: AFP publishes against their certificate of need laws; I saw those pieces only as titles."
+   ],
+   "changes": [
+    "Price transparency: AFP names transparency as a goal and welcomed Trump's plan for it, but its December 2026 roadmap opposes transparency mandates and says a mandate conflicts with its principles. Say it supports openness on prices, not new mandates."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Roadmap for Health Care Reform 2026 (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/12/Roadmap-for-Health-Care-Reform-Report-2026.pdf",
+     "date": "2026-12-08",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Medicare for All, explained",
+     "url": "https://americansforprosperity.org/blog/medicare-for-all-explained/",
+     "date": "2026-10-20",
+     "publisher": "AFP"
+    },
+    {
+     "title": "27 GOP Health Care Affordability Wins Nobody's Talking About",
+     "url": "https://americansforprosperity.org/policy-corner/27-gop-health-care-affordability-wins-nobodys-talking-about/",
+     "date": "2026-06-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "How we can solve the affordability crisis through abundance",
+     "url": "https://americansforprosperity.org/affordability/",
+     "date": "2026-04-30",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Health Care issue page",
+     "url": "https://americansforprosperity.org/health-care/",
+     "date": "2026-03-31",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Affordability Agenda (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/02/AFP-Affordability-Agenda.pdf",
+     "date": "2026-02-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "President Trump's Great Health Care Plan statement",
+     "url": "https://americansforprosperity.org/press-release/president-trumps-great-health-care-plan-puts-power-back-where-it-belongs-with-american-patients-and-families/",
+     "date": "2026-01-15",
+     "publisher": "AFP"
+    },
+    {
+     "title": "601 Blueprint legislative agenda",
+     "url": "https://americansforprosperity.org/press-release/afp-ms-introduces-601-blueprint-a-legislative-agenda-to-build-a-better-mississippi/",
+     "date": "2026-01-05",
+     "publisher": "AFP-Mississippi"
+    },
+    {
+     "title": "A Lookback on AFP's 2025 Policy Successes",
+     "url": "https://americansforprosperity.org/policy-corner/a-lookback-on-afps-2025-policy-successes/",
+     "date": "2025-12-15",
+     "publisher": "AFP"
+    },
+    {
+     "title": "The truth about ACA subsidies",
+     "url": "https://americansforprosperity.org/blog/the-truth-about-aca-subsidies-why-affordable-care-wont-disappear/",
+     "date": "2025-11-19",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "drug-prices",
+   "title": "Drug prices and the FDA",
+   "short": "Drug prices",
+   "category": "Work, welfare and health",
+   "updated": "2026-12-25",
+   "summary": "Faster approval and competition bring prices down; government price setting causes shortages and fewer cures.",
+   "points": [
+    "Proving effectiveness makes up about three-quarters of drug development cost (AFP cites Tufts).",
+    "Government negotiation backed by law isn't real negotiation."
+   ],
+   "supports": [
+    "A Safe to Try system in which the FDA judges safety only.",
+    "Wider Right to Try laws, following Montana.",
+    "Direct sale of medicines to patients."
+   ],
+   "opposes": [
+    "Medicare price negotiation, state affordability boards and foreign reference pricing.",
+    "Most-favored-nation drug pricing, which AFP treats as a price control."
+   ],
+   "states": [],
+   "changes": [],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Roadmap for Health Care Reform 2026 (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/12/Roadmap-for-Health-Care-Reform-Report-2026.pdf",
+     "date": "2026-12-08",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Safe to Try",
+     "url": "https://americansforprosperity.org/policy-corner/safe-to-try-the-simplest-way-to-accelerate-cures-and-bring-down-prescription-drug-prices/",
+     "date": "2026-08-06",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Affordability Agenda (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/02/AFP-Affordability-Agenda.pdf",
+     "date": "2026-02-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "A Price Control by Any Other Name Is Just as Toxic",
+     "url": "https://americansforprosperity.org/policy-corner/a-price-control-by-any-other-name-is-just-as-toxic/",
+     "date": "2025-08-08",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "medicaid-welfare",
+   "title": "Medicaid, food aid and welfare reform",
+   "short": "Welfare",
+   "category": "Work, welfare and health",
+   "updated": "2026-12-25",
+   "summary": "Safety nets should reward work, stop fraud and leave states room to design them.",
+   "points": [
+    "Benefit cliffs punish people for earning more.",
+    "Top-down programs have cost trillions with little change in poverty."
+   ],
+   "supports": [
+    "Medicaid work requirements for able-bodied adults and more frequent eligibility checks (2025 law).",
+    "Upward Mobility Act: state pilots that combine programs.",
+    "Block grants to states."
+   ],
+   "opposes": [
+    "Expanding Medicaid under the ACA."
+   ],
+   "states": [],
+   "changes": [
+    "The December 2026 roadmap wants states to be able to scale back Medicaid expansion, and says repealing state trigger laws would help. That line is easy to misread, so check it with the health team before using it."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Roadmap for Health Care Reform 2026 (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/12/Roadmap-for-Health-Care-Reform-Report-2026.pdf",
+     "date": "2026-12-08",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Welfare reform letter to House Ways and Means",
+     "url": "https://americansforprosperity.org/policy-corner/welfare-reform-letter/",
+     "date": "2026-09-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "27 GOP Health Care Affordability Wins Nobody's Talking About",
+     "url": "https://americansforprosperity.org/policy-corner/27-gop-health-care-affordability-wins-nobodys-talking-about/",
+     "date": "2026-06-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "The Upward Mobility Act Is a Step Forward on Welfare Reform",
+     "url": "https://americansforprosperity.org/policy-corner/the-upward-mobility-act-is-a-step-forward-on-welfare-reform/",
+     "date": "2026-06-12",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "energy-permitting",
+   "title": "Energy and permitting",
+   "short": "Energy",
+   "category": "Energy, tech and housing",
+   "updated": "2026-12-25",
+   "summary": "Build more energy of every kind, faster, and let competition decide the mix.",
+   "points": [
+    "Approvals take four to five years on average and add to power bills (AFP cites McKinsey).",
+    "Delays cost at least 50,000 jobs and about $75 billion, by AFP's own report.",
+    "Competition among builders lowers the cost of power lines."
+   ],
+   "supports": [
+    "The Bipartisan American Affordability and Jobs Act (BAAJA), signed December 3, 2026: deadlines, narrower reviews and limits on lawsuits.",
+    "Advanced nuclear and faster NRC reviews.",
+    "Ending right-of-first-refusal laws for power lines.",
+    "A temporary federal gas tax break was worth considering during the Iran war, though not enough alone."
+   ],
+   "opposes": [
+    "The Inflation Reduction Act's energy subsidies.",
+    "Green New Deal plans and public ownership of energy."
+   ],
+   "states": [
+    "Montana: repealed its right-of-first-refusal law.",
+    "Indiana: opposed Duke Energy's 11% rate increase over three years."
+   ],
+   "changes": [
+    "Older pages ask Congress to pass the SPEED and PERMIT Acts. Those pushes led to BAAJA, now law. Say reform passed, and check what AFP asks for next."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "BAAJA Blasted Into Law, Hallelujah",
+     "url": "https://americansforprosperity.org/policy-corner/baaja-blasted-into-law-hallelujah/",
+     "date": "2026-12-03",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Applauds President Trump for Signing Historic Permitting Reform into Law",
+     "url": "https://americansforprosperity.org/press-release/afp-applauds-president-trump-for-signing-historic-permitting-reform-into-law-launches-six-figure-ad-campaign-thanking-bipartisan-leaders/",
+     "date": "2026-12-03",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP-IN Opposes Duke Energy's Rate Hike",
+     "url": "https://americansforprosperity.org/press-release/afp-in-opposes-duke-energys-rate-hike-indiana-needs-reforms-that-lower-costs-not-artificial-increases/",
+     "date": "2026-12-02",
+     "publisher": "AFP-Indiana"
+    },
+    {
+     "title": "Government Affairs",
+     "url": "https://americansforprosperity.org/government-affairs/",
+     "date": "2026-11-16",
+     "publisher": "AFP"
+    },
+    {
+     "title": "What would publicly owned energy actually look like?",
+     "url": "https://americansforprosperity.org/blog/what-would-publicly-owned-energy-actually-look-like/",
+     "date": "2026-10-26",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Recasting Energy Regulation After Loper Bright",
+     "url": "https://americansforprosperity.org/policy-corner/recasting-energy-regulation-after-loper-bright/",
+     "date": "2026-08-10",
+     "publisher": "AFP"
+    },
+    {
+     "title": "DSA's Policy Wish List Lives in a Fantasy Land",
+     "url": "https://americansforprosperity.org/policy-corner/dsas-policy-wish-list-lives-in-a-fantasy-land/",
+     "date": "2026-07-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "The Longer This Conflict Drags On",
+     "url": "https://americansforprosperity.org/press-release/the-longer-this-conflict-drags-on-the-higher-the-likelihood-of-prolonged-economic-pain/",
+     "date": "2026-05-11",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Go for Gold on Permitting Reform",
+     "url": "https://americansforprosperity.org/policy-corner/go-for-gold-on-permitting-reform/",
+     "date": "2026-02-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "A Lookback on AFP's 2025 Policy Successes",
+     "url": "https://americansforprosperity.org/policy-corner/a-lookback-on-afps-2025-policy-successes/",
+     "date": "2025-12-15",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Right of First Refusal Laws Hurt Consumers",
+     "url": "https://americansforprosperity.org/policy-corner/right-of-first-refusal-laws-hurt-consumers/",
+     "date": "2025-10-09",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Congress Should Dismantle the Inflation Reduction Act",
+     "url": "https://americansforprosperity.org/policy-corner/congress-should-dismantle-the-inflation-reduction-act/",
+     "date": "2025-05-02",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "climate-rules",
+   "title": "Climate and environmental rules",
+   "short": "Climate",
+   "category": "Energy, tech and housing",
+   "updated": "2026-12-25",
+   "summary": "Congress, not agencies, should decide climate policy, and rules should weigh costs honestly.",
+   "points": [
+    "The 2009 endangerment finding supported rules that raised the price of cars, fuel and power.",
+    "California's waivers let one state shape the national car market."
+   ],
+   "supports": [
+    "Repeal of the endangerment finding.",
+    "The administration's update of the federal waters rule (WOTUS)."
+   ],
+   "opposes": [
+    "The EV mandate (2024 key vote).",
+    "Carbon taxes. The post I read is from 2018, so confirm it."
+   ],
+   "states": [],
+   "changes": [],
+   "gaps": [
+    "No statement found on climate science itself."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AFP Foundation comment on the WOTUS rule",
+     "url": "https://americansforprosperity.org/policy-corner/americans-for-prosperity-foundation-files-comment-supporting-the-administrations-continuing-efforts-to-update-and-further-improve-key-wotus-rule/",
+     "date": "2026-10-13",
+     "publisher": "AFP Foundation"
+    },
+    {
+     "title": "Recasting Energy Regulation After Loper Bright",
+     "url": "https://americansforprosperity.org/policy-corner/recasting-energy-regulation-after-loper-bright/",
+     "date": "2026-08-10",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Foundation on repeal of the endangerment finding",
+     "url": "https://americansforprosperity.org/policy-corner/americans-for-prosperity-foundation-applauds-trump-epas-decision-to-repeal-endangerment-finding-and-restore-democratic-accountability/",
+     "date": "2026-02-17",
+     "publisher": "AFP Foundation"
+    },
+    {
+     "title": "Key Vote Alert archive, page 4 (2024 alerts)",
+     "url": "https://americansforprosperity.org/category/key-vote-alert/page/4/",
+     "date": "2024-09-20",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Five myths about the latest carbon tax proposal",
+     "url": "https://americansforprosperity.org/blog/five-myths-about-the-latest-carbon-tax-proposal/",
+     "date": "2018-08-21",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "ai-tech",
+   "title": "AI, data centers and tech rules",
+   "short": "AI and tech",
+   "category": "Energy, tech and housing",
+   "updated": "2026-12-25",
+   "summary": "Let people build and try new technology under the laws we already have, and make data centers pay their own way.",
+   "points": [
+    "Existing laws already offer real safeguards, so new AI rules aren't needed now.",
+    "A patchwork of state AI laws raises costs and favors big firms.",
+    "Grid problems came before AI; pausing data centers doesn't fix them."
+   ],
+   "supports": [
+    "Temporary federal preemption of certain state AI laws.",
+    "Right to Compute laws, regulatory sandboxes and no special AI taxes.",
+    "Protections so households don't pay for data center power, such as Ohio HB 706.",
+    "Off-grid and on-site power for data centers."
+   ],
+   "opposes": [
+    "Data center moratoriums, such as New York's A. 11560.",
+    "Tax breaks for data centers that similar businesses don't get.",
+    "The GAIN AI Act and broad chip export limits.",
+    "Required age checks online."
+   ],
+   "states": [
+    "Nevada: applauded an order making data centers that get tax breaks cover their own power.",
+    "Ohio: supports the Right to Compute Act, HB 392.",
+    "Ohio lists an app age-verification bill among its priorities, while the national group opposes federal age-check mandates. My notes don't show which way Ohio leans, so check."
+   ],
+   "changes": [],
+   "gaps": [
+    "No statement found on the AI chip export bill passed in December 2026."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AI, Energy and Emerging Tech State Policy Playbook",
+     "url": "https://americansforprosperity.org/policy-corner/ai-energy-and-emerging-tech-state-policy-playbook/",
+     "date": "2026-12-15",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP-OH 2026 lame duck priorities: 21 bills",
+     "url": "https://americansforprosperity.org/press-release/afp-oh-outlines-2026-lame-duck-priorities-21-bills-that-advance-economic-freedom-and-limited-government/",
+     "date": "2026-11-16",
+     "publisher": "AFP-Ohio"
+    },
+    {
+     "title": "AFP-NV on Governor Lombardo's data center order",
+     "url": "https://americansforprosperity.org/press-release/afp-nv-applauds-governor-lombardos-action-to-protect-ratepayers-on-data-center-growth/",
+     "date": "2026-09-21",
+     "publisher": "AFP-Nevada"
+    },
+    {
+     "title": "Concerns Regarding Proposed Age Verification Mandates",
+     "url": "https://americansforprosperity.org/policy-corner/privacy-security-and-first-amendment-concerns-regarding-proposed-age-verification-mandates/",
+     "date": "2026-02-18",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Coalition letter on federal AI preemption (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/01/AFP-Federal-AI-Preemption-Coalition-Letter.pdf",
+     "date": "2026-01-28",
+     "publisher": "AFP and coalition"
+    },
+    {
+     "title": "President Trump is Right: Data Centers Should Pay Their Own Way",
+     "url": "https://americansforprosperity.org/policy-corner/president-trump-is-right-data-centers-should-pay-their-own-way/",
+     "date": "2026-01-15",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AI Policy Reform Playbook (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/01/AFP-AI-Policy-Reform-Playbook.pdf",
+     "date": "2026-01-14",
+     "publisher": "AFP"
+    },
+    {
+     "title": "GAIN or Lose Act",
+     "url": "https://americansforprosperity.org/policy-corner/gain-or-lose-act-a-bill-that-could-undermine-u-s-innovation/",
+     "date": "2025-10-27",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "privacy-surveillance",
+   "title": "Privacy and surveillance",
+   "short": "Privacy",
+   "category": "Energy, tech and housing",
+   "updated": "2026-12-25",
+   "summary": "Government needs a warrant to search Americans' messages, data and movements.",
+   "points": [
+    "Section 702 has become a way to search Americans' messages without a warrant.",
+    "Buying data from brokers gets around the Fourth Amendment."
+   ],
+   "supports": [
+    "A warrant requirement and a ban on buying brokered data in any FISA 702 renewal."
+   ],
+   "opposes": [
+    "Mandatory driver-monitoring technology in new cars.",
+    "Renewing Section 702 without reform."
+   ],
+   "states": [],
+   "changes": [],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Government Control of Your Car Won't Make You More Safe",
+     "url": "https://americansforprosperity.org/policy-corner/government-control-of-your-car-wont-make-you-more-safe/",
+     "date": "2026-05-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Letter: Protect Fourth Amendment Rights in the Next Reauthorization of FISA Section 702",
+     "url": "https://americansforprosperity.org/policy-corner/letter-of-support-protect-fourth-amendment-rights-in-the-next-reauthorization-of-fisa-section-702/",
+     "date": "2026-04-10",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "digital-money",
+   "title": "Crypto and digital money",
+   "short": "Crypto",
+   "category": "Energy, tech and housing",
+   "updated": "2026-12-25",
+   "summary": "Clear, light rules for digital assets, and no government digital dollar.",
+   "points": [
+    "A central bank digital currency could let government track spending."
+   ],
+   "supports": [
+    "GENIUS Act (stablecoins), S. 1582.",
+    "Digital Market Clarity Act, H.R. 3633.",
+    "Anti-CBDC Surveillance State Act, H.R. 1919."
+   ],
+   "opposes": [
+    "A Federal Reserve digital currency."
+   ],
+   "states": [],
+   "changes": [
+    "The latest page I found is from July 2025, so check where these bills stand."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Digital Financial Freedom Moving Through the House",
+     "url": "https://americansforprosperity.org/policy-corner/digital-financial-freedom-moving-through-the-house/",
+     "date": "2025-07-17",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "housing",
+   "title": "Housing",
+   "short": "Housing",
+   "category": "Energy, tech and housing",
+   "updated": "2026-12-25",
+   "summary": "Homes cost too much because rules stop them being built; states and towns should let owners build more.",
+   "points": [
+    "When supply grows, prices fall.",
+    "Federal subsidies crowd out private building and local reform.",
+    "Limits on investors shrink the supply of rentals and infringe property rights."
+   ],
+   "supports": [
+    "Zoning reform: accessory units, smaller lots, more manufactured homes.",
+    "Ending the permanent chassis rule for manufactured homes.",
+    "Selling spare federal land for homes."
+   ],
+   "opposes": [
+    "Rent control.",
+    "Bans or caps on investors owning single-family homes.",
+    "New federal housing grants and subsidies."
+   ],
+   "states": [
+    "Pennsylvania: backed House Bill 2186 to legalize accessory units.",
+    "New Hampshire: ten bills in 2025 eased building limits.",
+    "Ohio: zoning streamlining and state limits on local short-term rental rules are priorities."
+   ],
+   "changes": [
+    "The ROAD to Housing Act became law on July 11, 2026. AFP's verdict is mixed: good deregulation, too large a federal role."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AFP-OH 2026 lame duck priorities: 21 bills",
+     "url": "https://americansforprosperity.org/press-release/afp-oh-outlines-2026-lame-duck-priorities-21-bills-that-advance-economic-freedom-and-limited-government/",
+     "date": "2026-11-16",
+     "publisher": "AFP-Ohio"
+    },
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Fight Socialism",
+     "url": "https://americansforprosperity.org/fight-socialism/",
+     "date": "2026-10-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "A Mixed Verdict on the 21st Century ROAD to Housing Act",
+     "url": "https://americansforprosperity.org/policy-corner/national-law-review-a-mixed-verdict-on-the-21st-century-road-to-housing-act/",
+     "date": "2026-08-17",
+     "publisher": "AFP"
+    },
+    {
+     "title": "What Congress Gets Right, and Wrong, on Housing Reform",
+     "url": "https://americansforprosperity.org/policy-corner/what-congress-gets-right-and-wrong-on-housing-reform/",
+     "date": "2026-05-20",
+     "publisher": "AFP"
+    },
+    {
+     "title": "How we can solve the affordability crisis through abundance",
+     "url": "https://americansforprosperity.org/affordability/",
+     "date": "2026-04-30",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Affordability Agenda (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/02/AFP-Affordability-Agenda.pdf",
+     "date": "2026-02-01",
+     "publisher": "AFP"
+    },
+    {
+     "title": "A Lookback on AFP's 2025 Policy Successes",
+     "url": "https://americansforprosperity.org/policy-corner/a-lookback-on-afps-2025-policy-successes/",
+     "date": "2025-12-15",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "k12-education",
+   "title": "K-12 education",
+   "short": "Education",
+   "category": "People and communities",
+   "updated": "2026-12-25",
+   "summary": "Fund students, not systems, so every family can choose what works.",
+   "points": [
+    "Parents, teachers and communities know students better than Washington.",
+    "Spending has roughly doubled since the 1970s while scores have stalled."
+   ],
+   "supports": [
+    "Universal education savings accounts or credits open to every student.",
+    "Open enrollment in public schools regardless of address.",
+    "The federal education tax credit, with states opting in.",
+    "Moving power out of the U.S. Department of Education."
+   ],
+   "opposes": [
+    "New reporting rules on homeschool families, such as New Jersey S.5013."
+   ],
+   "states": [
+    "Counted as fully funded for all students: AZ, AR, FL, IA, IN, NH, NC and OH.",
+    "Partly funded: ID, LA, TN and TX.",
+    "New Jersey: praised Governor Sherrill for opting in to the federal credit.",
+    "West Virginia, Mississippi and North Dakota: student-based funding or savings accounts are priorities."
+   ],
+   "changes": [],
+   "gaps": [
+    "The 2026 funding report takes no position on curriculum or testing."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AFP, Jersey 1st on New Jersey joining the federal education tax credit",
+     "url": "https://americansforprosperity.org/press-release/afp-jersey-1st-applaud-gov-sherrills-decision-to-opt-into-federal-education-scholarship-program/",
+     "date": "2026-12-21",
+     "publisher": "AFP-New Jersey"
+    },
+    {
+     "title": "AFP Blasts S.5013",
+     "url": "https://americansforprosperity.org/press-release/afp-blasts-s-5013-as-government-overreach-targeting-homeschool-nonpublic-school-families/",
+     "date": "2026-12-17",
+     "publisher": "AFP-New Jersey"
+    },
+    {
+     "title": "When government involvement backfires",
+     "url": "https://americansforprosperity.org/blog/why-government-involvement-often-fails/",
+     "date": "2026-12-11",
+     "publisher": "AFP"
+    },
+    {
+     "title": "2027 Pathway to Prosperity legislative agenda",
+     "url": "https://americansforprosperity.org/press-release/afp-wv-releases-2027-pathway-to-prosperity-legislative-agenda/",
+     "date": "2026-12-01",
+     "publisher": "AFP-West Virginia"
+    },
+    {
+     "title": "I Am For",
+     "url": "https://americansforprosperity.org/i-am-for/",
+     "date": "2026-07-14",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Education issue page",
+     "url": "https://americansforprosperity.org/education/",
+     "date": "2026-03-31",
+     "publisher": "AFP"
+    },
+    {
+     "title": "ND Road to Opportunity policy agenda for 2027",
+     "url": "https://nd.americansforprosperity.org/newsroom/americans-for-prosperity-north-dakota-unveils-nd-road-to-opportunity-policy-agenda-for-2027/",
+     "date": "2026-02-04",
+     "publisher": "AFP-North Dakota"
+    },
+    {
+     "title": "Universal Educational Choice report (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/01/Universal-Educational-Choice-Report.pdf",
+     "date": "2026-01-27",
+     "publisher": "AFP"
+    },
+    {
+     "title": "601 Blueprint legislative agenda",
+     "url": "https://americansforprosperity.org/press-release/afp-ms-introduces-601-blueprint-a-legislative-agenda-to-build-a-better-mississippi/",
+     "date": "2026-01-05",
+     "publisher": "AFP-Mississippi"
+    },
+    {
+     "title": "AFP on unwinding the federal government's power over education",
+     "url": "https://americansforprosperity.org/press-release/afp-applauds-administrations-effort-to-begin-to-unwind-the-federal-governments-power-over-education/",
+     "date": "2025-11-18",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "student-debt",
+   "title": "College costs and student debt",
+   "short": "Student debt",
+   "category": "People and communities",
+   "updated": "2026-12-25",
+   "summary": "Canceling student debt moves the bill to people who didn't borrow; fix why tuition rises.",
+   "points": [
+    "Debt cancellation doesn't touch the causes of higher tuition."
+   ],
+   "supports": [
+    "Growth and higher wages, and tackling the causes of tuition increases."
+   ],
+   "opposes": [
+    "Mass student debt cancellation and free college for all."
+   ],
+   "states": [],
+   "changes": [],
+   "gaps": [
+    "No detailed current plan found for bringing tuition down."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Fight Socialism",
+     "url": "https://americansforprosperity.org/fight-socialism/",
+     "date": "2026-10-01",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "immigration",
+   "title": "Immigration and border security",
+   "short": "Immigration",
+   "category": "People and communities",
+   "updated": "2026-12-25",
+   "summary": "A secure border and a working legal immigration system belong together.",
+   "points": [
+    "The border is now under control, and the gains should be protected.",
+    "Talent from abroad makes America stronger, especially against China.",
+    "Newcomers should be judged as individuals."
+   ],
+   "supports": [
+    "More border agents, barriers in key places, roads and technology.",
+    "Replacing the H-1B lottery with a skilled worker visa based on pay and location.",
+    "Self-petitions for entrepreneurs and Heartland Visas for counties that opt in.",
+    "Better visas for seasonal farm workers.",
+    "Visible ID, body cameras and stronger oversight in enforcement."
+   ],
+   "opposes": [
+    "Country quotas set in 1990 and decades-long waits.",
+    "Shutdowns used to fight over immigration policy."
+   ],
+   "states": [],
+   "changes": [
+    "Dreamers: AFP asked Congress for a permanent solution in 2022. I found nothing newer, and the 2026 paper doesn't mention them. Treat this as an older position to confirm."
+   ],
+   "gaps": [
+    "No position found on how many people should be deported, on military deportation flights, or on a path to status for all unauthorized immigrants."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "How America Recognized My Family's Dignity",
+     "url": "https://americansforprosperity.org/policy-corner/how-america-recognized-my-familys-dignity/",
+     "date": "2026-10-28",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Immigration issue page",
+     "url": "https://americansforprosperity.org/immigration/",
+     "date": "2026-03-31",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP Applauds White House Commitments in Effort to Reopen DHS",
+     "url": "https://ak.americansforprosperity.org/2026/03/19/afp-applauds-white-house-commitments-in-effort-to-reopen-dhs/",
+     "date": "2026-03-19",
+     "publisher": "AFP-Alaska"
+    },
+    {
+     "title": "Pillar 2: Strengthening American Competitiveness (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/03/Pillar-2-American-Competitveness.pdf",
+     "date": "2026-03-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP report from the border: The wins, and what comes next",
+     "url": "https://americansforprosperity.org/blog/is-the-us-border-crisis-finally-under-control-heres-what-changed/",
+     "date": "2026-01-09",
+     "publisher": "AFP"
+    },
+    {
+     "title": "AFP and LIBRE on Dreamers after court ruling",
+     "url": "https://americansforprosperity.org/press-release/afp-libre-latest-lower-court-ruling-underscores-the-need-for-congress-to-protect-dreamers/",
+     "date": "2022-10-07",
+     "publisher": "AFP and LIBRE"
+    }
+   ]
+  },
+  {
+   "id": "public-safety",
+   "title": "Public safety and criminal justice",
+   "short": "Public safety",
+   "category": "People and communities",
+   "updated": "2026-12-25",
+   "summary": "Fund police, focus them on violent crime, and help people rebuild their lives after prison.",
+   "points": [
+    "Too few serious crimes are reported or solved.",
+    "Fair, proportionate sentences deserve case-by-case review."
+   ],
+   "supports": [
+    "Proper police funding and focused violence reduction.",
+    "Reentry and second-chance laws.",
+    "Letting judges weigh First Step Act sentence gaps in early release requests.",
+    "Reform of civil asset forfeiture."
+   ],
+   "opposes": [
+    "Cutting police budgets."
+   ],
+   "states": [
+    "Kansas: helped pass forfeiture reform, SB 458, in 2024.",
+    "Alabama: supported the Second Chance Act, SB 156, in 2025."
+   ],
+   "changes": [
+    "Little new material: the issue page still leads with 2022 to 2025 items. Kennedy's papers may update this most."
+   ],
+   "gaps": [
+    "No position found on the death penalty or on bail."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Congress Should Amend Federal Sentencing Law",
+     "url": "https://americansforprosperity.org/policy-corner/following-supreme-court-interpretation-congress-should-amend-federal-sentencing-law/",
+     "date": "2026-08-24",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Criminal Justice issue page",
+     "url": "https://americansforprosperity.org/criminal-justice/",
+     "date": "2026-03-31",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Now is the time for our leaders to take violent crime seriously",
+     "url": "https://americansforprosperity.org/blog/public-safety-coalition-to-reduce-violent-crime/",
+     "date": "2022-08-12",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "cannabis",
+   "title": "Cannabis and hemp",
+   "short": "Cannabis",
+   "category": "People and communities",
+   "updated": "2026-12-25",
+   "summary": "End the federal ban and let states decide.",
+   "points": [
+    "Federal law clashes with state markets and leaves people who follow state rules at risk.",
+    "A hemp ban would hurt honest small firms and do little against bad sellers."
+   ],
+   "supports": [
+    "The December 2025 order to reschedule cannabis, as a first step.",
+    "The States Reform Act.",
+    "Federal hemp safety and labeling standards that respect state rules."
+   ],
+   "opposes": [
+    "A federal ban on hemp products with any measurable THC."
+   ],
+   "states": [],
+   "changes": [
+    "The States Reform Act page dates from 2021; the issue page still asks for it."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Criminal Justice issue page",
+     "url": "https://americansforprosperity.org/criminal-justice/",
+     "date": "2026-03-31",
+     "publisher": "AFP"
+    },
+    {
+     "title": "An Important Step to Modernizing Federal Cannabis Policy",
+     "url": "https://americansforprosperity.org/press-release/an-important-step-to-modernizing-federal-cannabis-policy/",
+     "date": "2025-12-18",
+     "publisher": "AFP"
+    },
+    {
+     "title": "A Smarter Path Forward on Hemp Regulation",
+     "url": "https://americansforprosperity.org/policy-corner/a-smarter-path-forward-on-hemp-regulation/",
+     "date": "2025-07-25",
+     "publisher": "AFP"
+    },
+    {
+     "title": "What is the Purpose of the States Reform Act?",
+     "url": "https://americansforprosperity.org/purpose-of-the-states-reform-act/",
+     "date": "2021-11-19",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "free-speech",
+   "title": "Free speech and donor privacy",
+   "short": "Free speech",
+   "category": "People and communities",
+   "updated": "2026-12-25",
+   "summary": "People should be free to speak, join and give without government pressure or exposure.",
+   "points": [
+    "Free speech is the base the other freedoms stand on.",
+    "Forced donor lists invite harassment and chill speech."
+   ],
+   "supports": [
+    "State laws that protect donor privacy.",
+    "Keeping government out of deciding what is misinformation."
+   ],
+   "opposes": [
+    "Montana I-194, which would bar organizations from spending on elections and ballot issues.",
+    "The DISCLOSE Act.",
+    "Disinformation boards and cancel culture.",
+    "Required age checks online, partly on speech grounds."
+   ],
+   "states": [],
+   "changes": [
+    "Section 230: AFP's seven principles against policing online speech date from 2019. Confirm before using them as current."
+   ],
+   "gaps": [
+    "No recent statement found on campus speech codes."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AFP-MT Opposes I-194",
+     "url": "https://americansforprosperity.org/press-release/afp-mt-opposes-i-194-warns-measure-would-silence-montanans-threaten-businesses/",
+     "date": "2026-09-29",
+     "publisher": "AFP-Montana"
+    },
+    {
+     "title": "Free Speech issue page",
+     "url": "https://americansforprosperity.org/free-speech/",
+     "date": "2026-03-31",
+     "publisher": "AFP"
+    },
+    {
+     "title": "First Amendment History",
+     "url": "https://americansforprosperity.org/policy-corner/first-amendment-history-the-origins-and-evolution-of-free-speech/",
+     "date": "2026-03-30",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Concerns Regarding Proposed Age Verification Mandates",
+     "url": "https://americansforprosperity.org/policy-corner/privacy-security-and-first-amendment-concerns-regarding-proposed-age-verification-mandates/",
+     "date": "2026-02-18",
+     "publisher": "AFP"
+    },
+    {
+     "title": "A Lookback on AFP's 2025 Policy Successes",
+     "url": "https://americansforprosperity.org/policy-corner/a-lookback-on-afps-2025-policy-successes/",
+     "date": "2025-12-15",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Why free speech depends on privacy",
+     "url": "https://americansforprosperity.org/blog/why-free-speech-depends-on-privacy-and-how-we-protect-it/",
+     "date": "2025-02-06",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Key Vote Alert: Vote NO on the DISCLOSE Act",
+     "url": "https://americansforprosperity.org/key-vote-alert/key-vote-alert-vote-no-on-disclose-act-s-4822/",
+     "date": "2022-09-20",
+     "publisher": "AFP"
+    },
+    {
+     "title": "7 principles for reforming Section 230",
+     "url": "https://americansforprosperity.org/7-principles-for-reforming-section-230-and-none-include-policing-internet-speech/",
+     "date": "2019-07-16",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "regulation",
+   "title": "Regulation and agency power",
+   "short": "Regulation",
+   "category": "Government and the courts",
+   "updated": "2026-12-25",
+   "summary": "Elected lawmakers, not agencies, should approve costly rules, and old rules should expire.",
+   "points": [
+    "Rules act like laws but are written by people no one elected.",
+    "Courts should read the law for themselves."
+   ],
+   "supports": [
+    "REINS Acts, federal and state.",
+    "Ending judicial deference to agencies in the states.",
+    "Sunset reviews and public access to agency guidance.",
+    "Midnight Rules Relief Act and Reorganizing Government Act."
+   ],
+   "opposes": [
+    "Binding rules built on vague laws."
+   ],
+   "states": [
+    "REINS became law in South Carolina and Tennessee in 2026, with a partial version in South Dakota; it stalled in Missouri, Michigan and Iowa.",
+    "Oklahoma: first state to require a portal for state and federal guidance.",
+    "Ohio: HB 11 (REINS) and a universal sandbox lead its list."
+   ],
+   "changes": [],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AFP-OH 2026 lame duck priorities: 21 bills",
+     "url": "https://americansforprosperity.org/press-release/afp-oh-outlines-2026-lame-duck-priorities-21-bills-that-advance-economic-freedom-and-limited-government/",
+     "date": "2026-11-16",
+     "publisher": "AFP-Ohio"
+    },
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Regulatory Reform one-pager 2026 (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2026/07/AFP-2026-Regulatory-Reform-One-Pager.pdf",
+     "date": "2026-07-08",
+     "publisher": "AFP"
+    },
+    {
+     "title": "2026 State Session Wrap-Up: REINS Advances in the States",
+     "url": "https://americansforprosperity.org/policy-corner/2026-state-session-wrap-up-reins-advances-in-the-states/",
+     "date": "2026-07-07",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Make Government Work",
+     "url": "https://americansforprosperity.org/make-government-work/",
+     "date": "2026-04-01",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "courts",
+   "title": "Judges, courts and Congress's role",
+   "short": "Courts",
+   "category": "Government and the courts",
+   "updated": "2026-12-25",
+   "summary": "Judges should apply the law as written, and Congress should answer rulings by changing the law.",
+   "points": [
+    "No selection method guarantees skill; judicial philosophy matters more.",
+    "Congress rarely uses its power to amend a law after a ruling."
+   ],
+   "supports": [
+    "The federal model for states: governor nominates, legislature confirms.",
+    "Ending the Missouri Plan, in which commissions screen judges.",
+    "Originalist and textualist judges."
+   ],
+   "opposes": [
+    "Changing the size or makeup of the Supreme Court, and ending the filibuster."
+   ],
+   "states": [
+    "Kansas: campaigned for a yes on Amendment 1, to elect Supreme Court justices. The national report ranks the federal model first and calls partisan elections effective."
+   ],
+   "changes": [
+    "Kansas voters rejected Amendment 1 on August 4, 2026, by news reports."
+   ],
+   "gaps": [],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "Memo: What Voters Told Us in 2026, and Where We Go from Here",
+     "url": "https://americansforprosperity.org/press-release/memo-what-voters-told-us-in-2026-and-where-we-go-from-here/",
+     "date": "2026-11-04",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Congress Has the Floor",
+     "url": "https://americansforprosperity.org/policy-corner/congress-has-the-floor-how-lawmakers-can-respond-to-supreme-court-rulings/",
+     "date": "2026-08-12",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Take Back the Bench (Kansas)",
+     "url": "https://americansforprosperity.org/takebackthebench/",
+     "date": "2026",
+     "publisher": "AFP-Kansas"
+    },
+    {
+     "title": "The Judges We Choose report (PDF)",
+     "url": "https://americansforprosperity.org/wp-content/uploads/2025/12/Judges-We-Choose-Report.pdf",
+     "date": "2025-12-01",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "foreign-policy",
+   "title": "War, defense and alliances",
+   "short": "Foreign policy",
+   "category": "America and the world",
+   "updated": "2026-12-25",
+   "summary": "Use force rarely, only for vital American interests, and only with Congress on board.",
+   "points": [
+    "Permanent bases and open-ended wars cost lives and money with little gain.",
+    "The Iran war raised fuel, food and shipping costs for families.",
+    "Europe can and should lead its own defense."
+   ],
+   "supports": [
+    "Ending the Iran conflict and reopening the Strait of Hormuz.",
+    "A smaller, more distant Middle East presence.",
+    "Congress voting on war powers and repealing old war authorizations.",
+    "Fewer U.S. troops in Europe."
+   ],
+   "opposes": [
+    "The Iran war funding request as written.",
+    "Nation-building and top-down democracy promotion."
+   ],
+   "states": [],
+   "changes": [
+    "Ukraine: the only position I found is from 2022, asking for oversight and offsets rather than opposing aid."
+   ],
+   "gaps": [
+    "No position found on Cuba, Taiwan, or the war in Gaza."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "The Economic Costs of the Conflict with Iran",
+     "url": "https://americansforprosperity.org/policy-corner/the-economic-costs-of-the-conflict-with-iran/",
+     "date": "2026-12-18",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Intelligence Report, November 2026",
+     "url": "https://americansforprosperity.org/newsroom/intelligence-report/november-2026-cost-of-living-was-voters-top-concern-all-year/",
+     "date": "2026-11-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "What Does America Actually Need from the Middle East?",
+     "url": "https://americansforprosperity.org/policy-corner/what-does-america-actually-need-from-the-middle-east/",
+     "date": "2026-09-24",
+     "publisher": "AFP"
+    },
+    {
+     "title": "The Europe Force Posture Review",
+     "url": "https://americansforprosperity.org/policy-corner/the-europe-force-posture-review-moving-burden-shifting-from-rhetoric-to-reality/",
+     "date": "2026-07-29",
+     "publisher": "CVA, published by AFP"
+    },
+    {
+     "title": "Don't Rubber-Stamp the Iran Supplemental",
+     "url": "https://americansforprosperity.org/policy-corner/dont-rubber-stamp-the-iran-supplemental/",
+     "date": "2026-07-10",
+     "publisher": "CVA, published by AFP"
+    },
+    {
+     "title": "The Last Full Measure of Devotion, and a Foreign Policy That Honors It",
+     "url": "https://americansforprosperity.org/policy-corner/what-is-the-last-full-measure-of-devotion-and-what-it-means-today/",
+     "date": "2026-05-12",
+     "publisher": "AFP"
+    },
+    {
+     "title": "End the Iran Conflict and Refocus on Driving Down Costs",
+     "url": "https://americansforprosperity.org/press-release/end-the-iran-conflict-and-refocus-on-what-matters-most-to-americans-driving-down-costs/",
+     "date": "2026-05-05",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Spending Isn't Enough: NATO Needs Burden-Shifting",
+     "url": "https://americansforprosperity.org/policy-corner/spending-isnt-enough-nato-needs-burden-shifting/",
+     "date": "2026-04-23",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Key Vote Alert: Vote YES on S.A. 3337 (repeal of Iraq AUMFs)",
+     "url": "https://americansforprosperity.org/key-vote-alert/key-vote-alert-vote-yes-on-s-a-3337-to-s-2296/",
+     "date": "2025-10-09",
+     "publisher": "AFP"
+    },
+    {
+     "title": "Why America can't afford to delay scrutiny over Ukraine aid",
+     "url": "https://americansforprosperity.org/blog/american-aid-to-ukraine/",
+     "date": "2022-05-17",
+     "publisher": "AFP"
+    }
+   ]
+  },
+  {
+   "id": "veterans",
+   "title": "Veterans",
+   "short": "Veterans",
+   "category": "America and the world",
+   "updated": "2026-12-25",
+   "summary": "Veterans should be able to choose care outside the VA, with that right fixed in law.",
+   "points": [
+    "Clear legal standards leave no room for officials to narrow access."
+   ],
+   "supports": [
+    "Take Care of America's Veterans Act, H.R. 9237/S. 4744, which passed the House December 17, 2026 and went to the president.",
+    "Notice of community care options and honest wait times."
+   ],
+   "opposes": [
+    "Limiting community care by administrative delay."
+   ],
+   "states": [],
+   "changes": [],
+   "gaps": [
+    "I found no confirmation that the president has signed it yet, as of December 25, 2026."
+   ],
+   "inferred": [],
+   "sources": [
+    {
+     "title": "AFP Applauds House Passage of Landmark Veterans Package",
+     "url": "https://americansforprosperity.org/press-release/afp-applauds-house-passage-of-landmark-veterans-package/",
+     "date": "2026-12-17",
+     "publisher": "AFP"
+    }
+   ]
+  }
+ ],
+ "none": [
+  "Abortion",
+  "Guns and the Second Amendment",
+  "LGBT issues and same-sex marriage",
+  "Voter ID, the SAVE Act and ranked-choice voting",
+  "Federal Reserve rate decisions and independence",
+  "Credit card interest cap",
+  "Cuba, Gaza and Taiwan",
+  "Deportation numbers and military deportation flights",
+  "Death penalty and bail"
+ ]
+}

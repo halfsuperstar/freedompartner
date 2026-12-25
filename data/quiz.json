@@ -1,0 +1,312 @@
+{
+ "courses": [
+  {
+   "id": "voter-contact-check",
+   "title": "Voter Contact Knowledge Check",
+   "pass": 75,
+   "course": "voter-contact"
+  },
+  {
+   "id": "onboarding-check",
+   "title": "Onboarding Knowledge Check",
+   "pass": 70,
+   "course": "onboarding"
+  },
+  {
+   "id": "economics-check",
+   "title": "Economics Knowledge Check",
+   "pass": 70,
+   "course": "economics-101"
+  }
+ ],
+ "decks": [
+  {
+   "id": "policy-land-all",
+   "title": "Policy Land: all issues",
+   "count": 360,
+   "issues": [
+    "*"
+   ]
+  },
+  {
+   "id": "criminal-justice",
+   "title": "Criminal Justice",
+   "count": 32,
+   "issues": [
+    "public-safety",
+    "cannabis"
+   ]
+  },
+  {
+   "id": "economic-policy",
+   "title": "Economic Policy",
+   "count": 40,
+   "issues": [
+    "cost-of-living",
+    "budget-debt",
+    "taxes",
+    "corporate-welfare",
+    "trade-tariffs",
+    "ai-tech"
+   ]
+  },
+  {
+   "id": "foreign-policy",
+   "title": "Foreign Policy",
+   "count": 30,
+   "issues": [
+    "foreign-policy",
+    "veterans"
+   ]
+  },
+  {
+   "id": "foundational-education",
+   "title": "Foundational Education",
+   "count": 25,
+   "issues": [
+    "k12-education",
+    "student-debt"
+   ]
+  },
+  {
+   "id": "free-speech",
+   "title": "Free Speech",
+   "count": 26,
+   "issues": [
+    "free-speech",
+    "privacy-surveillance"
+   ]
+  },
+  {
+   "id": "future-of-work",
+   "title": "Future of Work",
+   "count": 25,
+   "issues": [
+    "jobs-labor"
+   ]
+  },
+  {
+   "id": "government-reform-judicial",
+   "title": "Government Reform & Judicial",
+   "count": 30,
+   "issues": [
+    "regulation",
+    "courts"
+   ]
+  },
+  {
+   "id": "health-care",
+   "title": "Health Care",
+   "count": 32,
+   "issues": [
+    "health-care",
+    "drug-prices",
+    "medicaid-welfare"
+   ]
+  },
+  {
+   "id": "immigration",
+   "title": "Immigration",
+   "count": 25,
+   "issues": [
+    "immigration"
+   ]
+  },
+  {
+   "id": "libre",
+   "title": "The LIBRE Initiative",
+   "count": 35,
+   "issues": []
+  },
+  {
+   "id": "cva",
+   "title": "Concerned Veterans for America",
+   "count": 30,
+   "issues": [
+    "veterans",
+    "foreign-policy"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "quiz": "voter-contact-check",
+   "deck": "Voter Contact Knowledge Check",
+   "q": "What is the primary purpose of voter contact for AFP?",
+   "options": [
+    "Raise donations on the doorstep",
+    "Register new voters only",
+    "Build community relationships and advance grassroots organizing",
+    "Distribute printed materials"
+   ],
+   "answer": 2,
+   "why": "Doors and calls start relationships, and relationships are what grassroots organizing is built on."
+  },
+  {
+   "quiz": "voter-contact-check",
+   "deck": "Voter Contact Knowledge Check",
+   "q": "When canvassing, the best way to open a conversation at the door is to:",
+   "options": [
+    "Launch straight into AFP's policy positions",
+    "Smile, introduce yourself and AFP, then ask an open-ended question",
+    "Hand over a flyer and walk away",
+    "Ask if they voted in the last election first"
+   ],
+   "answer": 1,
+   "why": "People talk to someone they know the name of. An open question gets them talking first."
+  },
+  {
+   "quiz": "voter-contact-check",
+   "deck": "Voter Contact Knowledge Check",
+   "q": "Which tool do AFP field staff use to log every voter interaction?",
+   "options": [
+    "VoteBuilder",
+    "NationBuilder",
+    "i360",
+    "Salesforce"
+   ],
+   "answer": 2,
+   "why": "i360 is where every contact is recorded, so the next person knows what was said."
+  },
+  {
+   "quiz": "voter-contact-check",
+   "deck": "Voter Contact Knowledge Check",
+   "q": "When phone banking, if someone is uninterested or hangs up, you should:",
+   "options": [
+    "Call them back immediately",
+    "Log the contact accurately and move to the next call",
+    "Skip logging the interaction",
+    "Escalate to a supervisor"
+   ],
+   "answer": 1,
+   "why": "An accurate log stops a colleague from calling the same person again tomorrow."
+  },
+  {
+   "quiz": "voter-contact-check",
+   "deck": "Voter Contact Knowledge Check",
+   "q": "A compelling personal story in voter contact should:",
+   "options": [
+    "Be at least 10 minutes long",
+    "Focus only on national politics",
+    "Connect your experience to the voter's everyday concerns",
+    "Avoid any emotional language"
+   ],
+   "answer": 2,
+   "why": "A story lands when the listener sees their own week in it."
+  },
+  {
+   "quiz": "voter-contact-check",
+   "deck": "Voter Contact Knowledge Check",
+   "q": "Data from field shifts should be entered into i360:",
+   "options": [
+    "By the end of the week",
+    "Only if you hit your daily goal",
+    "As soon as possible, ideally same day",
+    "Only for voters who were persuaded"
+   ],
+   "answer": 2,
+   "why": "Details fade overnight, and follow-up depends on them."
+  },
+  {
+   "quiz": "onboarding-check",
+   "deck": "Onboarding Knowledge Check",
+   "q": "What is AFP's primary mission?",
+   "options": [
+    "Raise campaign funds",
+    "Advance economic freedom through education and advocacy",
+    "Manage government contracts",
+    "Provide job placement services"
+   ],
+   "answer": 1,
+   "why": "Everything else staff do supports educating people and advocating for economic freedom."
+  },
+  {
+   "quiz": "onboarding-check",
+   "deck": "Onboarding Knowledge Check",
+   "q": "Which best describes a \"Field Op\" at AFP?",
+   "options": [
+    "Office administrator",
+    "Data analyst",
+    "Community outreach and grassroots organizer",
+    "IT support technician"
+   ],
+   "answer": 2,
+   "why": "Field staff work in communities, organizing people face to face."
+  },
+  {
+   "quiz": "onboarding-check",
+   "deck": "Onboarding Knowledge Check",
+   "q": "When you have a question about policy, your first step should be to:",
+   "options": [
+    "Post on social media",
+    "Ask First, consult your supervisor or the A.F.P. platform",
+    "Guess and proceed",
+    "Email the CEO"
+   ],
+   "answer": 1,
+   "why": "Asking first keeps every staff member giving the same, accurate answer."
+  },
+  {
+   "quiz": "onboarding-check",
+   "deck": "Onboarding Knowledge Check",
+   "q": "AFP stands for:",
+   "options": [
+    "American Free Press",
+    "Americans for Prosperity",
+    "Association of Field Professionals",
+    "Advanced Federal Programs"
+   ],
+   "answer": 1,
+   "why": "Watch for news credited to \"AFP\": that is usually Agence France-Presse, a news agency."
+  },
+  {
+   "quiz": "economics-check",
+   "deck": "Economics Knowledge Check",
+   "q": "What does \"regulatory capture\" mean?",
+   "options": [
+    "When regulations are too strict",
+    "When regulated industries influence the agencies overseeing them",
+    "When the government captures assets",
+    "When markets are de-regulated"
+   ],
+   "answer": 1,
+   "why": "The industry being regulated ends up shaping the rules, often to keep competitors out."
+  },
+  {
+   "quiz": "economics-check",
+   "deck": "Economics Knowledge Check",
+   "q": "A \"talking point\" is most effective when it:",
+   "options": [
+    "Uses technical jargon",
+    "Connects to the listener's everyday experience",
+    "Is memorized word-for-word",
+    "Is longer and more detailed"
+   ],
+   "answer": 1,
+   "why": "People remember what touches their own lives, not jargon."
+  },
+  {
+   "deck": "policy-land-all",
+   "q": "In AFP's Quorum system, when does legislation need to be vetted by the HQ Policy team?",
+   "options": [
+    "For every bill tracked in Quorum",
+    "When a bill will be on a scorecard, receive a key vote letter, or AFP will take a public stance",
+    "Only for federal legislation",
+    "Only for bills with bipartisan support"
+   ],
+   "answer": 1,
+   "why": "HQ Policy review is required when a bill will be on a scorecard, will receive a key vote letter, or if AFP will take a public stance, because HQ Policy has the best knowledge of how a bill advances AFP's vision."
+  },
+  {
+   "deck": "policy-land-all",
+   "q": "AFP believes that when someone has fulfilled the debt they owe to society, we should incentivize them to become productive citizens.",
+   "options": [
+    "True",
+    "False"
+   ],
+   "answer": 0,
+   "why": "AFP holds that accountability is essential but once someone has fulfilled their debt, it is essential to incentivize them to become productive members of their communities.",
+   "fixed": true
+  }
+ ]
+}

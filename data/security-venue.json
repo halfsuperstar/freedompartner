@@ -1,0 +1,207 @@
+{
+ "id": "venue",
+ "title": "Venue walk-through",
+ "intro": "Walk the venue with this open. A \"No\" becomes an open gap with a fix.",
+ "sources": [
+  {
+   "title": "CISA: Protecting Patrons at Public Gathering Locations",
+   "url": "https://www.cisa.gov/sites/default/files/2025-08/Protecting-Patrons-at-Public-Gathering-Locations_508_20250805.pdf"
+  },
+  {
+   "title": "CISA: Mass Gathering Security Planning Tool",
+   "url": "https://www.cisa.gov/resources-tools/resources/mass-gathering-security-planning-tool"
+  }
+ ],
+ "sections": [
+  {
+   "name": "Plan and people",
+   "q": [
+    {
+     "t": "Is one named person in charge of safety for the whole event?",
+     "w": 3,
+     "f": "Name one safety lead and one backup, and give every team member their numbers."
+    },
+    {
+     "t": "Is there a written emergency plan covering evacuation, shelter and medical help?",
+     "w": 3,
+     "f": "Write a one-page plan: who calls 911, who opens exits, where people go, who counts staff."
+    },
+    {
+     "t": "Have staff and volunteers been briefed on their emergency jobs?",
+     "w": 3,
+     "f": "Hold a short briefing before doors open and have each person repeat back their job."
+    },
+    {
+     "t": "Have you looked at threats, protests or online chatter about this event, topic or speaker?",
+     "w": 3,
+     "f": "Ask your security contact for a review, and tell local police about anything specific."
+    },
+    {
+     "t": "Has local law enforcement been told about the event where size or topic calls for it?",
+     "w": 2,
+     "f": "Call the non-emergency line with the date, address, expected crowd and your lead's number."
+    },
+    {
+     "t": "Is there enough security for the crowd size and the speakers?",
+     "w": 2,
+     "f": "Ask the venue or your security contact what they recommend and add trained staff."
+    }
+   ]
+  },
+  {
+   "name": "Arrival and entrances",
+   "q": [
+    {
+     "t": "Is there one controlled entrance for guests, with greeters watching it?",
+     "w": 3,
+     "f": "Close extra guest doors from the outside, keep them open as exits, and staff the main door."
+    },
+    {
+     "t": "Are staff-only and back doors secured from the outside and checked during the event?",
+     "w": 2,
+     "f": "Assign someone to check each non-public door on a schedule."
+    },
+    {
+     "t": "Is there a way to check guests against registration or tickets?",
+     "w": 2,
+     "f": "Set up sign-in with a list, and decide how walk-ins are handled."
+    },
+    {
+     "t": "Is there a clear, posted rule on bags and prohibited items?",
+     "w": 2,
+     "f": "Put the rule in the invitation and on a sign at the door."
+    },
+    {
+     "t": "Is the line kept short and away from traffic?",
+     "w": 2,
+     "f": "Open doors earlier, add a second sign-in table and move the line away from the curb."
+    },
+    {
+     "t": "Can vehicles be kept away from where people gather?",
+     "w": 3,
+     "f": "Ask the venue or city about barriers, or move the crowd area away from the road."
+    },
+    {
+     "t": "Are parking areas and walkways well lit and checked?",
+     "w": 2,
+     "f": "Ask for the lights to stay on until everyone has left, and send someone to walk the lot."
+    }
+   ]
+  },
+  {
+   "name": "Inside the venue",
+   "q": [
+    {
+     "t": "Has someone walked the whole space just before opening to look for anything out of place?",
+     "w": 3,
+     "f": "Assign a sweep 30 to 60 minutes before doors, and again after any gap."
+    },
+    {
+     "t": "Are all exits marked, unlocked from the inside and clear?",
+     "w": 3,
+     "f": "Clear every exit path now. Don't open until each exit door has been tested."
+    },
+    {
+     "t": "Is the expected crowd under the posted occupancy limit?",
+     "w": 3,
+     "f": "Cap registration, count at the door and stop entry at the limit."
+    },
+    {
+     "t": "Are fire extinguishers and alarms in place and in date?",
+     "w": 2,
+     "f": "Ask the venue manager to show you. Replace or relocate anything missing."
+    },
+    {
+     "t": "Is there a separate, watched way in and out for speakers?",
+     "w": 2,
+     "f": "Pick a route that avoids the crowd and assign an escort."
+    },
+    {
+     "t": "Is backstage or speaker space closed to guests?",
+     "w": 2,
+     "f": "Use badges and put one person on the door."
+    }
+   ]
+  },
+  {
+   "name": "Communication",
+   "q": [
+    {
+     "t": "Can every lead reach every other lead right away?",
+     "w": 3,
+     "f": "Use radios or one group chat, and test it from the farthest corner of the venue."
+    },
+    {
+     "t": "Can you make an announcement everyone will hear, even if the power fails?",
+     "w": 2,
+     "f": "Bring a battery megaphone and write the evacuation words in advance."
+    },
+    {
+     "t": "Do staff know how to report something suspicious, and to whom?",
+     "w": 2,
+     "f": "Give one number and one rule: say what you saw, where and when."
+    },
+    {
+     "t": "Is the exact street address and best entrance for responders written on the contact sheet?",
+     "w": 2,
+     "f": "Add the address, cross street and door to the contact sheet and tape it at sign-in."
+    }
+   ]
+  },
+  {
+   "name": "Medical and emergencies",
+   "q": [
+    {
+     "t": "Is a stocked first aid kit on site, with a person trained to use it?",
+     "w": 3,
+     "f": "Bring a kit and ask staff and volunteers who has current training."
+    },
+    {
+     "t": "Do you know where the nearest AED is?",
+     "w": 2,
+     "f": "Ask the venue, then mark it on the staff map."
+    },
+    {
+     "t": "Do staff know the Run, Hide, Fight steps?",
+     "w": 2,
+     "f": "Cover it in the briefing and point out where each option applies in this building."
+    },
+    {
+     "t": "Is there a meeting point, and a way to account for staff and volunteers?",
+     "w": 2,
+     "f": "Pick a point well away from the building and name who holds the list."
+    },
+    {
+     "t": "Is there a plan for severe weather, heat or cold?",
+     "w": 2,
+     "f": "Name who makes the call, by what time, and where people shelter."
+    }
+   ]
+  },
+  {
+   "name": "Information and wrap-up",
+   "q": [
+    {
+     "t": "Are guest lists and sign-in sheets kept out of view and collected at the end?",
+     "w": 2,
+     "f": "Use one screen or one sheet per guest, and give one person custody of the data."
+    },
+    {
+     "t": "Have you avoided posting speaker travel details or private addresses?",
+     "w": 2,
+     "f": "Take them down now, and share travel details only with people who need them."
+    },
+    {
+     "t": "Do staff leave in pairs, with cars nearby?",
+     "w": 1,
+     "f": "Plan the pack-down so nobody closes up alone."
+    },
+    {
+     "t": "Is there a time set to review what happened and report incidents?",
+     "w": 1,
+     "f": "Put a 15-minute debrief on the calendar for the next working day."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+ "id": "event",
+ "title": "Event security assessment",
+ "risk": true,
+ "intro": "Sixteen questions on what could raise the risk at this event. The level appears once every question is answered.",
+ "draft": "Draft scoring. AFP's security team hasn't approved these levels yet, so check the result with them before you rely on it.",
+ "levels": [
+  {
+   "level": "Low",
+   "min": 0,
+   "headline": "Proceed with standard precautions",
+   "actions": [
+    "Maintain standard event check-in procedure",
+    "Brief volunteers on basic incident reporting",
+    "Ensure one staff member is designated as safety lead"
+   ]
+  },
+  {
+   "level": "Medium",
+   "min": 3,
+   "headline": "Elevated caution recommended",
+   "actions": [
+    "Add a dedicated safety volunteer at main entrance",
+    "Prepare a brief security protocol doc for all staff",
+    "Identify nearest police station and emergency contacts",
+    "Use RSVP-only access if not already planned"
+   ]
+  },
+  {
+   "level": "High",
+   "min": 6,
+   "headline": "Significant security measures required",
+   "actions": [
+    "Strongly consider hiring professional event security",
+    "Conduct a pre-event venue walkthrough with staff",
+    "Establish an emergency communication channel (group text)",
+    "Notify local law enforcement of the event in advance",
+    "Create and distribute a detailed incident response plan"
+   ]
+  },
+  {
+   "level": "Critical",
+   "min": 9,
+   "headline": "Do not proceed without mitigation",
+   "actions": [
+    "Contact AFP national security team before proceeding",
+    "Require professional armed security or law enforcement presence",
+    "Move to private, invitation-only access with ID verification",
+    "Conduct counter-surveillance sweep of venue beforehand",
+    "Prepare media response in case of incident",
+    "Consider postponing or changing venue if risk cannot be mitigated"
+   ]
+  }
+ ],
+ "sources": [],
+ "sections": [
+  {
+   "name": "VIP / High-Profile Attendance",
+   "about": "Speakers, officials, or guests who may attract elevated attention",
+   "q": [
+    {
+     "t": "Elected official or candidate attending",
+     "hint": "Local, state, or federal level",
+     "floor": ""
+    },
+    {
+     "t": "Nationally recognized speaker or media figure",
+     "hint": "Nationally recognized or frequently targeted individual",
+     "floor": ""
+    },
+    {
+     "t": "Event promoted publicly with named speakers",
+     "hint": "Press releases, public event listings, or news coverage",
+     "floor": ""
+    }
+   ]
+  },
+  {
+   "name": "Venue & Physical Security",
+   "about": "Characteristics of the physical location that affect security posture",
+   "q": [
+    {
+     "t": "Open or public venue with no access control",
+     "hint": "No check-in, no ID verification, walk-in accessible",
+     "floor": ""
+    },
+    {
+     "t": "Limited or no security staff on site",
+     "hint": "No contracted security or law enforcement presence planned",
+     "floor": ""
+    },
+    {
+     "t": "Multiple entry points that are hard to monitor",
+     "hint": "",
+     "floor": ""
+    },
+    {
+     "t": "No emergency evacuation plan or safety briefing for staff",
+     "hint": "",
+     "floor": ""
+    }
+   ]
+  },
+  {
+   "name": "Attendee Profile",
+   "about": "Characteristics of the expected audience and how they were invited",
+   "q": [
+    {
+     "t": "Event is open to the general public",
+     "hint": "No RSVP, no vetting, no private invite list",
+     "floor": ""
+    },
+    {
+     "t": "Expected attendance exceeds 100 people",
+     "hint": "",
+     "floor": ""
+    },
+    {
+     "t": "Controversial topic likely to draw opposition",
+     "hint": "Topics that frequently attract counter-protesters",
+     "floor": ""
+    }
+   ]
+  },
+  {
+   "name": "Opposition & External Threats",
+   "about": "Known or anticipated external actors who may disrupt the event",
+   "q": [
+    {
+     "t": "Known opposition groups active in this area",
+     "hint": "Organized groups that have previously targeted AFP events",
+     "floor": "Medium"
+    },
+    {
+     "t": "Social media activity indicating planned disruption",
+     "hint": "Online chatter, event counter-listings, or posts targeting AFP",
+     "floor": "High"
+    },
+    {
+     "t": "Prior security incidents at similar events locally",
+     "hint": "",
+     "floor": "Medium"
+    }
+   ]
+  },
+  {
+   "name": "Local Context & Sensitivity",
+   "about": "Environmental factors related to the political climate and location",
+   "q": [
+    {
+     "t": "Event occurring during active legislative session or election cycle",
+     "hint": "",
+     "floor": ""
+    },
+    {
+     "t": "Local political climate is highly polarized or contentious",
+     "hint": "",
+     "floor": ""
+    },
+    {
+     "t": "Remote location with delayed emergency response times",
+     "hint": "",
+     "floor": ""
+    }
+   ]
+  }
+ ]
+}

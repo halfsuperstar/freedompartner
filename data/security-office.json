@@ -1,0 +1,46 @@
+{
+ "id":"office","title":"Office security assessment","intro":"Walk the office with this open, once in the day and once after dark if you can.",
+ "sources":[{"title":"CISA: Physical Security Checklist for Election Offices, which applies well to small offices","url":"https://cisa.gov/sites/default/files/2024-09/Physical-Security-Checklist-for-Election-Offices-508.pdf"},{"title":"OSHA: Small Business Safety and Health Handbook","url":"https://www.osha.gov/sites/default/files/publications/small-business.pdf"}],
+ "sections":[
+  {"name":"Outside the building","q":[
+   {"t":"Are entrances, walkways and parking well lit after dark?","w":2,"f":"Report dead lights to the landlord and ask for a date in writing."},
+   {"t":"Can staff see who is at the door before opening it?","w":2,"f":"Add a viewer, camera or intercom."},
+   {"t":"Are bushes, bins and stored items kept away from doors and windows?","w":1,"f":"Trim or move anything a person could hide behind or climb on."},
+   {"t":"Do ground-floor windows lock, and are screens hidden from the street?","w":2,"f":"Fix locks and add privacy film or blinds."},
+   {"t":"Is the address easy for responders to find?","w":1,"f":"Ask the landlord for a visible number at the street and at your door."}]},
+  {"name":"Doors, keys and access","q":[
+   {"t":"Is the main door locked or staffed whenever the office is open?","w":3,"f":"Lock it and use a bell or badge, or put someone at the front."},
+   {"t":"Do you know who holds every key, badge and alarm code?","w":3,"f":"Make a list this week. Rekey or change codes for anything you can't account for."},
+   {"t":"Is access removed the same day someone leaves?","w":3,"f":"Add keys, badges, codes and accounts to the leaver checklist, with one owner."},
+   {"t":"Are other doors locked from the outside and still easy to open from the inside?","w":3,"f":"Fix the lock now. An exit must never need a key from the inside."},
+   {"t":"Is key copying limited and written down?","w":1,"f":"Mark keys as do not copy and have one person approve each one."}]},
+  {"name":"Visitors, mail and deliveries","q":[
+   {"t":"Do visitors sign in, get met, and stay with their host?","w":2,"f":"Put a sign-in sheet at the front and tell staff to walk guests in and out."},
+   {"t":"Do staff know what to do with a stranger who has walked in?","w":2,"f":"Practice one line: \"Can I help you find someone?\", and who to call next."},
+   {"t":"Is there one place where mail and packages are opened?","w":2,"f":"Choose a table away from desks and air vents."},
+   {"t":"Do staff know the steps for a suspicious package or a bomb threat?","w":3,"f":"Print the steps, post them by the mail table and the phones, and cover them in a staff meeting."}]},
+  {"name":"Alarms, cameras and panic","q":[
+   {"t":"Is there a working alarm that someone answers after hours?","w":2,"f":"Test it with the monitoring company and update the call list."},
+   {"t":"Do cameras cover the entrances, and has anyone checked the recordings lately?","w":2,"f":"Pull yesterday's footage today. Fix the angle, clock or storage if it fails."},
+   {"t":"Can staff call for help quietly?","w":2,"f":"Look at panic buttons or a code phrase, and test it with everyone."}]},
+  {"name":"Fire, exits and medical","q":[
+   {"t":"Are all exit routes clear, marked and lit?","w":3,"f":"Clear them today and check them weekly."},
+   {"t":"Is there a written emergency action plan staff have actually read?","w":3,"f":"Write one page: how to report, how to leave, where to meet, who counts."},
+   {"t":"Have you run an evacuation drill in the past year?","w":2,"f":"Put one on the calendar this month."},
+   {"t":"Are extinguishers and smoke alarms in date and easy to reach?","w":2,"f":"Check the tags and ask the landlord for a service date."},
+   {"t":"Is there a stocked first aid kit, and does everyone know where it and the nearest AED are?","w":2,"f":"Restock it and add both to the office map."}]},
+  {"name":"Information and devices","q":[
+   {"t":"Are laptops, phones and papers locked away at night?","w":2,"f":"Give everyone a lockable drawer and make it the last step of the day."},
+   {"t":"Do screens lock by themselves after a few minutes?","w":2,"f":"Ask IT to set this for every device."},
+   {"t":"Are donor, volunteer and staff records kept where only the right people can see them?","w":3,"f":"Move paper files to a locked cabinet and check who has access to shared folders."},
+   {"t":"Are sensitive papers shredded?","w":1,"f":"Put a shredder or locked shred bin next to the printer."},
+   {"t":"Is guest Wi-Fi separate from the office network?","w":2,"f":"Ask IT to set up a guest network and change the main password."},
+   {"t":"Do staff report strange emails and calls, and to whom?","w":2,"f":"Give one address or number and thank people who use it."}]},
+  {"name":"People and routine","q":[
+   {"t":"Does someone check doors, windows and equipment at closing?","w":2,"f":"Post a five-step closing list by the exit."},
+   {"t":"Is there a plan for anyone working late or alone?","w":2,"f":"Set a check-in text and a finish time with a colleague."},
+   {"t":"Do staff know who to tell about a threat, harassment or a worrying message?","w":3,"f":"Name the person, save the evidence, and call 911 for any immediate danger."},
+   {"t":"Is there an up-to-date emergency contact for every staff member?","w":2,"f":"Collect them this week and store them where two people can reach them."},
+   {"t":"Do you know your neighbors in the building and share concerns with them?","w":1,"f":"Introduce yourself and swap numbers."}]}
+ ]
+}
