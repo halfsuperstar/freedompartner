@@ -7,7 +7,8 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const g = JSON.parse(readFileSync(process.argv[2], 'utf8'));
+// The guide's own researcher notes say "I found"; in the hub that reads better as "we found".
+const g = JSON.parse(readFileSync(process.argv[2], 'utf8').replace(/\bI (found|could)\b/g, 'We $1').replace(/([a-z,] )We (found|could)\b/g, '$1we $2'));
 const out = n => fileURLToPath(new URL(`../data/${n}.json`, import.meta.url));
 const save = (n, v) => writeFileSync(out(n), JSON.stringify(v, null, 1) + '\n');
 const stated = l => (l || []).filter(x => x.basis === 'stated').map(x => x.text);
