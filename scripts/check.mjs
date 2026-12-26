@@ -107,6 +107,8 @@ await go('#pov-housing');snap('pov');await go('#povs');snap('povs');await go('#p
 await go('#search');{const i=$('#q');i.value='tariff';i.dispatchEvent(new w.Event('input',{bubbles:true}));await wait(5);ok(/Tariffs, trade/.test($('#results').textContent),'search')}snap('search');
 await go('#home');snap('home');await click('#fab');ok($('#sheet').open,'create sheet');
 ok(store.restore(store.dump())>5,'backup round trip');
+// headline photos: the article's own picture, its credit, and the drawing when it can't load
+for(const s of D.stories){await go('#story-'+s.id);const im=V().querySelector('.hero img.cover'),a=V().querySelector('a.hero');ok(a?.getAttribute('href')===s.url&&a.target==='_blank','story picture opens the article '+s.id);if(!s.image){ok(!im&&$('.hero svg.cover'),'drawing '+s.id);continue}ok(im?.getAttribute('src')===s.image&&txt().includes('Photo: '+s.credit),'photo and credit '+s.id);im.dispatchEvent(new w.Event('error'));ok(!V().querySelector('.hero img')&&$('.hero svg.cover'),'falls back '+s.id)}
 // no login, and the phone steps
 await go('#install');ok(/Safari/.test(txt())&&/Chrome/.test(txt())&&/no login/.test(txt()),'phone steps');
 {const e=new w.Event('beforeinstallprompt',{cancelable:true});let asked=0;e.prompt=()=>asked++;Object.defineProperty(e,'userChoice',{value:Promise.resolve({outcome:'accepted'})});w.dispatchEvent(e);await wait(10);await click('[data-act=install]');ok(asked===1&&e.defaultPrevented,'one tap install')}

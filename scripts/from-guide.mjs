@@ -34,10 +34,11 @@ save('positions', {
   }),
   none: (g.no_position_topics || []).map(t => t.topic)
 });
+const photos = JSON.parse(readFileSync(new URL('photos.json', import.meta.url), 'utf8')); // each article's own photo and credit
 save('news', {
   updated: g.updated,
   stories: (g.headlines || g.test_headlines).filter(s => s.match !== 'skip' && s.url).map(s => ({
-    id: s.id, headline: s.headline, blurb: s.blurb, pov: s.quick_pov, issue: s.issues?.[0] || '', source: s.outlet, url: s.url, date: day(s.date), status: s.status
+    id: s.id, headline: s.headline, blurb: s.blurb, pov: s.quick_pov, issue: s.issues?.[0] || '', source: s.outlet, url: s.url, date: day(s.date), status: s.status, ...photos[s.url]
   }))
 });
 const PAPERS = /\(PDF\)|Playbook|Roadmap|policy agenda|legislative agenda/i;

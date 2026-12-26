@@ -37,9 +37,12 @@ const MATCH = [
   [/regulat|government|congress|agenc|constitution|state|federal|elect/, 'capitol'],
   [/secur|assess|safety/, 'shield'], [/event|volunteer|people|training|community|grassroots/, 'people']
 ];
+const img = (image, alt) => `<img class="cover" src="${image.replace(/&/g, '&amp;').replace(/"/g, '%22')}" alt="${String(alt).replace(/[<>"&]/g, '')}" loading="lazy" decoding="async" referrerpolicy="no-referrer">`;
 export function cover({ seed = '', topic = '', image = '', alt = '' } = {}) {
-  if (/^(https:\/\/|images\/)/.test(image)) return `<img class="cover" src="${image.replace(/"/g, '%22')}" alt="${String(alt).replace(/[<>"&]/g, '')}" loading="lazy">`;
   const t = String(topic).toLowerCase(), m = (MATCH.find(([r]) => r.test(t)) || [0, 'flag'])[1];
   const s = SCHEMES[hash(seed || t) % SCHEMES.length];
-  return `<svg class="cover" viewBox="0 0 360 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="280" fill="${s.bg}"/>${M[m](s)}</svg>`;
+  const art = `<svg class="cover" viewBox="0 0 360 280" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="360" height="280" fill="${s.bg}"/>${M[m](s)}</svg>`;
+  if (/^images\//.test(image)) return img(image, alt);
+  // A photo from another site sits on top of the drawing, so if it can't load the drawing shows instead (see app.js).
+  return /^https:\/\//.test(image) ? `${art}${img(image, alt)}` : art;
 }

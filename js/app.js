@@ -45,8 +45,8 @@ const newsPage = () => `<div class="stack">${back('#home', 'Headlines')}${newsPi
 function storyPage(id) {
   const s = D.stories.find(x => slug(x.id) === id); if (!s) return `<div class="stack">${back('#news', 'Story not found')}</div>`;
   const u = safeUrl(s.url), I = issue(s.issue), more = D.stories.filter(x => x !== s && x.issue === s.issue).slice(0, 3);
-  return `<div class="stack narrow">${back('#news', 'Headline', saveBtn('story', s.id, s.headline))}${hero({ ...storyHero(s), href: '' })}
-  <div class="prose">${paras(s.blurb)}</div>${u ? `<a class="link" href="${esc(u)}" target="_blank" rel="noopener">Read the full story${s.source ? ' at ' + esc(s.source) : ''}</a>` : ''}
+  return `<div class="stack narrow">${back('#news', 'Headline', saveBtn('story', s.id, s.headline))}${hero({ ...storyHero(s), href: u, ext: true }, 'h2')}${s.image && s.credit ? `<p class="note">Photo: ${esc(s.credit)}</p>` : ''}
+  <div class="prose">${paras(s.blurb)}</div>${u ? `<a class="link" href="${esc(u)}" target="_blank" rel="noopener">Read the full story${s.site || s.source ? ' at ' + esc(s.site || s.source) : ''}</a>` : ''}
   ${s.pov ? `<section class="pov"><h2>Quick POV analysis</h2><div class="prose">${paras(s.pov)}</div>${poc(s.issue)}</section>${s.status === 'draft' ? '<p class="note">Draft. The policy team has not approved this yet.</p>' : ''}<div class="row"><button class="btn alt small" data-act="copy-story" data-id="${esc(id)}">Copy</button>${I ? `<a class="btn alt small" href="#pov-${esc(I.id)}">Our full position</a>` : ''}</div>` : ''}
   ${more.length ? `<section class="s16"><h2 class="t16">More like this</h2><div class="s20">${more.map(x => card(storyCard(x))).join('')}</div></section>` : ''}</div>`;
 }
@@ -187,6 +187,7 @@ addEventListener('change', async e => {
 });
 addEventListener('input', e => { if (e.target.id === 'q') { q = e.target.value; $('#results').innerHTML = results(); } else if (e.target.dataset.input === 'vq') setVq(e.target.value); });
 addEventListener('hashchange', route);
+addEventListener('error', e => { if (e.target?.matches?.('img.cover')) e.target.remove(); }, true); // the drawing under it shows instead
 
 /* Start */
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); setAsk(e); if (parse()[0] === 'install') render(); });

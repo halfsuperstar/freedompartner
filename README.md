@@ -26,7 +26,7 @@ Then open http://localhost:8000.
 
 | To add | Do this |
 |---|---|
-| Headlines | `data/news.json`: headline, blurb, pov, issue, source, url, date |
+| Headlines | `data/news.json`: headline, blurb, pov, issue, source, url, date. For a photo add `image` (the article's own picture link) and `credit`. With no photo, or if one won't load, a drawing shows. Photos for guide headlines are kept in `scripts/photos.json` |
 | Positions | Run `node scripts/from-guide.mjs path/to/afp-pov-guide.json` |
 | A paper or booklet | Put the PDF in `papers/`, then add a line to `data/papers.json` with `"url": "papers/name.pdf"` |
 | A learning video | In `data/videos.json`, set the lesson's `url` to its YouTube link and its `image` to a picture in `images/videos/`. A lesson with no link shows "Coming soon" |
