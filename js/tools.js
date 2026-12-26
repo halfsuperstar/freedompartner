@@ -9,7 +9,7 @@ export const TOOLS = [
   { href: '#checklists', ic: 'checks', name: 'Checklist', long: 'Event checklist', sub: 'Plan', text: 'What to do and when.' },
   { href: '#assess-event', ic: 'shield', name: 'Event Security', long: 'Event security', sub: 'Stay safe', text: 'Find your risk level and what to do.' },
   { href: '#assess-office', ic: 'building', name: 'Office Security', long: 'Office security', sub: 'Stay safe', text: 'Check your office, room by room.' },
-  { href: '#learn', ic: 'quiz', name: 'Policy Quizzer', long: 'Policy Quizzer', sub: 'Learn', text: 'Test yourself on our positions.' }
+  { href: '#learn', ic: 'quiz', name: 'Policy Quizzer', long: 'Policy Quizzer', sub: 'Learn', text: 'Quizzes and games on our positions.' }
 ];
 const KIND = { event: 'shield', venue: 'pin', office: 'building' };
 const done = c => { const n = c.items.filter(i => i.done).length; return [n, c.items.length, Math.round(100 * n / (c.items.length || 1))]; };
@@ -25,7 +25,7 @@ function status(a) {
 
 export function toolsPage() {
   const work = [...store.list('plans').map(planItem), ...store.list('checklists').map(checkItem), ...store.list('assessments').map(assessItem)];
-  return `<div class="stack">${back('#explore', 'Staff Tools')}<div class="cols"><section>${TOOLS.map(t => item(t.href, t.ic, t.long, t.text)).join('')}</section><section class="s8"><h2 class="t16">Your work</h2>${work.length ? `<div>${work.join('')}</div>${saved()}` : '<p class="sub">Anything you start is saved here.</p>'}</section></div></div>`;
+  return `<div class="stack"><h1 class="t20">Tools</h1><div class="cols"><section>${TOOLS.map(t => item(t.href, t.ic, t.long, t.text)).join('')}${item('#calendar', 'calendar', 'Calendar', 'Events, trainings and deadlines.')}</section><div class="stack"><section class="s8"><h2 class="t16">Your work</h2>${work.length ? `<div>${work.join('')}</div>${saved()}` : '<p class="sub">Anything you start is saved here.</p>'}</section>${more('Back up my work', `<p class="sub">Your work is saved on this device only, for now. Save a copy to keep it safe or move it to another device.</p><div class="row"><button class="btn alt small" data-act="backup">Save a copy</button><button class="btn alt small" data-act="restore">Load a copy</button></div><input type="file" id="restore-file" accept=".json,application/json" aria-label="Choose your saved copy" hidden>`)}</div></div></div>`;
 }
 
 /* Event checklist */
@@ -93,7 +93,7 @@ function result(a) {
   <div class="row"><button class="btn${left.length ? ' alt' : ''}" data-act="copy-assess" data-id="${esc(a.id)}">Copy report</button><button class="btn alt" data-act="save-assess" data-id="${esc(a.id)}">Download</button><button class="btn alt" data-act="part-go" data-id="${esc(a.id)}" data-v="0">Change answers</button></div>${saved()}</div>`;
 }
 export function report(a) {
-  const [n, m] = answered(a), g = gaps(a), qs = questions(a.kind), T = D.assess[a.kind], r = riskLevel(a), out = [T.title, a.name, [full(a.date), a.place, a.count && a.count + ' people', a.by && 'by ' + a.by].filter(Boolean).join(', '), ''], list = (h, l) => l.length ? out.push(h, ...l, '') : 0;
+  const [n, m] = answered(a), g = gaps(a), qs = questions(a.kind), T = D.assess[a.kind], r = riskLevel(a), out = [T.title, a.name, [full(a.date), a.place, a.count && a.count + ' people'].filter(Boolean).join(', '), ''], list = (h, l) => l.length ? out.push(h, ...l, '') : 0;
   if (T.risk) {
     out.push(r ? `Risk level: ${r.level}. ${r.headline}.` : `Not finished: ${n} of ${m} answered, so there is no risk level yet.`);
     if (r?.raised) out.push(`It's ${r.level.toLowerCase()} because of a yes to: ${r.raised}`);
@@ -102,7 +102,7 @@ export function report(a) {
   if (n < m) list('Not answered', qs.filter(q => !a.ans[q.k]?.v).map(q => '- ' + q.t));
   return out.join('\n').trim() + '\n';
 }
-const newAssess = o => { const a = store.put('assessments', { date: iso(), by: store.get('profile', 'me')?.name || '', part: 0, ans: {}, ...o }); location.hash = '#assessment-' + a.id; };
+const newAssess = o => { const a = store.put('assessments', { date: iso(), part: 0, ans: {}, ...o }); location.hash = '#assessment-' + a.id; };
 export const startAssess = (p, kind) => newAssess({ kind, name: p.title, place: p.location, count: p.count || '', plan: p.id });
 
 const list = id => store.get('checklists', id), check = id => store.get('assessments', id);

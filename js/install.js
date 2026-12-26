@@ -13,8 +13,8 @@ const list = s => `<ol class="steps">${s.map(x => `<li><span>${x}</span></li>`).
 const IPHONE = `<section class="s16"><h2 class="t16">On an iPhone or iPad</h2>${list(['Open this page in <b>Safari</b>.', 'Tap <b>Share</b>. If you don\'t see it, tap the three dots first.', 'Tap <b>Add to Home Screen</b>. You may need to scroll down.', 'Tap <b>Add</b>.'])}</section>`;
 const ANDROID = () => `<section class="s16"><h2 class="t16">On an Android phone</h2>${ask ? '<button class="btn wide" data-act="install">Add it now</button>' : list(['Open this page in <b>Chrome</b>.', 'Tap the three dots at the top.', 'Tap <b>Add to home screen</b>, then <b>Install</b>.'])}</section>`;
 export function installPage() {
-  if (onHome()) return `<div class="stack narrow">${back('#profile', 'Add to your phone')}<p class="lead">You're all set. The hub is on this phone.</p></div>`;
-  return `<div class="stack narrow">${back('#profile', 'Add to your phone')}<p class="lead">Keep the hub on your home screen and open it like any app. There's no login.</p>${isAndroid ? ANDROID() + IPHONE : IPHONE + ANDROID()}<p class="note">It opens without a signal too. Videos and new headlines need one.</p></div>`;
+  if (onHome()) return `<div class="stack narrow">${back('#home', 'Add to your phone')}<p class="lead">You're all set. The hub is on this phone.</p></div>`;
+  return `<div class="stack narrow">${back('#home', 'Add to your phone')}<p class="lead">Keep the hub on your home screen and open it like any app. There's no login.</p>${isAndroid ? ANDROID() + IPHONE : IPHONE + ANDROID()}<p class="note">It opens without a signal too. Videos and new headlines need one.</p></div>`;
 }
 // Shown on Home until it's added or closed, and only on a phone.
 export const installRow = () => (isApple || isAndroid) && !onHome() && !window.claude && !store.get('settings', 'no-install')

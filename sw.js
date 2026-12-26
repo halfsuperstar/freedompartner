@@ -2,7 +2,7 @@
 // The app's own files are kept on the phone and swapped as one set when VERSION changes.
 // Headlines, events and the rest of data/ are always fetched fresh first.
 // "npm run build" fills in the three lines below. Don't edit them by hand.
-const VERSION = 'a7df01d62f';
+const VERSION = '476477deb4';
 const FILES = ["./","css/app.css","fonts/plus-jakarta-sans.woff2","images/app/icon-180.png","images/app/icon-192.png","images/app/icon-32.png","images/app/icon-512.png","images/app/icon-maskable-512.png","images/videos/15VR-I4U1Lo.jpg","images/videos/GFyYTTouq3c.jpg","images/videos/HoWv5sI5z-w.jpg","images/videos/JUDC8CxEECg.jpg","images/videos/L_2wF3IfD80.jpg","images/videos/Wb9IYj48jnw.jpg","images/videos/_BFGTRm_6fo.jpg","images/videos/g4pqPOQkdsE.jpg","images/videos/mVqNmORkzLs.jpg","images/videos/w0iuSpDK6Ps.jpg","images/videos/yMIjD5aEolQ.jpg","js/app.js","js/calendar.js","js/covers.js","js/icons.js","js/install.js","js/learn.js","js/planner.js","js/store.js","js/tools.js","js/util.js","manifest.webmanifest"];
 const DATA_FILES = ["data/checklist.json","data/contacts.json","data/events.json","data/ideas.json","data/news.json","data/papers.json","data/planner.json","data/positions.json","data/prompt.json","data/quiz.json","data/security-event.json","data/security-office.json","data/security-venue.json","data/videos.json"];
 

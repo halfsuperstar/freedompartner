@@ -33,11 +33,16 @@ while(q.length){const h=q.shift();await go(h);ok(!/didn't open|not found/i.test(
  for(const e of V().querySelectorAll('input:not([type=hidden]):not([hidden]),select,textarea'))ok(e.labels?.length||e.getAttribute('aria-label'),'unlabelled field on '+h+' '+e.id);
  for(const a of w.document.querySelectorAll('a[href^="#"]')){const x=a.getAttribute('href');if(!seen.has(x)){seen.add(x);q.push(x)}}}
 console.log('pages crawled',seen.size);
-// profile
 const {store}=await import(pathToFileURL(root+'js/store.js'));
 const txt=()=>V().textContent; const pickAns=async v=>{for(const e of [...w.document.querySelectorAll(`input[value=${v}]`)]){e.checked=true;e.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(1)}};
-await go('#profile');await click('[data-act="edit-me"]');await submit('profile',{name:'Sam <b>x</b>',role:'Director',team:'State'});ok(!V().querySelector('h1 b')&&/<b>x/.test(txt()),'escaped name');
-await click('[data-act="edit-me"]');await submit('profile',{name:'Sample Name'});snap('profile');
+// the four tabs, in order, on phone and computer
+for(const id of ['tabs','side']){const t=[...$('#'+id).querySelectorAll('a[href^="#"]:not(.logo)')].map(a=>a.textContent+a.getAttribute('href')).join();ok(t==='Home#home,News#news,Watch#watch,Tools#tools',id+' '+t)}
+for(const [h,t] of [['pov-housing','news'],['papers','news'],['course-voter-contact','watch'],['ideas','tools'],['checklists','tools'],['saved','home']]){await go('#'+h);ok($('#tabs [aria-current]')?.getAttribute('href')==='#'+t,h+' sits under '+t)}
+await go('#tools');await go('#calendar');ok($('.back a').getAttribute('href')==='#tools','back to the tab it came from');await go('#home');await go('#calendar');ok($('.back a').getAttribute('href')==='#home','back home');
+{await go('#home');const t=txt();ok(t.indexOf('Coming Up')>0&&t.indexOf('Coming Up')<t.indexOf('Headlines')&&!/Staff Tools|Event Ideas/.test(t),'Home starts with the calendar, then headlines, no tools')}
+for(const h of ['#profile','#explore']){await go(h);ok(/^Good /.test(V().querySelector('h1').textContent),'old link lands home '+h)}ok(!/My Profile|Add your name/.test(w.document.body.textContent),'no profile');
+for(const h of ['#home','#news','#watch','#tools'])ok(seen.has(h),'reachable '+h);for(const h of ['#calendar','#learn','#povs','#papers','#saved','#install','#scores','#assess-venue','#search','#alerts'])ok(seen.has(h),'still reachable '+h);
+await go('#pov-housing');await click('[data-act=save]');await go('#saved');ok(/Housing/.test(txt()),'saved list');
 // calendar
 await go('#calendar');await click('[data-act="new-event"]');
 await submit('event',{title:'Staff training',type:'training',date:'2026-12-29',end:'2026-12-28'});ok($('#ev-err').textContent,'end before start refused');
@@ -93,17 +98,18 @@ await go('#game-stance');await click('[data-act="stance-go"]');await click('[dat
 await go('#game-match');for(const i of [...w.document.querySelectorAll('[data-act=match-a]')].map(x=>x.dataset.v)){await click(`[data-act=match-a][data-v="${i}"]`);await click(`[data-act=match-b][data-v="${i}"]`)}ok(/You matched all five/.test(txt()),'match done');
 await go('#game-cards');await click('.flash');snap('cards');await click('[data-act="card-next"]');ok(/2 of/.test(txt()),'cards');
 // videos: all 11 lessons play the right YouTube video, in order
-await go('#watch');snap('watch');await go('#course-voter-contact');snap('course');ok(V().querySelectorAll('.card').length===11&&!/Coming soon/.test(txt()),'11 lessons ready');
+await go('#watch');snap('watch');ok([...V().querySelectorAll('h2')].map(x=>x.textContent).join()===D.courses.map(c=>c.title).join()&&!V().querySelector('[href^="#video-"]'),'only series on Learning Videos');
+for(const c of D.courses){await go('#course-'+c.id);const t=txt();ok(c.about&&c.end&&t.indexOf(c.about)<t.indexOf(c.lessons[0].about)&&t.indexOf(c.end)>t.indexOf(c.lessons.at(-1).about)&&c.lessons.every(l=>l.about&&t.includes(l.title)&&t.includes(l.about)),'series page '+c.id)}
+await go('#course-voter-contact');snap('course');ok(V().querySelectorAll('.card').length===11&&!/Coming soon/.test(txt()),'11 lessons ready');
 const ids=['GFyYTTouq3c','L_2wF3IfD80','yMIjD5aEolQ','15VR-I4U1Lo','mVqNmORkzLs','_BFGTRm_6fo','HoWv5sI5z-w','JUDC8CxEECg','Wb9IYj48jnw','w0iuSpDK6Ps','g4pqPOQkdsE'];
 for(let i=0;i<11;i++){await go('#video-voter-contact-'+(i+1));ok($('#yt')?.src.startsWith('https://www.youtube-nocookie.com/embed/'+ids[i]+'?'),'lesson '+(i+1));ok(!/[?&](list|source_ve_path|embeds)/.test($('#yt').src),'no tracking')}
 snap('video');await submit('vnote',{t:'Ask first'});ok(/Ask first/.test(txt()),'note');
 {const f=$('#yt');const send=(info,origin='https://www.youtube-nocookie.com')=>w.dispatchEvent(new w.MessageEvent('message',{data:JSON.stringify({info}),origin,source:f.contentWindow}));
  send({playerState:0},'https://evil.example');ok(!store.get('watch','voter-contact-11')?.seen,'other sites ignored');send({currentTime:42});ok(store.get('watch','voter-contact-11').at===42,'place kept');send({playerState:0});ok(store.get('watch','voter-contact-11').seen,'marks itself watched')}
 await go('#video-onboarding-1');ok(/Video coming soon/.test(txt())&&!$('iframe'),'unrecorded lesson never plays');
-await go('#watch');await click('[data-act="new-video"]');await submit('video',{title:'Mine',url:'javascript:alert(1)'});ok($('#v-err').textContent,'bad link refused');await submit('video',{title:'Mine',url:'https://youtu.be/abcdefghijk'});ok(/Mine/.test(txt()),'own video');
 // story, issues, search
 await go('#story-'+D.stories[0].id);ok(txt().includes('To dive deeper, please contact your Policy POC on this issue.')&&!/hot take/i.test(txt()),'POC line');snap('story');
-await go('#pov-housing');snap('pov');await go('#povs');snap('povs');await go('#papers');snap('papers');await go('#explore');snap('explore');await go('#tools');snap('tools');
+await go('#pov-housing');snap('pov');await go('#povs');snap('povs');await go('#papers');snap('papers');await go('#news');snap('news');await go('#tools');snap('tools');
 await go('#search');{const i=$('#q');i.value='tariff';i.dispatchEvent(new w.Event('input',{bubbles:true}));await wait(5);ok(/Tariffs, trade/.test($('#results').textContent),'search')}snap('search');
 await go('#home');snap('home');await click('#fab');ok($('#sheet').open,'create sheet');
 ok(store.restore(store.dump())>5,'backup round trip');

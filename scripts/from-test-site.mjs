@@ -11,11 +11,12 @@ const tidy = s => String(s).replace(/\s*[–—]\s*(?=\d)/g, ' to ').replace(/\s
 // The Voter Contact lessons play from AFP's YouTube playlist, "Vote Contact Series" (PLdSOGKMMlmmaknRKLfoALyptlQBxp_KBD).
 // The playlist is out of order there, so this follows the numbers in the video titles. A lesson not listed shows "Coming soon".
 const YOUTUBE = { 'voter-contact': ['GFyYTTouq3c', 'L_2wF3IfD80', 'yMIjD5aEolQ', '15VR-I4U1Lo', 'mVqNmORkzLs', '_BFGTRm_6fo', 'HoWv5sI5z-w', 'JUDC8CxEECg', 'Wb9IYj48jnw', 'w0iuSpDK6Ps', 'g4pqPOQkdsE'] };
-const ABOUT = { 'voter-contact': 'Learn to knock on doors, make calls, tell your story and log it in i360.', onboarding: 'What new staff need to know about our mission, our values and how we work.', 'economics-101': 'How free markets work, and how to talk about them.' };
+// The series and video descriptions were written for the hub and live in data/videos.json, so a rerun keeps them.
+const had = JSON.parse(readFileSync(new URL('../data/videos.json', import.meta.url), 'utf8')).courses, hadL = had.flatMap(c => c.lessons);
 save('videos', { courses: V.courses.map(c => ({
-  id: c.id, title: c.title.replace(/^Policy Literacy: /, ''), category: c.category, about: ABOUT[c.id] || tidy(c.description), quiz: c.quiz_id,
-  lessons: c.lessons.map((l, i) => { const v = YOUTUBE[c.id]?.[i]; return { id: `${c.id}-${l.n}`, title: tidy(l.title).replace('DATA', 'Data').replace(/&/g, 'and'), length: v ? l.length : '', url: v ? 'https://www.youtube.com/watch?v=' + v : null, ...(v ? { image: `images/videos/${v}.jpg` } : {}) }; })
-})), videos: [] });
+  id: c.id, title: c.title.replace(/^Policy Literacy: /, ''), category: c.category, about: had.find(x => x.id === c.id)?.about || tidy(c.description), end: had.find(x => x.id === c.id)?.end || '', quiz: c.quiz_id,
+  lessons: c.lessons.map((l, i) => { const v = YOUTUBE[c.id]?.[i]; return { id: `${c.id}-${l.n}`, title: tidy(l.title).replace('DATA', 'Data').replace(/&/g, 'and'), length: v ? l.length : '', url: v ? 'https://www.youtube.com/watch?v=' + v : null, ...(v ? { image: `images/videos/${v}.jpg` } : {}), about: hadL.find(x => x.id === `${c.id}-${l.n}`)?.about || '' }; })
+})) });
 
 // One line on why each answer is right. Written for the hub; the test portal had none.
 const WHY = {

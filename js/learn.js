@@ -1,7 +1,7 @@
 import { icon } from './icons.js';
 import { cover } from './covers.js';
 import { store } from './store.js';
-import { $, D, esc, iso, shuffle, sheet, closeSheet, toast, copy, back, item, empty, head, issue, issueName, plural, nice, pills, initials, saved, steps, confirmDelete, formData, safeUrl, slug } from './util.js';
+import { $, D, esc, iso, shuffle, sheet, closeSheet, toast, copy, back, item, empty, head, issue, issueName, plural, nice, saved, steps, formData, safeUrl, slug } from './util.js';
 
 /* ---------- Policy Quizzer ---------- */
 const pt = p => typeof p === 'string' ? p : p?.text || '';
@@ -42,8 +42,8 @@ const deckCard = d => { const on = playable(d), b = best('deck', d.id); return `
 // One page for quizzes and games: today's five, topics, games, then progress.
 export function learnPage() {
   const miss = missed().length, d = dayDone();
-  if (D.issues.length < 5) return `<div class="stack">${back('#explore', 'Quizzes and Games')}${empty('quiz', 'Coming soon', 'Quizzes open once our positions are loaded.')}</div>`;
-  return `<div class="stack">${back('#explore', 'Quizzes and Games')}<div class="cols"><div class="stack"><button class="hero" data-act="quick" data-v="daily">${cover({ seed: 'quizzer', topic: 'speech' })}<span class="tag">Policy Quizzer</span><p class="by">${d ? 'Done for today' : 'Takes about 2 minutes'}</p><h2>${d ? `You got ${d.right} of 5. Play again?` : 'Today\'s five questions'}</h2></button>
+  if (D.issues.length < 5) return `<div class="stack">${back('#tools', 'Quizzes and Games')}${empty('quiz', 'Coming soon', 'Quizzes open once our positions are loaded.')}</div>`;
+  return `<div class="stack">${back('#tools', 'Quizzes and Games')}<div class="cols"><div class="stack"><button class="hero" data-act="quick" data-v="daily">${cover({ seed: 'quizzer', topic: 'speech' })}<span class="tag">Policy Quizzer</span><p class="by">${d ? 'Done for today' : 'Takes about 2 minutes'}</p><h2>${d ? `You got ${d.right} of 5. Play again?` : 'Today\'s five questions'}</h2></button>
   ${miss ? `<button class="item" data-act="quick" data-v="missed"><span class="ic">${icon('clock')}</span><span class="g"><h3>Try the ones you missed</h3><p>${plural(miss, 'question')}</p></span>${icon('next', 20)}</button>` : ''}
   <section class="s16"><h2 class="t16">Pick a topic</h2><div class="decks">${D.decks.map(deckCard).join('')}</div></section></div>
   <div class="stack"><section><h2 class="t16">Games</h2>${GAMES.map(g => { const t = store.get('games', g.id)?.best; return item('#game-' + g.id, g.ic, g.name, g.text + (t ? ` Your best: ${t}.` : '')); }).join('')}</section>
@@ -78,48 +78,35 @@ function finish() {
 }
 
 /* ---------- Learning Videos ---------- */
-const lessons = () => D.courses.flatMap(c => c.lessons.map((l, i) => ({ ...l, n: i + 1, category: c.title, course: c })));
-export const videos = () => [...lessons(), ...D.videos, ...store.list('videos').map(v => ({ ...v, own: true }))];
+export const videos = () => D.courses.flatMap(c => c.lessons.map((l, i) => ({ ...l, n: i + 1, category: c.title, course: c })));
 const yt = u => (/^https:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([\w-]{11})/.exec(u || '') || [])[1];
 const vimeo = u => (/^https:\/\/(?:www\.)?vimeo\.com\/(\d+)/.exec(u || '') || [])[1];
 const src = u => safeUrl(u) || (/^videos\/[\w .()-]+$/.test(u || '') ? encodeURI(u) : '');
 const framed = !!window.claude; // the preview page can't embed other sites
 const st = id => store.get('watch', slug(id)) || { id: slug(id) };
-const topicOf = v => v.course ? v.course.category + ' ' + v.title : v.category || v.title;
-export const reel = v => { const s = st(v.id), ready = src(v.url); return `<a class="reel" href="#video-${esc(slug(v.id))}">${cover({ seed: v.id, topic: topicOf(v), image: v.image })}<span class="tag live${ready || s.seen ? '' : ' soon'}">${icon(s.seen ? 'check' : 'tv', 14)}${s.seen ? 'Watched' : ready ? esc(v.length || 'Video') : 'Soon'}</span>${ready ? `<span class="play">${icon('play', 18)}</span>` : ''}<h3>${esc(v.title)}</h3></a>`; };
+const topicOf = v => v.course.category + ' ' + v.title;
 const prog = c => { const n = c.lessons.filter(l => st(l.id).seen).length; return [n, c.lessons.length, Math.round(100 * n / c.lessons.length)]; };
-let vcat = 'all', vq = '';
-const nextUp = () => { const l = lessons().filter(v => src(v.url) && !st(v.id).seen); return l.find(v => st(v.id).at) || l[0]; };
-export function watchPage() {
-  const all = videos(), next = nextUp();
-  return `<div class="stack"><div class="top"><h1 class="t20">Learning Videos</h1><button class="round" data-act="new-video" aria-label="Add a video">${icon('plus', 20)}</button></div>
-  ${all.length ? `<label class="search">${icon('search')}<span class="vh">Search videos</span><input id="vq" type="search" value="${esc(vq)}" placeholder="Search videos" autocomplete="off" data-input="vq"></label>${D.courses.length > 1 ? pills([['all', 'All'], ...D.courses.map(c => [c.id, c.category])], vcat, 'vcat', 'Courses') : ''}
-  ${next ? `<section class="s16"><h2 class="t16">${st(next.id).at ? 'Keep watching' : 'Start here'}</h2><a class="hero" href="#video-${esc(slug(next.id))}">${cover({ seed: next.id, topic: topicOf(next), image: next.image })}<span class="tag">${esc(next.length || 'Video')}</span><p class="by">${esc(next.category || '')}</p><h2>${esc(next.title)}</h2></a></section>` : ''}<div id="vlist">${vlist()}</div>` : empty('tv', 'Training videos go here', 'Add a YouTube or Vimeo link, or a link to a video file, and it plays inside the hub.', '<button class="btn" data-act="new-video">Add the first video</button>')}</div>`;
-}
-export function vlist() {
-  const q = vq.toLowerCase(), hit = v => !q || `${v.title} ${v.about || ''} ${v.category || ''}`.toLowerCase().includes(q), L = lessons();
-  const rows = D.courses.filter(c => vcat === 'all' || c.id === vcat).map(c => { const l = L.filter(v => v.course.id === c.id && hit(v)), [n, m] = prog(c); return l.length ? `<section class="s16"><div class="head"><h2 class="t16">${esc(c.title)}</h2><a href="#course-${esc(c.id)}">See All</a></div><div class="reels">${l.map(reel).join('')}</div></section>` : ''; });
-  const rest = vcat === 'all' ? videos().filter(v => !v.course && hit(v)) : [];
-  if (rest.length) rows.push(`<section class="s16"><h2 class="t16">More videos</h2><div class="reels">${rest.map(reel).join('')}</div></section>`);
-  return `<div class="stack">${rows.join('') || '<p class="sub">No videos match that.</p>'}</div>`;
-}
-export const setVq = v => { vq = v; $('#vlist').innerHTML = vlist(); };
-const lessonRow = (l, i) => { const on = src(l.url), s = st(l.id); return `<a class="card" href="#video-${esc(slug(l.id))}"><div class="pic">${cover({ seed: l.id, topic: l.title, image: l.image })}${s.seen ? '<b>Watched</b>' : ''}</div><div class="body"><p class="meta"><span>Lesson ${i + 1}</span><span>${on ? esc(l.length) : 'Coming soon'}</span></p><h3>${esc(l.title)}</h3></div></a>`; };
+const ready = c => c.lessons.filter(l => src(l.url));
+const mins = c => Math.round(ready(c).reduce((n, l) => { const [m, x] = (l.length || '0:0').split(':'); return n + +m * 60 + +x; }, 0) / 60);
+// Learning Videos lists the series and nothing else. A series page has its description, every video, then a closing word.
+export const watchPage = () => `<div class="stack"><h1 class="t20">Learning Videos</h1><div class="series">${D.courses.map(c => `<a class="hero" href="#course-${esc(c.id)}">${cover({ seed: c.id, topic: c.category + ' ' + c.title, image: ready(c)[0]?.image })}${ready(c).length ? '' : '<span class="tag">Coming soon</span>'}<h2>${esc(c.title)}</h2></a>`).join('')}</div></div>`;
+const lessonRow = (l, i) => { const on = src(l.url); return `<a class="card lesson" href="#video-${esc(slug(l.id))}"><div class="pic">${cover({ seed: l.id, topic: l.title, image: l.image })}${st(l.id).seen ? '<b>Watched</b>' : ''}</div><div class="body"><p class="meta"><span>Video ${i + 1}</span><span>${on ? esc(l.length) : 'Coming soon'}</span></p><h3>${esc(l.title)}</h3><p class="about">${esc(l.about || '')}</p></div></a>`; };
 export function coursePage(id) {
-  const c = D.courses.find(x => x.id === id); if (!c) return `<div class="stack">${back('#watch', 'Course not found')}</div>`;
-  const [n, m, p] = prog(c), z = D.quizzes.find(q => q.id === c.quiz), b = z ? best('course', z.id) : 0;
-  return `<div class="stack narrow">${back('#watch', c.title)}<p class="prose">${esc(c.about)}</p><div class="s8"><p class="sub">${n} of ${m} watched</p><div class="bar" role="progressbar" aria-label="Lessons watched" aria-valuenow="${p}" aria-valuemin="0" aria-valuemax="100"><i style="width:${p}%"></i></div></div><div class="s20">${c.lessons.map(lessonRow).join('')}</div>
+  const c = D.courses.find(x => x.id === id); if (!c) return `<div class="stack">${back('#watch', 'Series not found')}</div>`;
+  const [n, m] = prog(c), on = ready(c).length, z = D.quizzes.find(q => q.id === c.quiz), b = z ? best('course', z.id) : 0;
+  return `<div class="stack narrow">${back('#watch', c.title)}<div class="s8"><p class="prose">${esc(c.about)}</p><p class="sub">${on ? `${plural(on, 'video')}, about ${mins(c)} minutes${n ? `. You've watched ${n} of ${m}` : ''}.` : 'Videos coming soon.'}</p></div><div class="s20">${c.lessons.map(lessonRow).join('')}</div>
+  ${c.end ? `<section class="s8"><h2 class="t16">${on ? 'After you watch' : 'About this series'}</h2><p class="prose">${esc(c.end)}</p></section>` : ''}
   ${z ? `<section class="panel s16"><h2 class="t16">Check what you learned</h2><p class="sub">${plural(D.questions.filter(q => q.quiz === z.id).length, 'question')}. ${b >= z.pass ? 'You passed.' : `You need ${z.pass}% to pass.`}</p><button class="btn wide" data-act="course-quiz" data-id="${esc(z.id)}">${b ? 'Take it again' : 'Take the quiz'}</button></section>` : ''}</div>`;
 }
 export function videoPage(id) {
   const v = videos().find(x => slug(x.id) === id); if (!v) return `<div class="stack">${back('#watch', 'Video not found')}</div>`;
-  const s = st(v.id), y = yt(v.url), vm = vimeo(v.url), url = src(v.url), name = store.get('profile', 'me')?.name || 'You', c = v.course, nx = c?.lessons[v.n], file = /\.(mp4|webm|m4v|mov)(\?|$)/i.test(url);
+  const s = st(v.id), y = yt(v.url), vm = vimeo(v.url), url = src(v.url), c = v.course, nx = c?.lessons[v.n], file = /\.(mp4|webm|m4v|mov)(\?|$)/i.test(url);
   const link = y ? `https://www.youtube.com/watch?v=${y}` : url, poster = `<a class="poster" href="${esc(link)}" target="_blank" rel="noopener">${cover({ seed: v.id, topic: topicOf(v), image: v.image })}<span class="play">${icon('play', 28)}</span><span class="tag">${y ? 'Watch on YouTube' : 'Open the video'}</span></a>`;
   const player = !url ? '<p class="t16">Video coming soon</p>' : file ? `<video src="${esc(url)}" controls playsinline preload="metadata" data-id="${esc(v.id)}"></video>` : framed ? poster : y ? `<iframe id="yt" data-id="${esc(v.id)}" src="https://www.youtube-nocookie.com/embed/${y}?rel=0&enablejsapi=1${s.at ? '&start=' + s.at : ''}" title="${esc(v.title)}" allow="fullscreen; picture-in-picture; encrypted-media" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>` : vm ? `<iframe src="https://player.vimeo.com/video/${vm}" title="${esc(v.title)}" allow="fullscreen; picture-in-picture" allowfullscreen></iframe>` : poster;
-  return `<div class="watch">${cover({ seed: v.id, topic: topicOf(v), image: v.image })}<div class="wtop"><span class="ava">${cover({ seed: v.id, topic: topicOf(v) })}</span><div class="g"><h1>${esc(v.title)}</h1><span class="tag">${esc(c ? `Lesson ${v.n} of ${c.lessons.length}` : [v.category, v.length].filter(Boolean).join(', ') || 'Learning video')}</span></div><a class="glass" href="${c ? '#course-' + esc(c.id) : '#watch'}" aria-label="Close video">${icon('close')}</a></div>
+  return `<div class="watch">${cover({ seed: v.id, topic: topicOf(v), image: v.image })}<div class="wtop"><span class="ava">${cover({ seed: v.id, topic: topicOf(v) })}</span><div class="g"><h1>${esc(v.title)}</h1><span class="tag">${esc(`Video ${v.n} of ${c.lessons.length}`)}</span></div><a class="glass" href="#course-${esc(c.id)}" aria-label="Close video">${icon('close')}</a></div>
   <div class="stage"><div class="frame">${player}</div></div>
-  <div class="wbot"><div class="notes">${v.about ? `<p class="prose" style="font-size:14px">${esc(v.about)}</p>` : ''}${(s.notes || []).slice(-6).map(n => `<div class="n1"><i aria-hidden="true">${esc(initials(name))}</i><div><b>${esc(name)}</b>${esc(n)}</div></div>`).join('')}${nx ? `<a class="btn alt small" style="align-self:flex-start" href="#video-${esc(slug(nx.id))}">Next: ${esc(nx.title)}</a>` : ''}<form data-form="vnote"><input type="hidden" name="id" value="${esc(v.id)}"><input name="t" id="vnote" aria-label="Your notes" placeholder="Write a note to yourself..." maxlength="500" autocomplete="off"><button aria-label="Save note">${icon('send')}</button></form></div>
-  <div class="acts">${url ? `<div><button class="glass solid" data-act="vshare" data-id="${esc(v.id)}" aria-label="Copy link">${icon('share')}</button>Share</div><div><button class="glass" data-act="vseen" data-id="${esc(v.id)}" aria-pressed="${!!s.seen}" aria-label="Mark as watched">${icon('check')}</button>Watched</div>` : ''}<button class="glass love" data-act="vlove" data-id="${esc(v.id)}" aria-pressed="${!!s.love}" aria-label="Save video">${icon('heart')}</button>${v.own ? `<button class="glass" data-act="ask-del-video" data-id="${esc(v.id)}" aria-label="Delete video">${icon('trash')}</button>` : ''}</div></div></div>`;
+  <div class="wbot"><div class="notes">${v.about ? `<p class="prose" style="font-size:14px">${esc(v.about)}</p>` : ''}${(s.notes || []).slice(-6).map(n => `<div class="n1"><i aria-hidden="true">${icon('pen', 18)}</i><div><b>Your note</b>${esc(n)}</div></div>`).join('')}${nx ? `<a class="btn alt small" style="align-self:flex-start" href="#video-${esc(slug(nx.id))}">Next: ${esc(nx.title)}</a>` : ''}<form data-form="vnote"><input type="hidden" name="id" value="${esc(v.id)}"><input name="t" id="vnote" aria-label="Your notes" placeholder="Write a note to yourself..." maxlength="500" autocomplete="off"><button aria-label="Save note">${icon('send')}</button></form></div>
+  <div class="acts">${url ? `<div><button class="glass solid" data-act="vshare" data-id="${esc(v.id)}" aria-label="Copy link">${icon('share')}</button>Share</div><div><button class="glass" data-act="vseen" data-id="${esc(v.id)}" aria-pressed="${!!s.seen}" aria-label="Mark as watched">${icon('check')}</button>Watched</div>` : ''}<button class="glass love" data-act="vlove" data-id="${esc(v.id)}" aria-pressed="${!!s.love}" aria-label="Save video">${icon('heart')}</button></div></div></div>`;
 }
 // The YouTube player reports its time and end by message once the page says it's listening.
 const YT = 'https://www.youtube-nocookie.com';
@@ -135,7 +122,6 @@ let lastSave = 0;
 addEventListener('loadedmetadata', e => { const at = e.target.dataset?.id && st(e.target.dataset.id).at; if (at && at < e.target.duration - 5) e.target.currentTime = at; }, true);
 addEventListener('timeupdate', e => { const id = e.target.dataset?.id; if (!id || Date.now() - lastSave < 5000) return; lastSave = Date.now(); store.put('watch', { ...st(id), at: Math.floor(e.target.currentTime) }); }, true);
 addEventListener('ended', e => { if (e.target.dataset?.id) complete(e.target.dataset.id); }, true);
-const newVideo = () => sheet('Add a video', `<form data-form="video" class="s16"><label class="f">Title<input name="title" id="v-title" required maxlength="140"></label><label class="f">Link<input name="url" id="v-url" type="url" required placeholder="https://"><small>YouTube, Vimeo or a link to a video file</small></label><label class="f">Topic<input name="category" id="v-cat" maxlength="40"></label><label class="f">What is it about?<textarea name="about" id="v-about" maxlength="600"></textarea></label><p class="late" id="v-err" role="alert"></p><button class="btn wide">Add video</button>${saved()}</form>`);
 
 /* ---------- Quizzes and games ---------- */
 const GAMES = [
@@ -195,15 +181,10 @@ export const learnActs = render => ({
   'quiz-next': () => { quiz.i++; if (quiz.i === quiz.qs.length) finish(); render(); scrollTo(0, 0); },
   'quiz-again': () => { startQuiz(quiz.o); render(); scrollTo(0, 0); },
   'quiz-missed': () => { startQuiz({ kind: 'missed', n: 10 }); render(); scrollTo(0, 0); },
-  'new-video': newVideo,
-  vcat: el => { vcat = el.dataset.v; render(); },
   vseen: el => { flip(el.dataset.id, 'seen') && toast('Marked as watched'); render(); },
-  vlove: el => { flip(el.dataset.id, 'love') && toast('Saved to your profile'); render(); },
+  vlove: el => { flip(el.dataset.id, 'love') && toast('Saved'); render(); },
   vshare: el => { const v = videos().find(x => x.id === el.dataset.id), y = yt(v.url); copy(y ? 'https://youtu.be/' + y : new URL(src(v.url), location.href).href, 'Video link copied'); },
-  'ask-del-video': el => confirmDelete(store.get('videos', el.dataset.id).title, 'del-video', el.dataset.id),
-  'del-video': el => { store.remove('videos', el.dataset.id); closeSheet(); location.hash = '#watch'; }
 });
 export const learnForms = render => ({
-  video: f => { const d = formData(f); if (!safeUrl(d.url) || !/^https:/.test(d.url)) { $('#v-err').textContent = 'Use a full link that starts with https://'; return; } store.put('videos', d); closeSheet(); location.hash = '#watch'; render(); toast('Video added'); },
   vnote: f => { const d = formData(f); if (!d.t) return; const s = st(d.id); (s.notes ||= []).push(d.t); store.put('watch', s); render(); $('#vnote').focus(); }
 });

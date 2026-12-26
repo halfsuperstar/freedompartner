@@ -4,7 +4,8 @@
    "id": "voter-contact",
    "title": "Voter Contact",
    "category": "Field Skills",
-   "about": "Learn to knock on doors, make calls, tell your story and log it in i360.",
+   "about": "This series gets you ready to talk with voters. You'll learn how to knock on doors, make calls, tell your story and log every contact in i360.",
+   "end": "That's the whole series: doors, phones, your own story, staying safe and logging your work in i360. Take the quiz below to check what you learned, then use it on your next shift.",
    "quiz": "voter-contact-check",
    "lessons": [
     {
@@ -12,77 +13,88 @@
      "title": "Overview",
      "length": "1:25",
      "url": "https://www.youtube.com/watch?v=GFyYTTouq3c",
-     "image": "images/videos/GFyYTTouq3c.jpg"
+     "image": "images/videos/GFyYTTouq3c.jpg",
+     "about": "A quick look at what the series covers."
     },
     {
      "id": "voter-contact-2",
      "title": "Introduction to Voter Contact",
      "length": "5:50",
      "url": "https://www.youtube.com/watch?v=L_2wF3IfD80",
-     "image": "images/videos/L_2wF3IfD80.jpg"
+     "image": "images/videos/L_2wF3IfD80.jpg",
+     "about": "What voter contact is and why we do it: to build relationships in the community and grow the grassroots."
     },
     {
      "id": "voter-contact-3",
      "title": "The Power of a Conversation",
      "length": "3:33",
      "url": "https://www.youtube.com/watch?v=yMIjD5aEolQ",
-     "image": "images/videos/yMIjD5aEolQ.jpg"
+     "image": "images/videos/yMIjD5aEolQ.jpg",
+     "about": "Why talking with people one on one matters in our work."
     },
     {
      "id": "voter-contact-4",
      "title": "Canvassing 101",
      "length": "6:21",
      "url": "https://www.youtube.com/watch?v=15VR-I4U1Lo",
-     "image": "images/videos/15VR-I4U1Lo.jpg"
+     "image": "images/videos/15VR-I4U1Lo.jpg",
+     "about": "The basics of knocking on doors. Smile, say who you are and who you're with, then ask an open question."
     },
     {
      "id": "voter-contact-5",
      "title": "Phone Banking 101",
      "length": "5:06",
      "url": "https://www.youtube.com/watch?v=mVqNmORkzLs",
-     "image": "images/videos/mVqNmORkzLs.jpg"
+     "image": "images/videos/mVqNmORkzLs.jpg",
+     "about": "The basics of calling voters, and what to do when someone isn't interested: log the call and move on."
     },
     {
      "id": "voter-contact-6",
      "title": "Safety, Self-Care and Professionalism",
      "length": "5:27",
      "url": "https://www.youtube.com/watch?v=_BFGTRm_6fo",
-     "image": "images/videos/_BFGTRm_6fo.jpg"
+     "image": "images/videos/_BFGTRm_6fo.jpg",
+     "about": "How to stay safe, look after yourself and represent AFP well on a shift."
     },
     {
      "id": "voter-contact-7",
      "title": "Storytelling and Motivating Others",
      "length": "4:08",
      "url": "https://www.youtube.com/watch?v=HoWv5sI5z-w",
-     "image": "images/videos/HoWv5sI5z-w.jpg"
+     "image": "images/videos/HoWv5sI5z-w.jpg",
+     "about": "How to tell your own story so it connects with a voter's everyday concerns, and how to motivate others."
     },
     {
      "id": "voter-contact-8",
      "title": "Capturing Every Win with i360",
      "length": "8:50",
      "url": "https://www.youtube.com/watch?v=JUDC8CxEECg",
-     "image": "images/videos/JUDC8CxEECg.jpg"
+     "image": "images/videos/JUDC8CxEECg.jpg",
+     "about": "A how-to guide to i360, the tool staff use to log every talk with a voter."
     },
     {
      "id": "voter-contact-9",
      "title": "Data, Debrief, and Follow Up",
      "length": "2:04",
      "url": "https://www.youtube.com/watch?v=Wb9IYj48jnw",
-     "image": "images/videos/Wb9IYj48jnw.jpg"
+     "image": "images/videos/Wb9IYj48jnw.jpg",
+     "about": "What to do after a shift. Enter your data the same day, talk over how it went and follow up."
     },
     {
      "id": "voter-contact-10",
      "title": "Real-World Scenarios",
      "length": "5:58",
      "url": "https://www.youtube.com/watch?v=w0iuSpDK6Ps",
-     "image": "images/videos/w0iuSpDK6Ps.jpg"
+     "image": "images/videos/w0iuSpDK6Ps.jpg",
+     "about": "Situations you may run into on a shift, and ways to handle them."
     },
     {
      "id": "voter-contact-11",
      "title": "You Did It!",
      "length": "1:52",
      "url": "https://www.youtube.com/watch?v=g4pqPOQkdsE",
-     "image": "images/videos/g4pqPOQkdsE.jpg"
+     "image": "images/videos/g4pqPOQkdsE.jpg",
+     "about": "A short send-off to finish the series."
     }
    ]
   },
@@ -91,31 +103,36 @@
    "title": "AFP Onboarding Essentials",
    "category": "Onboarding",
    "about": "What new staff need to know about our mission, our values and how we work.",
+   "end": "When these videos are ready, new staff can watch them in order in their first days. The quiz below is open now.",
    "quiz": "onboarding-check",
    "lessons": [
     {
      "id": "onboarding-1",
      "title": "Welcome to AFP",
      "length": "",
-     "url": null
+     "url": null,
+     "about": "Who we are and what we're here to do: advance economic freedom through education and advocacy."
     },
     {
      "id": "onboarding-2",
      "title": "Our Core Values",
      "length": "",
-     "url": null
+     "url": null,
+     "about": "The values that guide how we work."
     },
     {
      "id": "onboarding-3",
      "title": "Tools and Systems Overview",
      "length": "",
-     "url": null
+     "url": null,
+     "about": "The tools and systems staff use day to day, including i360."
     },
     {
      "id": "onboarding-4",
      "title": "Field Operations Basics",
      "length": "",
-     "url": null
+     "url": null,
+     "about": "What field staff do: reach out to people in their communities and organize them."
     }
    ]
   },
@@ -124,28 +141,31 @@
    "title": "Economics 101",
    "category": "Policy",
    "about": "How free markets work, and how to talk about them.",
+   "end": "When these videos are ready, they'll help you explain economics in plain words. The quiz below is open now.",
    "quiz": "economics-check",
    "lessons": [
     {
      "id": "economics-101-1",
      "title": "Free Markets Explained",
      "length": "",
-     "url": null
+     "url": null,
+     "about": "How free markets work, in plain terms."
     },
     {
      "id": "economics-101-2",
      "title": "Regulatory Burden and Its Impact",
      "length": "",
-     "url": null
+     "url": null,
+     "about": "What rules cost people and businesses, and how an industry can end up shaping the rules meant for it."
     },
     {
      "id": "economics-101-3",
      "title": "Talking Points in the Field",
      "length": "",
-     "url": null
+     "url": null,
+     "about": "How to make a point that connects with someone's daily life."
     }
    ]
   }
- ],
- "videos": []
+ ]
 }
