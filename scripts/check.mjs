@@ -1,6 +1,6 @@
 // Opens every page and tries every tool in a simulated browser. Run npm install, then npm run check.
 import { JSDOM, VirtualConsole } from 'jsdom';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
 const root=new URL('../',import.meta.url).pathname;
 const vc=new VirtualConsole(); vc.on('jsdomError',e=>console.log('JSDOM',e.message));
@@ -36,7 +36,7 @@ console.log('pages crawled',seen.size);
 // profile
 const {store}=await import(pathToFileURL(root+'js/store.js'));
 const txt=()=>V().textContent; const pickAns=async v=>{for(const e of [...w.document.querySelectorAll(`input[value=${v}]`)]){e.checked=true;e.dispatchEvent(new w.Event('change',{bubbles:true}));await wait(1)}};
-await go('#profile');await click('[data-act="edit-me"]');await submit('profile',{name:'Kennedy <b>x</b>',role:'Director',team:'State'});ok(!V().querySelector('h1 b')&&/<b>x/.test(txt()),'escaped name');
+await go('#profile');await click('[data-act="edit-me"]');await submit('profile',{name:'Sam <b>x</b>',role:'Director',team:'State'});ok(!V().querySelector('h1 b')&&/<b>x/.test(txt()),'escaped name');
 await click('[data-act="edit-me"]');await submit('profile',{name:'Sample Name'});snap('profile');
 // calendar
 await go('#calendar');await click('[data-act="new-event"]');
@@ -107,6 +107,11 @@ await go('#pov-housing');snap('pov');await go('#povs');snap('povs');await go('#p
 await go('#search');{const i=$('#q');i.value='tariff';i.dispatchEvent(new w.Event('input',{bubbles:true}));await wait(5);ok(/Tariffs, trade/.test($('#results').textContent),'search')}snap('search');
 await go('#home');snap('home');await click('#fab');ok($('#sheet').open,'create sheet');
 ok(store.restore(store.dump())>5,'backup round trip');
+// no login, and the phone steps
+await go('#install');ok(/Safari/.test(txt())&&/Chrome/.test(txt())&&/no login/.test(txt()),'phone steps');
+{const e=new w.Event('beforeinstallprompt',{cancelable:true});let asked=0;e.prompt=()=>asked++;Object.defineProperty(e,'userChoice',{value:Promise.resolve({outcome:'accepted'})});w.dispatchEvent(e);await wait(10);await click('[data-act=install]');ok(asked===1&&e.defaultPrevented,'one tap install')}
+for(const h of seen){await go(h);ok(!w.document.querySelector('input[type=password]')&&!/\b(log ?in to|sign in to|create an account)\b/i.test(txt()),'no login on '+h)}
+{const m=JSON.parse(readFileSync(root+'manifest.webmanifest','utf8'));for(const i of m.icons)ok(existsSync(root+i.src),'icon '+i.src);const list=JSON.parse(/FILES = (.*);/.exec(readFileSync(root+'sw.js','utf8'))[1]);for(const f of list.slice(1))ok(existsSync(root+f),'kept file '+f)}
 // one look: every page heading and wording rule
 for(const h of seen){await go(h);const s=txt();ok(!/[—–]/.test(s.replace(/\s+/g,' ').slice(0,1e5))||h.startsWith('#story')||h.startsWith('#paper'),'dash on '+h);ok(V().querySelectorAll('.btn:not(.alt):not(.danger)').length<=2,'one main button on '+h)}
 ok(!errs.length,'console errors '+errs.length);

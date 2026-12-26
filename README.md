@@ -2,11 +2,19 @@
 
 The AFP staff hub: headlines with a Quick POV, points of view, policy papers, the Event Idea Generator, event checklists, security checks for events, venues and offices, quizzes and games, learning videos and a calendar. The design follows the Nova News template.
 
-**Keep this repository private.** It holds internal material. Leave GitHub Pages off: outside GitHub Enterprise Cloud, a Pages site is public even when the repository is private.
+There is no login. Anyone with the link can open the hub and use it, so put only public material in this repository.
+
+## Put it online
+
+1. Settings, General, Danger Zone: Change visibility to public. A free GitHub account needs this for Pages.
+2. Settings, Pages: under Source pick "Deploy from a branch", then branch `main` and folder `/ (root)`, and Save.
+3. The link shows on that page after a few minutes. Add `#install` to the end of it to open the steps for adding the hub to a phone.
+
+Every push to `main` updates the site. After changing anything outside `data/`, run `npm run build` first, so phones pick up the new version.
 
 ## Run it
 
-It's a plain website with no build step. From this folder:
+From this folder:
 
 ```
 python3 -m http.server 8000
@@ -30,7 +38,7 @@ Every issue id is in `data/positions.json`.
 
 ## What's saved where
 
-There is no sign-in or shared database yet. Calendar entries, events, checklists, security checks, scores and notes stay in the browser on one device. `js/store.js` is the one place that saves; give it a shared backend with the same three functions and everything becomes shared.
+There is no shared database. Calendar entries, events, checklists, security checks, scores and notes stay in the browser on one device. `js/store.js` is the one place that saves; give it a shared backend with the same three functions and everything becomes shared.
 
 ## Check a change
 

@@ -5,6 +5,7 @@ import { $, D, esc, slug, safeUrl, paras, iso, addDays, nice, ago, readTime, iss
 import { calendarPage, calendarActs, calendarForms, events, eventRow } from './calendar.js';
 import { TOOLS, toolsPage, newChecklist, startAssess, checklistsPage, checklistPage, assessPage, assessmentPage, toolActs, toolForms, toolChanges, checklistDue } from './tools.js';
 import { ideasPage, formatPage, planPage, planActs, planForms } from './planner.js';
+import { installPage, installRow, installActs, setAsk, keepOnPhone } from './install.js';
 import { quizRun, scoresPage, watchPage, videoPage, coursePage, videos, reel, learnPage, gamePage, stopGame, learnActs, learnForms, setVq } from './learn.js';
 
 const me = () => store.get('profile', 'me') || { id: 'me' };
@@ -35,7 +36,7 @@ function home() {
   return `<div class="stack"><div class="s16"><div class="top"><div><h1 class="t20">${h < 12 ? 'Good Morning!' : h < 18 ? 'Good Afternoon!' : 'Good Evening!'}</h1><p class="sub">${p.name ? esc(p.name) : '<a href="#profile">Add your name</a>'}</p></div><a class="round" href="#alerts" aria-label="This week${c ? ', ' + plural(c, 'reminder') : ''}">${icon('bell')}${c ? '<span class="dot"></span>' : ''}</a></div>
   <div class="s20">${searchLink()}${newsPills()}</div></div>
   <div class="cols"><div class="stack">${n.length ? hero(storyHero(n[0])) : EMPTY_NEWS()}${n.length > 1 ? `<section class="s16">${head('Recent News', '#news', true)}<div class="s20">${n.slice(1, 5).map(s => card(storyCard(s))).join('')}</div></section>` : ''}</div>
-  <div class="stack"><section class="s16">${head('Staff Tools', '#tools', true)}${circles()}</section><section class="s8">${head('Coming Up', '#calendar', true)}<div>${up.map(e => eventRow(e)).join('') || '<p class="sub">Nothing coming up.</p>'}</div></section></div></div></div>`;
+  <div class="stack">${installRow()}<section class="s16">${head('Staff Tools', '#tools', true)}${circles()}</section><section class="s8">${head('Coming Up', '#calendar', true)}<div>${up.map(e => eventRow(e)).join('') || '<p class="sub">Nothing coming up.</p>'}</div></section></div></div></div>`;
 }
 const circles = () => `<div class="circles">${TOOLS.map(t => `<a class="circle" href="${t.href}"><span>${icon(t.ic, 30)}</span><b>${esc(t.name)}</b><em>${esc(t.sub)}</em></a>`).join('')}</div>`;
 
@@ -122,8 +123,8 @@ function alertsPage() {
 function profile() {
   const p = me(), sv = store.list('saved'), love = videos().filter(v => store.get('watch', slug(v.id))?.love), work = ['plans', 'checklists', 'assessments'].reduce((n, k) => n + store.list(k).length, 0);
   const ic = { story: 'news', pov: 'flag', paper: 'doc' }, what = { story: 'Headline', pov: 'Issue', paper: 'Paper' };
-  return `<div class="stack narrow"><div class="top"><div class="who-am"><span class="face">${p.name ? esc(initials(p.name)) : icon('user', 30)}</span><div><h1 class="t20">${esc(p.name || 'My Profile')}</h1><p class="sub">${esc([p.role, p.team].filter(Boolean).join(', ')) || 'Tell us who you are'}</p></div></div><button class="round" data-act="edit-me" aria-label="Edit your details">${icon('pen', 20)}</button></div>
-  <section>${item('#tools', 'checks', 'My work', work ? plural(work, 'item') : 'Events, checklists and security checks')}${item('#scores', 'quiz', 'My scores', 'Quizzes you\'ve taken')}</section>
+  return `<div class="stack narrow"><div class="top"><div class="who-am"><span class="face">${p.name ? esc(initials(p.name)) : icon('user', 30)}</span><div><h1 class="t20">${esc(p.name || 'My Profile')}</h1><p class="sub">${esc([p.role, p.team].filter(Boolean).join(', ')) || 'Add your name if you like'}</p></div></div><button class="round" data-act="edit-me" aria-label="Edit your details">${icon('pen', 20)}</button></div>
+  <section>${item('#tools', 'checks', 'My work', work ? plural(work, 'item') : 'Events, checklists and security checks')}${item('#scores', 'quiz', 'My scores', 'Quizzes you\'ve taken')}${item('#install', 'plus', 'Add to your phone', 'Open the hub like any app')}</section>
   <section class="s8"><h2 class="t16">Saved</h2>${sv.length + love.length ? `<div>${sv.map(s => item(`#${s.kind}-${slug(s.ref)}`, ic[s.kind] || 'bookmark', s.title, what[s.kind] || '')).join('')}${love.map(v => item('#video-' + slug(v.id), 'tv', v.title, 'Video')).join('')}</div>` : '<p class="sub">Tap the bookmark on anything to keep it here.</p>'}</section>
   ${more('Back up my work', `<p class="sub">Your work is saved on this device only, for now. Save a copy to keep it safe or move it to another device.</p><div class="row"><button class="btn alt small" data-act="backup">Save a copy</button><button class="btn alt small" data-act="restore">Load a copy</button></div><input type="file" id="restore-file" accept=".json,application/json" aria-label="Choose your saved copy" hidden>`)}</div>`;
 }
@@ -133,9 +134,9 @@ const editMe = () => { const p = me(); sheet('Your details', `<form data-form="p
 const R = {
   home, news: newsPage, story: storyPage, explore, povs: povsPage, pov: povPage, papers: papersPage, paper: paperPage,
   tools: toolsPage, ideas: ideasPage, format: formatPage, plan: planPage, checklists: checklistsPage, checklist: checklistPage, assess: assessPage, assessment: assessmentPage,
-  learn: learnPage, game: gamePage, scores: scoresPage, play: quizRun, watch: watchPage, video: videoPage, course: coursePage, calendar: calendarPage, search: searchPage, alerts: alertsPage, profile
+  learn: learnPage, game: gamePage, scores: scoresPage, play: quizRun, watch: watchPage, video: videoPage, course: coursePage, calendar: calendarPage, search: searchPage, alerts: alertsPage, profile, install: installPage
 };
-const PARENT = { news: 'home', story: 'home', alerts: 'home', search: 'home', watch: 'watch', video: 'watch', course: 'watch', calendar: 'home', profile: 'profile', home: 'home' };
+const PARENT = { news: 'home', story: 'home', alerts: 'home', search: 'home', watch: 'watch', video: 'watch', course: 'watch', calendar: 'home', profile: 'profile', install: 'profile', home: 'home' };
 const SIDE = { news: 'news', story: 'news', povs: 'povs', pov: 'povs', papers: 'papers', paper: 'papers', tools: 'tools', ideas: 'tools', format: 'tools', plan: 'tools', checklists: 'tools', checklist: 'tools', assess: 'tools', assessment: 'tools', learn: 'learn', game: 'learn', scores: 'learn', play: 'learn', video: 'watch', course: 'watch' };
 const parse = () => { const h = decodeURIComponent(location.hash.slice(1)) || 'home', k = h.indexOf('-'), n = k < 0 ? h : h.slice(0, k); return R[n] ? [n, k < 0 ? '' : h.slice(k + 1)] : ['home', '']; };
 function nav(n) {
@@ -159,6 +160,7 @@ function route() {
 
 /* Actions */
 const acts = {
+  ...installActs, 'no-install': () => { installActs['no-install'](); render(); },
   skip: () => $('#view').focus(), 'close-sheet': closeSheet,
   create: () => sheet('Start something', `<div>${[['go-ideas', 'bulb', 'Event idea', 'Answer four questions'], ['new-checklist', 'checks', 'Event checklist', 'Tasks with dates'], ['new-event', 'calendar', 'Calendar entry', 'Event, training or deadline'], ['go-assess-event', 'shield', 'Event security', '16 quick questions'], ['go-assess-office', 'building', 'Office security', 'Check your office']].map(([a, i, t, s]) => `<button class="item" data-act="${a}"><span class="ic">${icon(i)}</span><span class="g"><h3>${t}</h3><p>${s}</p></span></button>`).join('')}</div>`),
   'edit-me': editMe,
@@ -187,6 +189,8 @@ addEventListener('input', e => { if (e.target.id === 'q') { q = e.target.value; 
 addEventListener('hashchange', route);
 
 /* Start */
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); setAsk(e); if (parse()[0] === 'install') render(); });
+addEventListener('appinstalled', () => setAsk(null));
 async function data(name) { try { const r = await fetch(`data/${name}.json`); if (!r.ok) throw r.status; return await r.json(); } catch (e) { console.warn('Could not load', name, e); return null; } }
 async function start() {
   $('#fab').innerHTML = icon('pen');
@@ -203,3 +207,4 @@ async function start() {
   route();
 }
 start();
+keepOnPhone();

@@ -1,5 +1,6 @@
 /* Values come from the Nova News template: 390px frames, 16px gutters, Plus Jakarta Sans,
    ink #171C26, grey #94979B, fill #F9F9FA, 15% grey hairlines, radii 12 / 6 / full. */
+@font-face{font-family:'Plus Jakarta Sans';src:url(../fonts/plus-jakarta-sans.woff2) format('woff2');font-weight:400 700;font-display:swap}
 :root{
   color-scheme:light;
   --ink:#171c26; --white:#fff; --fill:#f9f9fa; --line:#94979b26; --line-strong:#94979b59;
@@ -9,11 +10,11 @@
   --red:#e21a1a; --blue:#1e64ed; --blue-soft:#eaf1fe; --red-soft:#fdeceb;
   --r-lg:12px; --r-sm:6px; --r-full:100px;
   --shadow-bar:8px 4px 24px #11111126; --shadow-fab:0 0 10px #11111166;
-  --tabs:80px;
+  --tabs:calc(63px + max(17px,env(safe-area-inset-bottom)));
 }
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--white);color:var(--ink);font:500 14px/1.6 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+body{margin:0;padding:0 env(safe-area-inset-right) 0 env(safe-area-inset-left);background:var(--white);color:var(--ink);font:500 14px/1.6 'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
 h1,h2,h3,p,ul,ol,dl,dd,fieldset{margin:0;padding:0}
 ul,ol{list-style:none}
 fieldset{border:0}
@@ -222,7 +223,7 @@ ul.dots li::before{content:"";position:absolute;left:0;top:10px;width:6px;height
 .stage{width:min(100%,960px);margin:0 auto;padding:0 16px}
 .stage .frame{position:relative;aspect-ratio:16/9;max-height:56vh;border-radius:var(--r-lg);overflow:hidden;background:#000;width:100%;display:grid;place-items:center}
 .stage iframe,.stage video{width:100%;height:100%;border:0}
-.wbot{margin-top:auto;display:flex;gap:16px;align-items:flex-end;padding:24px 16px 28px;width:min(100%,960px);margin-inline:auto}
+.wbot{margin-top:auto;display:flex;gap:16px;align-items:flex-end;padding:24px 16px max(28px,env(safe-area-inset-bottom));width:min(100%,960px);margin-inline:auto}
 .wbot .notes{flex:1;display:flex;flex-direction:column;gap:16px}
 .wbot .n1{display:flex;gap:8px;font-size:13px;line-height:21px}.wbot .n1 b{display:block;font-size:14px;line-height:22px}
 .wbot .n1 i{width:36px;height:36px;border-radius:50%;background:#ffffff3d;display:grid;place-items:center;font-style:normal;font-weight:600;flex:none}
@@ -243,7 +244,7 @@ ul.dots li::before{content:"";position:absolute;left:0;top:10px;width:6px;height
 /* Sheet and toast */
 dialog{border:0;padding:0;color:inherit;width:100%;max-width:none;max-height:88dvh;margin:auto 0 0;border-radius:24px 24px 0 0;background:#fff;overflow:auto}
 dialog::backdrop{background:#11111180}
-.sheet{padding:20px 16px 28px;display:flex;flex-direction:column;gap:20px}
+.sheet{padding:20px 16px max(28px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:20px}
 #toast{position:fixed;left:50%;translate:-50% 0;bottom:calc(var(--tabs) + 20px);z-index:60;background:var(--ink);color:#fff;border-radius:var(--r-full);padding:12px 20px;font-size:14px;max-width:calc(100vw - 32px);opacity:0;pointer-events:none;transition:opacity .2s}
 #toast.on{opacity:1}
 .loading{color:var(--muted);padding:40px 0}
@@ -301,7 +302,7 @@ dialog::backdrop{background:#11111180}
 .who{flex:none;min-width:84px;max-width:110px;min-height:44px;text-align:right;font-size:12px;line-height:19px;color:var(--muted);padding:8px 0;overflow-wrap:anywhere}.who b{display:block;color:var(--ink)}
 .who:hover{text-decoration:underline;text-underline-offset:3px}
 .risk .seg .no input:checked+span{background:var(--ink)}.risk .seg .yes input:checked+span{background:#c9161a}
-.tee{display:flex;flex-direction:column;gap:8px}.tee .row{flex-wrap:nowrap}.tee .line-in{flex:1}
+.tee{display:flex;flex-direction:column;gap:8px}.tee .row{flex-wrap:nowrap}.tee .line-in,.tee .g{flex:1}
 .facts>div{display:flex;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}.facts dt{flex:none;width:112px;color:var(--muted);font-weight:400}.facts dd{flex:1;font-weight:600}
 .head>.ink{color:var(--ink)}
 .tag.soon{background:#111111b3}
